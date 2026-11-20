@@ -102,13 +102,6 @@ A demonstration project showing how to apply the ontology to real pharmaceutical
 
 ## **Release Information**
 
-This is the second member-limited release of the **CMC Process Ontology
-v1.1.0**. This maintenance release incorporates enhancements, corrections, and refinements identified following the v1.0.0 release, while preserving the overall scope, architecture, and design principles of CMCP-O. Please find detailed release notes at [CMCP-O v1.1.0 Release notes](./docs/release%20notes/CMCP-O%20Release%201.1.0.md)
+This is the first public release of the **CMC Process Ontology v1.1.1**. Please find detailed release notes at [CMCP-O Release notes](./docs/release%20notes/CMCP-O%20Release%201.1.0.md)
 
-**Intended use:** Access is limited to current Pistoia Alliance members
-in good standing. This member-limited release is approved for review and
-use within their respective environments, subject to applicable Pistoia
-Alliance license and governance terms. Use outside the approved
-member-limited release scope requires explicit permission from the
-Pistoia Alliance. Please submit any questions or
-issues via [GitHub issue](url) or GitHub discussion.
+**Intended use:** This release is publicly available under the MIT License. Anyone may use, copy, modify, merge, publish, distribute, sublicense, or sell copies of the ontology, subject to the terms of the MIT License, including preservation of the copyright and permission notices. The ontology is provided “as is,” without warranty of any kind. Please submit any questions or issues via [GitHub issue](url) or GitHub discussion.
