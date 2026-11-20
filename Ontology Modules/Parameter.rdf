@@ -1,0 +1,2068 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://spec.pistoiaalliance.org/cmc/ontology/PharmaceuticalProcess/Parameter#"
+     xml:base="http://spec.pistoiaalliance.org/cmc/ontology/PharmaceuticalProcess/Parameter"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:iao="http://purl.obolibrary.org/obo/IAO_"
+     xmlns:obo="http://purl.obolibrary.org/obo/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:gdmt="https://w3id.org/gdmt/"
+     xmlns:prov="http://www.w3.org/ns/prov#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+     xmlns:iof-av="https://spec.industrialontologies.org/ontology/annotation/"
+     xmlns:pa-cmc="https://spec.pistoiaalliance.org/cmc/ontology/"
+     xmlns:dcterms="http://purl.org/dc/terms/"
+     xmlns:property="http://purl.allotrope.org/ontologies/property#"
+     xmlns:iof-constr="https://spec.industrialontologies.org/ontology/construct/">
+    <owl:Ontology rdf:about="https://spec.pistoiaalliance.org/cmc/ontology/PharmaceuticalProcess/Parameter">
+        <owl:versionIRI rdf:resource="https://spec.pistoiaalliance.org/cmc/ontology/20260921/PharmaceuticalProcess/Parameter"/>
+        <dcterms:abstract xml:lang="en">The pharmaceutical CMC Parameter Ontology, defines process parameters and quality attributes for pharmaceutical manufacturing processes, providing a structured vocabulary to classify, monitor, and control variables that influence product quality and process performance.</dcterms:abstract>
+        <dcterms:bibliographicCitation rdf:resource="https://pistoiaalliance.org/project/cmc-process-ontology/"/>
+        <dcterms:contributor>Crown Point Technologies, LLC</dcterms:contributor>
+        <dcterms:contributor>Pistoia Alliance, Inc.</dcterms:contributor>
+        <dcterms:contributor>The Hyve B.V.</dcterms:contributor>
+        <dcterms:contributor>ZS Associates, Inc.</dcterms:contributor>
+        <dcterms:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-05-21</dcterms:created>
+        <dcterms:issued>2026-09-21</dcterms:issued>
+        <dcterms:license>This ontology is released under the MIT License (https://opensource.org/licenses/MIT).</dcterms:license>
+        <dcterms:references xml:lang="en">This module of the CMC Pharmaceutical Process Ontology reuses terms from external ontologies which are pinned to the following versions: 
+http://purl.obolibrary.org/obo/bfo/2020/bfo.owl [CC BY 4.0]; IOF (biopharma) — https://spec.industrialontologies.org/ontology/202602/biopharma/AboutIOFProd/ [MIT]; AFO — http://purl.allotrope.org/voc/afo/merged/REC/2026/06/merged-without-qudt [CC BY 4.0; individual third-party-sourced terms subject to their source licenses]; CHMO — http://purl.obolibrary.org/obo/chmo/releases/2026-05-28/chmo.owl [CC BY 4.0]; OBI — http://purl.obolibrary.org/obo/obi/2026-07-27/obi.owl [CC BY 4.0]; PATO — http://purl.obolibrary.org/obo/pato/releases/2025-05-14/pato.owl [CC BY 3.0]; SIO — http://semanticscience.org/ontology/sio/v1.61/sio-release.owl [CC BY 4.0].</dcterms:references>
+        <dcterms:rights xml:lang="en">© 2025, 2026 Pistoia Alliance. All rights reserved.</dcterms:rights>
+        <dcterms:title xml:lang="en">Parameter Ontology</dcterms:title>
+        <rdfs:label xml:lang="en">Parameter Ontology</rdfs:label>
+        <owl:versionInfo>1.1.0</owl:versionInfo>
+        <gdmt:Sponsor>Amgen Inc.</gdmt:Sponsor>
+        <gdmt:Sponsor>AstraZeneca PLC</gdmt:Sponsor>
+        <gdmt:Sponsor>Eli Lilly and Company</gdmt:Sponsor>
+        <gdmt:Sponsor>GSK plc</gdmt:Sponsor>
+        <gdmt:Sponsor>Johnson &amp; Johnson</gdmt:Sponsor>
+        <gdmt:Sponsor>Merck &amp; Co., Inc.</gdmt:Sponsor>
+        <gdmt:Sponsor>Pistoia Alliance, Inc.</gdmt:Sponsor>
+    </owl:Ontology>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotation properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://purl.allotrope.org/ontologies/property#AFX_0002808 -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.allotrope.org/ontologies/property#AFX_0002808">
+        <rdfs:isDefinedBy rdf:resource="http://purl.allotrope.org/voc/afo/REC/2026/06/curation"/>
+        <rdfs:label>has close match (afo)</rdfs:label>
+        <skos:definition>Has close match establishes a connection between two resources that have a high degree of agreement in meaning such that they can be used interchangeably. [Allotrope]</skos:definition>
+        <skos:note>Property is related to skos:closeMatch. skos:closeMatch is an object property whereas this property is an annotation property to allow for weak semantic coupling. [Allotrope]</skos:note>
+        <skos:prefLabel>has close match</skos:prefLabel>
+    </owl:AnnotationProperty>
+    
+
+
+    <!-- http://purl.allotrope.org/ontologies/property#AFX_0002811 -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.allotrope.org/ontologies/property#AFX_0002811">
+        <rdfs:isDefinedBy rdf:resource="http://purl.allotrope.org/voc/afo/REC/2026/06/curation"/>
+        <rdfs:label>has related</rdfs:label>
+        <skos:definition>Has related establishes a connection between two resources that have an associative relationship. [Allotrope]</skos:definition>
+        <skos:note>Property is related to skos:related. Skos:related is an object property whereas this property is an annotation property to allow for weak semantic coupling. [Allotrope]</skos:note>
+        <skos:prefLabel>has related</skos:prefLabel>
+    </owl:AnnotationProperty>
+    
+
+
+    <!-- http://purl.allotrope.org/ontologies/property#AFX_0002818 -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.allotrope.org/ontologies/property#AFX_0002818">
+        <rdfs:isDefinedBy rdf:resource="http://purl.allotrope.org/voc/afo/REC/2026/06/curation"/>
+        <rdfs:label>is universal class</rdfs:label>
+        <skos:definition>Is universal class flags a resource as being a primitive class that stands on its own. [Allotrope]</skos:definition>
+        <skos:prefLabel>is universal class</skos:prefLabel>
+    </owl:AnnotationProperty>
+    
+
+
+    <!-- http://purl.allotrope.org/ontologies/property#AFX_0002865 -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.allotrope.org/ontologies/property#AFX_0002865">
+        <property:AFX_0002808 rdf:resource="http://purl.org/pav/importedFrom"/>
+        <rdfs:isDefinedBy rdf:resource="http://purl.allotrope.org/voc/afo/REC/2026/06/curation"/>
+        <rdfs:label>imported from (afo)</rdfs:label>
+        <skos:changeNote>2020-12-15 Property has been added in order to replace pav:importedFrom. The difference between af-x:AFX_0002865 and pav:importedFrom is that the former is an annotation property whereas the latter is an object property. We added a new property in order to avoid issues of redeclaration of pav:importedFrom as annotation property. [Allotrope]</skos:changeNote>
+        <skos:definition>The original source of imported information. [PAV]</skos:definition>
+        <skos:prefLabel>imported from</skos:prefLabel>
+    </owl:AnnotationProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/IAO_0000115 -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.obolibrary.org/obo/IAO_0000115">
+        <obo:IAO_0000412 rdf:resource="http://purl.obolibrary.org/obo/iao.owl"/>
+    </owl:AnnotationProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/IAO_0000412 -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.obolibrary.org/obo/IAO_0000412">
+        <obo:IAO_0000412 rdf:resource="http://purl.obolibrary.org/obo/iao.owl"/>
+        <rdfs:label>imported from</rdfs:label>
+    </owl:AnnotationProperty>
+    
+
+
+    <!-- http://purl.org/dc/elements/1.1/identifier -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/elements/1.1/identifier"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/abstract -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/abstract"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/author -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/author"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/bibliographicCitation -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/bibliographicCitation"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/contributor -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/contributor"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/created -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/created"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/creator -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/creator"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/description -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/description">
+        <dc:identifier>description</dc:identifier>
+    </owl:AnnotationProperty>
+    
+
+
+    <!-- http://purl.org/dc/terms/issued -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/issued"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/license -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/license">
+        <property:AFX_0002865 rdf:resource="http://purl.org/dc/terms/"/>
+        <rdfs:label>license</rdfs:label>
+        <skos:prefLabel>license</skos:prefLabel>
+    </owl:AnnotationProperty>
+    
+
+
+    <!-- http://purl.org/dc/terms/modified -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/modified"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/references -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/references"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/rights -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/rights">
+        <property:AFX_0002865 rdf:resource="http://purl.org/dc/terms/"/>
+        <rdfs:isDefinedBy rdf:resource="http://purl.allotrope.org/voc/afo/REC/2026/06/curation"/>
+        <rdfs:label>rights</rdfs:label>
+        <skos:prefLabel>rights</skos:prefLabel>
+    </owl:AnnotationProperty>
+    
+
+
+    <!-- http://purl.org/dc/terms/source -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/source">
+        <property:AFX_0002865 rdf:resource="http://purl.org/dc/terms/"/>
+        <rdfs:isDefinedBy rdf:resource="http://purl.allotrope.org/voc/afo/REC/2026/06/curation"/>
+        <rdfs:label>source</rdfs:label>
+        <skos:prefLabel>source</skos:prefLabel>
+    </owl:AnnotationProperty>
+    
+
+
+    <!-- http://purl.org/dc/terms/subject -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/subject"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/title -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/title"/>
+    
+
+
+    <!-- http://www.w3.org/2000/01/rdf-schema#isDefinedBy -->
+
+    <rdf:Description rdf:about="http://www.w3.org/2000/01/rdf-schema#isDefinedBy">
+        <rdfs:isDefinedBy rdf:resource="https://www.w3.org/2000/01/rdf-schema#"/>
+        <rdfs:label xml:lang="en-us">is defined by</rdfs:label>
+        <skos:definition xml:lang="en-us">instance of rdf:Property that is used to indicate a resource defining the subject resource</skos:definition>
+        <iof-av:usageNote>This annotation is used to identify the machine readable resource that formally defines the subject resource. The object of an rdfs:isDefinedBy annotation must be a URL.</iof-av:usageNote>
+    </rdf:Description>
+    
+
+
+    <!-- http://www.w3.org/2000/01/rdf-schema#label -->
+
+    <rdf:Description rdf:about="http://www.w3.org/2000/01/rdf-schema#label">
+        <rdfs:isDefinedBy rdf:resource="https://www.w3.org/2000/01/rdf-schema#"/>
+        <rdfs:label xml:lang="en-us">label</rdfs:label>
+        <skos:definition xml:lang="en-us">instance of rdf:Property that may be used to provide a human-readable version of a resource&apos;s name</skos:definition>
+        <skos:example xml:lang="en-us">Example: If the IRI of a class was https://www.industrialontologies.org/ontology/core/Core/ManufacturedProduct, the rdfs:label might be &apos;manufactured product&apos;</skos:example>
+        <iof-av:usageNote xml:lang="en-us">The de facto use of rdfs:label is to exactly reflect (but not necessarily be exactly the same as) the local name of an element in an ontology (i.e., in OWL the &apos;local name&apos; is the final segment of the IRI after the /).</iof-av:usageNote>
+    </rdf:Description>
+    
+
+
+    <!-- http://www.w3.org/2004/02/skos/core#altLabel -->
+
+    <owl:AnnotationProperty rdf:about="http://www.w3.org/2004/02/skos/core#altLabel">
+        <rdfs:comment xml:lang="en">The range of skos:altLabel is the class of RDF plain literals.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="http://www.w3.org/2004/02/skos/core"/>
+        <rdfs:label xml:lang="en-us">alternative label</rdfs:label>
+        <skos:definition xml:lang="en-us">alternative lexical label for a resource</skos:definition>
+        <skos:example>Acronyms, abbreviations, spelling variants, and irregular plural/singular forms may be included among the alternative labels for a concept. Mis-spelled terms are normally included as hidden labels (see skos:hiddenLabel).</skos:example>
+    </owl:AnnotationProperty>
+    
+
+
+    <!-- http://www.w3.org/2004/02/skos/core#changeNote -->
+
+    <owl:AnnotationProperty rdf:about="http://www.w3.org/2004/02/skos/core#changeNote">
+        <rdfs:isDefinedBy rdf:resource="http://www.w3.org/2004/02/skos/core"/>
+        <rdfs:label>change note</rdfs:label>
+        <skos:definition>A note about a modification to a concept.</skos:definition>
+    </owl:AnnotationProperty>
+    
+
+
+    <!-- http://www.w3.org/2004/02/skos/core#definition -->
+
+    <owl:AnnotationProperty rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+        <rdfs:isDefinedBy rdf:resource="http://www.w3.org/2004/02/skos/core"/>
+        <rdfs:label>definition</rdfs:label>
+        <skos:definition>A statement or formal explanation of the meaning of a concept.</skos:definition>
+    </owl:AnnotationProperty>
+    
+
+
+    <!-- http://www.w3.org/2004/02/skos/core#editorialNote -->
+
+    <owl:AnnotationProperty rdf:about="http://www.w3.org/2004/02/skos/core#editorialNote"/>
+    
+
+
+    <!-- http://www.w3.org/2004/02/skos/core#example -->
+
+    <owl:AnnotationProperty rdf:about="http://www.w3.org/2004/02/skos/core#example">
+        <rdfs:isDefinedBy rdf:resource="http://www.w3.org/2004/02/skos/core"/>
+        <rdfs:label xml:lang="en-us">example</rdfs:label>
+        <skos:definition xml:lang="en-us">example of the use of a concept</skos:definition>
+        <iof-av:usageNote xml:lang="en-us">Use of this annotation is optional, but recommended if it will help a user understand the intended interpretation(s).
+- This annotation should use at most twice with/on a notion.
+- Additional examples or more elaborate examples should be placed in the External Documentation (using rdfs:seeAlso).</iof-av:usageNote>
+    </owl:AnnotationProperty>
+    
+
+
+    <!-- http://www.w3.org/2004/02/skos/core#note -->
+
+    <owl:AnnotationProperty rdf:about="http://www.w3.org/2004/02/skos/core#note">
+        <rdfs:isDefinedBy rdf:resource="http://www.w3.org/2004/02/skos/core"/>
+        <rdfs:label>note</rdfs:label>
+        <skos:definition>A general note, for any purpose.</skos:definition>
+        <skos:scopeNote>This property may be used directly, or as a super-property for more specific note types.</skos:scopeNote>
+    </owl:AnnotationProperty>
+    
+
+
+    <!-- http://www.w3.org/2004/02/skos/core#prefLabel -->
+
+    <owl:AnnotationProperty rdf:about="http://www.w3.org/2004/02/skos/core#prefLabel">
+        <rdfs:comment xml:lang="en">A resource has no more than one value of skos:prefLabel per language tag, and no more than one value of skos:prefLabel without language tag.</rdfs:comment>
+        <rdfs:comment xml:lang="en">The range of skos:prefLabel is the class of RDF plain literals.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="http://www.w3.org/2004/02/skos/core"/>
+        <rdfs:label>preferred label</rdfs:label>
+        <skos:definition>The preferred lexical label for a resource, in a given language.</skos:definition>
+    </owl:AnnotationProperty>
+    
+
+
+    <!-- http://www.w3.org/2004/02/skos/core#relatedMatch -->
+
+    <owl:AnnotationProperty rdf:about="http://www.w3.org/2004/02/skos/core#relatedMatch">
+        <rdfs:isDefinedBy rdf:resource="http://www.w3.org/2004/02/skos/core"/>
+        <rdfs:label>has related match</rdfs:label>
+    </owl:AnnotationProperty>
+    
+
+
+    <!-- http://www.w3.org/2004/02/skos/core#scopeNote -->
+
+    <owl:AnnotationProperty rdf:about="http://www.w3.org/2004/02/skos/core#scopeNote"/>
+    
+
+
+    <!-- https://spec.industrialontologies.org/ontology/annotation/abbreviation -->
+
+    <owl:AnnotationProperty rdf:about="https://spec.industrialontologies.org/ontology/annotation/abbreviation">
+        <rdfs:isDefinedBy rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="en-us">abbreviation</rdfs:label>
+        <skos:definition xml:lang="en-us">synonym that is an alternate short label for the resource</skos:definition>
+    </owl:AnnotationProperty>
+    
+
+
+    <!-- https://spec.industrialontologies.org/ontology/annotation/acronym -->
+
+    <owl:AnnotationProperty rdf:about="https://spec.industrialontologies.org/ontology/annotation/acronym">
+        <rdfs:isDefinedBy rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="en-us">acronym</rdfs:label>
+        <skos:definition xml:lang="en-us">an abbreviation usually formed from the initial components of a longer name or phrase</skos:definition>
+        <iof-av:usageNote xml:lang="en-us">Use this annotation when there is a commonly accepted acronym.
+
+HOWEVER: While acronyms and other abbreviations may be provided as annotations to elements in an IOF ontology, they must NOT BE USED as part of identifiers or labels, except where they have become the primary designator for a notion where the full &apos;name&apos; is no longer commonly known or recognized. (e.g. LASER: Light Amplification by Stimulated Emission of Radiation; RADAR: RAdio Detection And Ranging; MODEM: Modulator-DEModulator; SCUBA: Self-Contained Underwater Breathing Apparatus; etc),</iof-av:usageNote>
+    </owl:AnnotationProperty>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="https://spec.industrialontologies.org/ontology/annotation/acronym"/>
+        <owl:annotatedProperty rdf:resource="http://www.w3.org/2004/02/skos/core#definition"/>
+        <owl:annotatedTarget xml:lang="en-us">an abbreviation usually formed from the initial components of a longer name or phrase</owl:annotatedTarget>
+        <iof-av:adaptedFrom>https://en.wikipedia.org/wiki/Acronym</iof-av:adaptedFrom>
+    </owl:Axiom>
+    
+
+
+    <!-- https://spec.industrialontologies.org/ontology/annotation/adaptedFrom -->
+
+    <owl:AnnotationProperty rdf:about="https://spec.industrialontologies.org/ontology/annotation/adaptedFrom">
+        <rdfs:isDefinedBy rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="en-us">adapted from</rdfs:label>
+        <skos:definition xml:lang="en-us">source for the resource that was modified to create the subject resource</skos:definition>
+    </owl:AnnotationProperty>
+    
+
+
+    <!-- https://spec.industrialontologies.org/ontology/annotation/counterExample -->
+
+    <owl:AnnotationProperty rdf:about="https://spec.industrialontologies.org/ontology/annotation/counterExample">
+        <rdfs:isDefinedBy rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/</rdfs:isDefinedBy>
+        <rdfs:label>counter example</rdfs:label>
+        <skos:definition>example that refutes or disproves a concept in some scenario and is intended to demonstrate how the concept might be misused</skos:definition>
+        <iof-av:usageNote>Use of this annotation is optional, but recommended if it will help a user understand the intended interpretation(s).
+- This annotation should use at most twice with/on a notion.
+- Additional examples or more elaborate examples should be placed in the External Documentation (using rdfs:seeAlso).</iof-av:usageNote>
+    </owl:AnnotationProperty>
+    
+
+
+    <!-- https://spec.industrialontologies.org/ontology/annotation/directSource -->
+
+    <owl:AnnotationProperty rdf:about="https://spec.industrialontologies.org/ontology/annotation/directSource">
+        <rdfs:isDefinedBy rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="en-us">direct source</rdfs:label>
+        <skos:definition xml:lang="en-us">definitive source of the subject resource</skos:definition>
+    </owl:AnnotationProperty>
+    
+
+
+    <!-- https://spec.industrialontologies.org/ontology/annotation/explanatoryNote -->
+
+    <owl:AnnotationProperty rdf:about="https://spec.industrialontologies.org/ontology/annotation/explanatoryNote">
+        <rdfs:isDefinedBy rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="en-us">explanatory note</rdfs:label>
+        <skos:definition xml:lang="en-us">note that provides additional explanatory information about a given notion or resource</skos:definition>
+    </owl:AnnotationProperty>
+    
+
+
+    <!-- https://spec.industrialontologies.org/ontology/annotation/firstOrderLogicAxiom -->
+
+    <owl:AnnotationProperty rdf:about="https://spec.industrialontologies.org/ontology/annotation/firstOrderLogicAxiom">
+        <rdfs:isDefinedBy rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="en-us">first-order logic axiom</rdfs:label>
+        <skos:definition xml:lang="en-us">logic axiom annotation written in first order logic</skos:definition>
+        <iof-av:usageNote xml:lang="en-us">First-order logic axioms MAY be provided if the term is primitive (&apos;is primitive&apos; is true ) or non-primitive. A construct MAY include more than one first-order logic axiom annotation.</iof-av:usageNote>
+    </owl:AnnotationProperty>
+    
+
+
+    <!-- https://spec.industrialontologies.org/ontology/annotation/firstOrderLogicDefinition -->
+
+    <owl:AnnotationProperty rdf:about="https://spec.industrialontologies.org/ontology/annotation/firstOrderLogicDefinition">
+        <rdfs:isDefinedBy rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="en-us">first order logic definition</rdfs:label>
+        <skos:definition>logic definition that expresses the axioms of a class or an object property in first order logic</skos:definition>
+        <skos:example xml:lang="en-us">An example of a First Order Logic definition for &apos;Product&apos; might be (again bearing in mind the natural language terms appearing should be regarded as symbols in the IOF signature):
+ - Continuant(x) ∧ ¬(SpecificallyDependentContinuant(x) ∨ Person(x) ∨ Organization(x)) ∧ ∃r (ProductRole(r) ∧ hasRole(x, r))</skos:example>
+        <iof-av:usageNote xml:lang="en-us">The First Order Logic Definition annotation is comprised of the (complete) necessary and sufficient conditions.
+ - This annotation is Required for each non-primitive (aka non-axiomatic) class (i.e. unary relation) of a published IOF OWL ontology. This is the most authoritative and comprehensive definition of an IOF element. 
+ - IOF Common Logic ontologies do not require this annotation, but if included it must be logically equivalent to the Common Logic definition.
+ - A primitive (aka axiomatic) term will not have a First Order Logic definition in either an OWL or Common Logic IOF ontology.
+ - There should be at most one First Order Logic definition.
+ - The specific symbols to be used for existential and universal quantification along with those for conjunction, disjunction, negation, conditional (i.e. if-then), and equivalence will be those commonly used in the mathematical formulas and statement.
+ - Conjunction - ∧; Disjunction - ∨; Negation - ¬; Existential Quantification - ∃; Universal Quantification - ∀; Conditional - →; Equivalence - ↔; Left/Right Parentheses - (,); Left/Right Brackets - {,}.</iof-av:usageNote>
+    </owl:AnnotationProperty>
+    
+
+
+    <!-- https://spec.industrialontologies.org/ontology/annotation/isPrimitive -->
+
+    <owl:AnnotationProperty rdf:about="https://spec.industrialontologies.org/ontology/annotation/isPrimitive">
+        <rdfs:isDefinedBy rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="en-us">is primitive</rdfs:label>
+        <skos:definition xml:lang="en-us">boolean flag indicating that necessary and sufficient conditions are not provided</skos:definition>
+        <iof-av:usageNote xml:lang="en-us">&apos;is primitive&apos; must be present if the term does not have necessary and sufficient conditions and the value of the annotation must be set to true. When &apos;is primitive&apos; is set to true, a value for a &apos;primitive rationale&apos; annotation must also be provided.</iof-av:usageNote>
+    </owl:AnnotationProperty>
+    
+
+
+    <!-- https://spec.industrialontologies.org/ontology/annotation/naturalLanguageDefinition -->
+
+    <owl:AnnotationProperty rdf:about="https://spec.industrialontologies.org/ontology/annotation/naturalLanguageDefinition">
+        <rdfs:isDefinedBy rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="en-us">natural language definition</rdfs:label>
+        <skos:definition xml:lang="en-us">definition written in plain text for human understanding</skos:definition>
+        <iof-av:usageNote xml:lang="en-us">This annotation is Required for each non-primitive or non-axiomatic class of an IOF (OWL or Common Logic) ontology. 
+ - It is optional for primitive (aka axiomatic) classes since such the Elucidation annotation is required and will satisfy the role of a natural language definition.
+ - It is optional, but recommended, for relations when the intent of a relation may be misunderstood.
+ - There should be at most one.
+ - This natural language definition should be subject matter expert friendly and consistent with any formal definition or elucidation.
+ - Natural language definitions should use class and relation names with following caveats:
+ a) Relations – For those relations whose label (i.e. local identifier) consist of multiple terms hyphenate the terms of the label: e.g. &apos;hasPlan&apos; would be written as &apos;has-plan&apos;
+ b) Classes – For classes whose label has multiple distinct terms, e.g, ManufacturingOperationSpecification, separate the terms but bound them with apostrophe marks: &apos;Manufacturing Operation Specification&apos;.</iof-av:usageNote>
+    </owl:AnnotationProperty>
+    
+
+
+    <!-- https://spec.industrialontologies.org/ontology/annotation/primitiveRationale -->
+
+    <owl:AnnotationProperty rdf:about="https://spec.industrialontologies.org/ontology/annotation/primitiveRationale">
+        <rdfs:isDefinedBy rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="en-us">primitive rationale</rdfs:label>
+        <skos:definition xml:lang="en-us">reason why necessary and sufficient conditions could not be provided</skos:definition>
+        <iof-av:usageNote xml:lang="en-us">When &apos;is primitive&apos; is set to true, a value for &apos;primitive rationale&apos; must be provided. The rationale should indicate what is missing if additional work is required to define necessary and sufficient conditions.</iof-av:usageNote>
+    </owl:AnnotationProperty>
+    
+
+
+    <!-- https://spec.industrialontologies.org/ontology/annotation/semiFormalNaturalLanguageAxiom -->
+
+    <owl:AnnotationProperty rdf:about="https://spec.industrialontologies.org/ontology/annotation/semiFormalNaturalLanguageAxiom">
+        <rdfs:isDefinedBy rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="en-us">semi-formal natural language axiom</rdfs:label>
+        <skos:definition xml:lang="en-us">logic axiom expressed in natural language</skos:definition>
+        <iof-av:usageNote xml:lang="en-us">Semi-formal natural language axioms MAY be provided if the term is primitive (is primitive is true). A construct MAY include more than one semi-formal natural language axiom annotation.</iof-av:usageNote>
+    </owl:AnnotationProperty>
+    
+
+
+    <!-- https://spec.industrialontologies.org/ontology/annotation/semiFormalNaturalLanguageDefinition -->
+
+    <owl:AnnotationProperty rdf:about="https://spec.industrialontologies.org/ontology/annotation/semiFormalNaturalLanguageDefinition">
+        <rdfs:isDefinedBy rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="en-us">semi-formal natural language definition</rdfs:label>
+        <skos:definition>logic definition that expresses a first order logic definition or common logic definition in natural language</skos:definition>
+        <iof-av:usageNote xml:lang="en-us">This annotation is required if an element in an IOF OWL ontology has a First Order Logic definition or in a IOF Common Logic (where the element is defined using Common Logic).
+ - The intent of this annotation to provide a transition or bridge from the First Order Logic definition of a notion to the natural language definition. This definition is intended to help a user understand the intended interpretation of the notion.
+ - As example using the First Order Logic definition of &apos;Product&apos; above, a semi-formal translation of that might be: 
+ - Product =def. Continuant that is not a Person and not an Organization and not a Specifically Dependent Continuant and there is a Product Role that the thing has or bears.</iof-av:usageNote>
+    </owl:AnnotationProperty>
+    
+
+
+    <!-- https://spec.industrialontologies.org/ontology/annotation/synonym -->
+
+    <owl:AnnotationProperty rdf:about="https://spec.industrialontologies.org/ontology/annotation/synonym">
+        <rdfs:isDefinedBy rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="en-us">synonym</rdfs:label>
+        <skos:definition xml:lang="en-us">alternative label (designation) used for the resource in some community</skos:definition>
+    </owl:AnnotationProperty>
+    
+
+
+    <!-- https://spec.industrialontologies.org/ontology/annotation/usageNote -->
+
+    <owl:AnnotationProperty rdf:about="https://spec.industrialontologies.org/ontology/annotation/usageNote">
+        <rdfs:isDefinedBy rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://spec.industrialontologies.org/ontology/core/meta/AnnotationVocabulary/</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="en-us">usage note</rdfs:label>
+        <skos:definition xml:lang="en-us">note that provides information about how a given notion or resource is used in the ontology&apos;s context</skos:definition>
+    </owl:AnnotationProperty>
+    
+
+
+    <!-- https://w3id.org/gdmt/Sponsor -->
+
+    <owl:AnnotationProperty rdf:about="https://w3id.org/gdmt/Sponsor"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Datatypes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.w3.org/2001/XMLSchema#date -->
+
+    <rdfs:Datatype rdf:about="http://www.w3.org/2001/XMLSchema#date"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/BFO_0000177 -->
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/BFO_0000177"/>
+    
+
+
+    <!-- https://spec.industrialontologies.org/ontology/construct/hasQuality -->
+
+    <owl:ObjectProperty rdf:about="https://spec.industrialontologies.org/ontology/construct/hasQuality"/>
+    
+
+
+    <!-- https://spec.industrialontologies.org/ontology/construct/isAbout -->
+
+    <owl:ObjectProperty rdf:about="https://spec.industrialontologies.org/ontology/construct/isAbout"/>
+    
+
+
+    <!-- https://spec.industrialontologies.org/ontology/construct/qualityOf -->
+
+    <owl:ObjectProperty rdf:about="https://spec.industrialontologies.org/ontology/construct/qualityOf"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://purl.allotrope.org/ontologies/quality#AFQ_0000019 -->
+
+    <owl:Class rdf:about="http://purl.allotrope.org/ontologies/quality#AFQ_0000019">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000019"/>
+        <property:AFX_0002811 rdf:resource="http://purl.allotrope.org/ontologies/property#AFX_0001180"/>
+        <property:AFX_0002818 rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</property:AFX_0002818>
+        <obo:IAO_0000412 rdf:resource="https://purl.allotrope.org/voc/afo/merged/REC/2026/06/merged-without-qudt.ttl"/>
+        <dcterms:source>Orange Book: IUPAC Compendium of Analytical Nomenclature. Second Edition, Blackwell Scientific Publications, Oxford, 1987.</dcterms:source>
+        <dcterms:source>PAC, 1993, 65, 819. Nomenclature for chromatography (IUPAC Recommendations 1993)</dcterms:source>
+        <rdfs:isDefinedBy rdf:resource="http://purl.allotrope.org/voc/afo/domain/REC/2026/06/chromatography"/>
+        <rdfs:label>relative retention time (quality)</rdfs:label>
+        <skos:altLabel>relative retention</skos:altLabel>
+        <skos:altLabel>relative retention time</skos:altLabel>
+        <skos:definition>Relative retention time is a ratio quality of the adjusted or net retention time of a component relative to that of a standard, obtained under identical conditions. [Allotrope]</skos:definition>
+        <skos:prefLabel>relative retention time (quality)</skos:prefLabel>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.allotrope.org/ontologies/quality#AFQ_0000026 -->
+
+    <owl:Class rdf:about="http://purl.allotrope.org/ontologies/quality#AFQ_0000026">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000019"/>
+        <property:AFX_0002818 rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</property:AFX_0002818>
+        <obo:IAO_0000412 rdf:resource="https://purl.allotrope.org/voc/afo/merged/REC/2026/06/merged-without-qudt.ttl"/>
+        <rdfs:isDefinedBy rdf:resource="http://purl.allotrope.org/voc/afo/REC/2026/06/afo"/>
+        <rdfs:label>particle size (quality)</rdfs:label>
+        <skos:altLabel>granularity (material)</skos:altLabel>
+        <skos:altLabel>particle size</skos:altLabel>
+        <skos:changeNote>2020-06-22 Changed labels. [Allotrope]</skos:changeNote>
+        <skos:changeNote>2020-12-07 Moved to AFO. [Allotrope]</skos:changeNote>
+        <skos:definition>Quality of an independent continuant which describes the dimensions of an individual particle. [Allotrope]</skos:definition>
+        <skos:prefLabel>particle size (quality)</skos:prefLabel>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.allotrope.org/ontologies/quality#AFQ_0000045 -->
+
+    <owl:Class rdf:about="http://purl.allotrope.org/ontologies/quality#AFQ_0000045">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/PATO_0001035"/>
+        <rdfs:subClassOf rdf:resource="https://spec.industrialontologies.org/ontology/construct/ProcessParameter"/>
+        <obo:IAO_0000412 rdf:resource="https://purl.allotrope.org/voc/afo/merged/REC/2026/06/merged-without-qudt.ttl"/>
+        <rdfs:isDefinedBy rdf:resource="http://purl.allotrope.org/voc/afo/REC/2026/06/aft"/>
+        <rdfs:label>torque (quality)</rdfs:label>
+        <skos:altLabel>torque</skos:altLabel>
+        <skos:changeNote>2021-12-01 Changed pref label. [Allotrope]</skos:changeNote>
+        <skos:definition>A physical quality that inheres in a bearer by virtue of its rotational force. [Allotrope]</skos:definition>
+        <skos:prefLabel>torque (quality)</skos:prefLabel>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.allotrope.org/ontologies/quality#AFQ_0000209 -->
+
+    <owl:Class rdf:about="http://purl.allotrope.org/ontologies/quality#AFQ_0000209">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000019"/>
+        <obo:IAO_0000412 rdf:resource="https://purl.allotrope.org/voc/afo/merged/REC/2026/06/merged-without-qudt.ttl"/>
+        <rdfs:isDefinedBy rdf:resource="http://purl.allotrope.org/voc/afo/REC/2026/06/aft"/>
+        <rdfs:label>purity (quality)</rdfs:label>
+        <skos:altLabel>purity</skos:altLabel>
+        <skos:definition>Purity is a composition quality inhering in an bearer by virtue of the bearer lacking undesired components. [Allotrope]</skos:definition>
+        <skos:note>It is generally quantified by the sum of the mass fractions of the impurities subtracted from a theoretically pure value of 100%.</skos:note>
+        <skos:prefLabel>purity (quality)</skos:prefLabel>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.allotrope.org/ontologies/quality#AFQ_0000222 -->
+
+    <owl:Class rdf:about="http://purl.allotrope.org/ontologies/quality#AFQ_0000222">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000019"/>
+        <obo:IAO_0000412 rdf:resource="https://purl.allotrope.org/voc/afo/merged/REC/2026/06/merged-without-qudt.ttl"/>
+        <rdfs:isDefinedBy rdf:resource="http://purl.allotrope.org/voc/afo/REC/2026/06/aft"/>
+        <rdfs:label>impurity (quality)</rdfs:label>
+        <skos:altLabel>impurity</skos:altLabel>
+        <skos:definition>Impurity is a composition quality inhering in an bearer by virtue of the bearer having undesired components. [Allotrope]</skos:definition>
+        <skos:prefLabel>impurity (quality)</skos:prefLabel>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.allotrope.org/ontologies/quality#AFQ_0000244 -->
+
+    <owl:Class rdf:about="http://purl.allotrope.org/ontologies/quality#AFQ_0000244">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000019"/>
+        <property:AFX_0002808 rdf:resource="http://purl.allotrope.org/ontologies/property#AFX_0001135"/>
+        <property:AFX_0002808 rdf:resource="http://purl.obolibrary.org/obo/NCIT_C112332"/>
+        <obo:IAO_0000412 rdf:resource="https://purl.allotrope.org/voc/afo/merged/REC/2026/06/merged-without-qudt.ttl"/>
+        <rdfs:isDefinedBy rdf:resource="http://purl.allotrope.org/voc/afo/REC/2026/06/aft"/>
+        <rdfs:label>pore size</rdfs:label>
+        <skos:changeNote>2026-06-12 Changed definition. [Allotrope]</skos:changeNote>
+        <skos:definition>The average radius of the pores within a material entity. [Allotrope]</skos:definition>
+        <skos:prefLabel>pore size</skos:prefLabel>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.allotrope.org/ontologies/quality#AFQ_0000290 -->
+
+    <owl:Class rdf:about="http://purl.allotrope.org/ontologies/quality#AFQ_0000290">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000019"/>
+        <obo:IAO_0000412 rdf:resource="https://purl.allotrope.org/voc/afo/merged/REC/2026/06/merged-without-qudt.ttl"/>
+        <dcterms:license rdf:resource="http://purl.allotrope.org/voc/iupac-license"/>
+        <dcterms:rights rdf:resource="http://purl.allotrope.org/voc/iupac-copyright"/>
+        <dcterms:source>IUPAC, Compendium of Chemical Terminology, 2nd ed. (the &quot;Gold Book&quot;). Compiled by A. D. McNaught and A. Wilkinson. Blackwell Scientific Publications, Oxford (1997). Online version (2019-) created by S. J. Chalk.</dcterms:source>
+        <dcterms:source>IUPAC, Compendium of Macromolecular Nomenclature, The Purple Book, 1st ed., p. 66</dcterms:source>
+        <rdfs:isDefinedBy rdf:resource="http://purl.allotrope.org/voc/afo/domain/REC/2026/06/turbidity"/>
+        <rdfs:label>turbidity (quality)</rdfs:label>
+        <skos:altLabel>turbidity</skos:altLabel>
+        <skos:definition>Turbidity is an optical quality that is the apparent absorbance of the incident radiation due to scattering. For small particles, direct proportionality exists between turbidity and the Rayleigh ratio. [IUPAC]</skos:definition>
+        <skos:prefLabel>turbidity (quality)</skos:prefLabel>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.allotrope.org/ontologies/quality#AFQ_0000318 -->
+
+    <owl:Class rdf:about="http://purl.allotrope.org/ontologies/quality#AFQ_0000318">
+        <rdfs:subClassOf rdf:resource="https://spec.pistoiaalliance.org/cmc/ontology/CMC_1112204"/>
+        <obo:IAO_0000412 rdf:resource="https://purl.allotrope.org/voc/afo/merged/REC/2026/06/merged-without-qudt.ttl"/>
+        <rdfs:isDefinedBy rdf:resource="http://purl.allotrope.org/voc/afo/REC/2026/06/aft"/>
+        <rdfs:label>temperature rate (quality)</rdfs:label>
+        <skos:altLabel>temperature rate</skos:altLabel>
+        <skos:definition>A temperature rate is a thermal quality which describes the change in temperature over time in some material bearer. [Allotrope]</skos:definition>
+        <skos:prefLabel>temperature rate (quality)</skos:prefLabel>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.allotrope.org/ontologies/quality#AFQ_0000359 -->
+
+    <owl:Class rdf:about="http://purl.allotrope.org/ontologies/quality#AFQ_0000359">
+        <rdfs:subClassOf rdf:resource="https://spec.industrialontologies.org/ontology/construct/ProcessParameter"/>
+        <obo:IAO_0000412 rdf:resource="https://purl.allotrope.org/voc/afo/merged/REC/2026/06/merged-without-qudt.ttl"/>
+        <rdfs:isDefinedBy rdf:resource="http://purl.allotrope.org/voc/afo/REC/2026/06/aft"/>
+        <rdfs:label>rotational speed (quality)</rdfs:label>
+        <skos:definition>A rotational speed is a movement quality inhering in a bearer by virtue of the bearer&apos;s frequency of rotation. [Allotrope]</skos:definition>
+        <skos:prefLabel>rotational speed (quality)</skos:prefLabel>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.allotrope.org/ontologies/result#AFR_0000951 -->
+
+    <owl:Class rdf:about="http://purl.allotrope.org/ontologies/result#AFR_0000951">
+        <rdfs:subClassOf rdf:resource="https://spec.industrialontologies.org/ontology/construct/ProcessParameter"/>
+        <property:AFX_0002818 rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</property:AFX_0002818>
+        <obo:IAO_0000412 rdf:resource="https://purl.allotrope.org/voc/afo/merged/REC/2026/06/merged-without-qudt.ttl"/>
+        <rdfs:isDefinedBy rdf:resource="http://purl.allotrope.org/voc/afo/REC/2026/06/aft"/>
+        <rdfs:label>duration</rdfs:label>
+        <skos:altLabel>time</skos:altLabel>
+        <skos:changeNote>2019-07-04 Moved under process quantification facet in taxonomy. [Allotrope]</skos:changeNote>
+        <skos:definition>A measure of the magnitude of the time region in which the process occurs. [Allotrope]</skos:definition>
+        <skos:prefLabel>duration</skos:prefLabel>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.allotrope.org/ontologies/result#AFR_0001220 -->
+
+    <owl:Class rdf:about="http://purl.allotrope.org/ontologies/result#AFR_0001220">
+        <rdfs:subClassOf rdf:resource="https://spec.industrialontologies.org/ontology/construct/ProcessParameter"/>
+        <obo:IAO_0000412 rdf:resource="https://purl.allotrope.org/voc/afo/merged/REC/2026/06/merged-without-qudt.ttl"/>
+        <dcterms:license rdf:resource="http://purl.allotrope.org/voc/iupac-license"/>
+        <dcterms:rights rdf:resource="http://purl.allotrope.org/voc/iupac-copyright"/>
+        <dcterms:source>PAC, 1990, 62, 2167 (Glossary of atmospheric chemistry terms (Recommendations 1990))</dcterms:source>
+        <dcterms:source>PAC, 1993, 65, 819 (Nomenclature for chromatography (IUPAC Recommendations 1993))</dcterms:source>
+        <rdfs:isDefinedBy rdf:resource="http://purl.allotrope.org/voc/afo/domain/REC/2026/06/chromatography"/>
+        <rdfs:label>baseline (chromatography)</rdfs:label>
+        <skos:altLabel>baseline</skos:altLabel>
+        <skos:definition>The portion of the chromatogram recording the detector response when only the mobile phase emerges from the column. [IUPAC]</skos:definition>
+        <skos:prefLabel>baseline (chromatography)</skos:prefLabel>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.allotrope.org/ontologies/result#AFR_0002513 -->
+
+    <owl:Class rdf:about="http://purl.allotrope.org/ontologies/result#AFR_0002513">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000019"/>
+        <obo:IAO_0000412 rdf:resource="https://purl.allotrope.org/voc/afo/merged/REC/2026/06/merged-without-qudt.ttl"/>
+        <rdfs:isDefinedBy rdf:resource="http://purl.allotrope.org/voc/afo/domain/REC/2026/06/chromatography"/>
+        <rdfs:label>height equivalent to a theoretical plate</rdfs:label>
+        <skos:altLabel>HETP</skos:altLabel>
+        <skos:definition>A height equivalent to a theoretical plate is a chromatography peak facet quantifying the ratio of the absorption bed length divided by the number of theoretical plates in the absorption bed. [Wikipedia]</skos:definition>
+        <skos:prefLabel>height equivalent to a theoretical plate</skos:prefLabel>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.allotrope.org/ontologies/result#AFR_0002614 -->
+
+    <owl:Class rdf:about="http://purl.allotrope.org/ontologies/result#AFR_0002614">
+        <rdfs:subClassOf rdf:resource="https://spec.industrialontologies.org/ontology/construct/ProcessParameter"/>
+        <obo:IAO_0000412 rdf:resource="https://purl.allotrope.org/voc/afo/merged/REC/2026/06/merged-without-qudt.ttl"/>
+        <dcterms:license rdf:resource="http://purl.allotrope.org/voc/iupac-license"/>
+        <dcterms:rights rdf:resource="http://purl.allotrope.org/voc/iupac-copyright"/>
+        <dcterms:source>IUPAC. Compendium of Chemical Terminology, 2nd ed. (the &quot;Gold Book&quot;). Compiled by A. D. McNaught and A. Wilkinson. Blackwell Scientific Publications, Oxford (1997).</dcterms:source>
+        <rdfs:isDefinedBy rdf:resource="http://purl.allotrope.org/voc/afo/REC/2026/06/afo"/>
+        <rdfs:label>relative humidity</rdfs:label>
+        <skos:definition>Relative humidity is the ratio, often expressed as a percentage, of the partial pressure of water in the atmosphere at some observed temperature, to the saturation vapor pressure of pure water at this temperature. [IUPAC]</skos:definition>
+        <skos:prefLabel>relative humidity</skos:prefLabel>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.allotrope.org/ontologies/result#AFR_0002812 -->
+
+    <owl:Class rdf:about="http://purl.allotrope.org/ontologies/result#AFR_0002812">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/PATO_0000918"/>
+        <rdfs:subClassOf rdf:resource="https://spec.pistoiaalliance.org/cmc/ontology/CMC_1112300"/>
+        <obo:IAO_0000412 rdf:resource="https://purl.allotrope.org/voc/afo/merged/REC/2026/06/merged-without-qudt.ttl"/>
+        <dcterms:license rdf:resource="http://purl.allotrope.org/voc/iupac-license"/>
+        <dcterms:rights rdf:resource="http://purl.allotrope.org/voc/iupac-copyright"/>
+        <rdfs:isDefinedBy rdf:resource="http://purl.allotrope.org/voc/afo/domain/REC/2026/06/chromatography"/>
+        <rdfs:label>chromatography column void volume</rdfs:label>
+        <skos:altLabel>V0</skos:altLabel>
+        <skos:altLabel>interparticle volume of the column</skos:altLabel>
+        <skos:altLabel>interstitial volume</skos:altLabel>
+        <skos:altLabel>void volume</skos:altLabel>
+        <skos:changeNote>2026-06-12 Changed prefLabel. [Allotrope]</skos:changeNote>
+        <skos:definition>A void volume is the volume occupied by the mobile phase between the particles in the packed section of a column. [IUPAC]</skos:definition>
+        <skos:note>In gas chromatography, the symbol V_G may be used for the interparticle volume of the column. In the ideal case, neglecting any extra-column volume, V_G is equal to the corrected gas hold-up volume (V0_M).
+V_G = V0_M = V_M
+[IUPAC]</skos:note>
+        <skos:note>In liquid chromatography, the interparticle volume is equal to the mobile-phase hold-up volume (V_M) in the ideal case, neglecting any extra-column volume. [IUPAC]</skos:note>
+        <skos:prefLabel>chromatography column void volume</skos:prefLabel>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/BFO_0000019 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/BFO_0000019">
+        <obo:IAO_0000412 rdf:resource="http://purl.obolibrary.org/obo/bfo.owl"/>
+        <dc:identifier>055-BFO</dc:identifier>
+        <rdfs:label xml:lang="en">quality</rdfs:label>
+        <skos:definition xml:lang="en">(Elucidation) a quality is a specifically dependent continuant that, in contrast to roles and dispositions, does not require any further process in order to be realized</skos:definition>
+        <skos:example xml:lang="en">The colour of a tomato, the ambient temperature of this portion of air, the length of the circumference of your waist, the shape of your nose, the shape of your nostril, the mass of this piece of gold.</skos:example>
+        <skos:prefLabel xml:lang="en">quality</skos:prefLabel>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/BFO_0000144 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/BFO_0000144">
+        <obo:IAO_0000412 rdf:resource="https://spec.industrialontologies.org/ontology/202602/biopharma/AboutIOFProd/"/>
+        <rdfs:isDefinedBy>https://spec.industrialontologies.org/ontology/core/Core/</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="en">process profile</rdfs:label>
+        <skos:example>temperature profile of a heating process, wind speed profile of a turbine, fuel consumption profile of a boiling pricess, RPM profile of a engine, noise profile of a transmission process, profile of daily average throughput of a production process, count-per-minute profile of a pick-n-place process</skos:example>
+        <iof-av:counterExample>maximum temperature of a heating process, average speed of a vehicle trip, total energy consumed during a batch, peak pressure in a reactor, overall throughput of a production run, speed of the car at time t</iof-av:counterExample>
+        <iof-av:directSource>http://purl.obolibrary.org/obo (BFO 2.0)</iof-av:directSource>
+        <iof-av:explanatoryNote>1) Process profiles capture the attributes (called &quot;structural dimension&quot;) of a process that we may use to compare processes, e.g., how fast something moves or how its temperature changes. Two movement process can be compared by comparing the speed profiles of two processes.
+
+2) Process profile types represent common attributes of many different types of processes.. For example, profile of temperature in any heating process, profile of pressure in a piston cycle or pneumatic system. Domain and application-specific taxonomies of process profile need be developed to catalog these subtypes.</iof-av:explanatoryNote>
+        <iof-av:firstOrderLogicAxiom>∀p, p&apos;, x (processProfileOf(p,x) ∧ temporalPartOf(p&apos;,p) → ∃x&apos; (processProfileOf(p&apos;,x&apos;) ∧ temporalPartOf(x&apos;,x)))</iof-av:firstOrderLogicAxiom>
+        <iof-av:firstOrderLogicDefinition>ProcessProfile(x) ↔ ∃y (Process(y) ∧ processProfileOf(x, y))</iof-av:firstOrderLogicDefinition>
+        <iof-av:naturalLanguageDefinition xml:lang="en-us">process that is proper part of another process and that captures the time-dependent behavior of some attribute of that process</iof-av:naturalLanguageDefinition>
+        <iof-av:semiFormalNaturalLanguageAxiom xml:lang="en">if p is &apos;process profile of&apos; x and p′ is a &apos;temporal part of&apos; p, then there exists some x′ such that p′ is &apos;process profile of&apos; x′ and x′ is a &apos;temporal part of&apos; x</iof-av:semiFormalNaturalLanguageAxiom>
+        <iof-av:semiFormalNaturalLanguageDefinition>every instance of &apos;process profile&apos; is defined as exactly an instance that is &apos;process profile of&apos; some &apos;process&apos;</iof-av:semiFormalNaturalLanguageDefinition>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/PATO_0000033 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/PATO_0000033">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000019"/>
+        <property:AFX_0002818 rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</property:AFX_0002818>
+        <obo:IAO_0000412 rdf:resource="https://purl.allotrope.org/voc/afo/merged/REC/2026/06/merged-without-qudt.ttl"/>
+        <dcterms:source>Green Book, 2nd ed.: IUPAC Quantities, Units and Symbols in Physical Chemistry. Second Edition, Blackwell Scientific Publications, Oxford, 1993.</dcterms:source>
+        <rdfs:isDefinedBy rdf:resource="http://purl.allotrope.org/voc/afo/REC/2026/06/aft"/>
+        <rdfs:label>concentration (quality)</rdfs:label>
+        <skos:changeNote>2019-08-19 Changed pref label. [Allotrope]</skos:changeNote>
+        <skos:changeNote>2019-08-29 Changed definition. [Allotrope]</skos:changeNote>
+        <skos:definition>Concentration is a molecular quality inhering in a substance by virtue of the amount of the bearer&apos;s there is mixed with another substance. [PATO]</skos:definition>
+        <skos:prefLabel>concentration (quality)</skos:prefLabel>
+        <iof-av:directSource rdf:resource="http://purl.obolibrary.org/obo/pato-owl"/>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/PATO_0000048 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/PATO_0000048">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000019"/>
+        <obo:IAO_0000412 rdf:resource="https://purl.allotrope.org/voc/afo/merged/REC/2026/06/merged-without-qudt.ttl"/>
+        <rdfs:isDefinedBy rdf:resource="http://purl.allotrope.org/voc/afo/REC/2026/06/aft"/>
+        <rdfs:label>hardness (quality)</rdfs:label>
+        <skos:definition>A physical quality inhering in a bearer by virtue of the bearer&apos;s resistance to pressure, being broken, or pierced.</skos:definition>
+        <skos:prefLabel>hardness (quality)</skos:prefLabel>
+        <iof-av:directSource rdf:resource="http://purl.obolibrary.org/obo/pato-owl"/>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/PATO_0000125 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/PATO_0000125">
+        <rdfs:subClassOf rdf:resource="https://spec.industrialontologies.org/ontology/construct/ProcessParameter"/>
+        <property:AFX_0002818 rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</property:AFX_0002818>
+        <obo:IAO_0000412 rdf:resource="https://purl.allotrope.org/voc/afo/merged/REC/2026/06/merged-without-qudt.ttl"/>
+        <rdfs:isDefinedBy rdf:resource="http://purl.allotrope.org/voc/afo/REC/2026/06/aft"/>
+        <rdfs:label>mass (quality)</rdfs:label>
+        <skos:altLabel>mass</skos:altLabel>
+        <skos:changeNote>2019-08-19 Changed pref label. [Allotrope]</skos:changeNote>
+        <skos:changeNote>2019-09-09 Changed pref label for uniqueness. [Allotrope]</skos:changeNote>
+        <skos:definition>A physical quality that inheres in a bearer by virtue of the proportion of the bearer&apos;s amount of matter. [PATO]</skos:definition>
+        <skos:prefLabel>mass (quality)</skos:prefLabel>
+        <iof-av:directSource rdf:resource="http://purl.obolibrary.org/obo/pato-owl"/>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/PATO_0000146 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/PATO_0000146">
+        <rdfs:subClassOf rdf:resource="https://spec.industrialontologies.org/ontology/construct/ProcessParameter"/>
+        <obo:IAO_0000412 rdf:resource="https://purl.allotrope.org/voc/afo/merged/REC/2026/06/merged-without-qudt.ttl"/>
+        <rdfs:isDefinedBy rdf:resource="http://purl.allotrope.org/voc/afo/REC/2026/06/aft"/>
+        <rdfs:label>temperature (quality)</rdfs:label>
+        <skos:altLabel>temperature</skos:altLabel>
+        <skos:changeNote>2019-08-19 Changed pref label. [Allotrope]</skos:changeNote>
+        <skos:definition>A physical quality of the thermal energy of a system. [PATO]</skos:definition>
+        <skos:prefLabel>temperature (quality)</skos:prefLabel>
+        <iof-av:directSource rdf:resource="http://purl.obolibrary.org/obo/pato.owl"/>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/PATO_0000915 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/PATO_0000915">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000019"/>
+        <obo:IAO_0000412 rdf:resource="https://purl.allotrope.org/voc/afo/merged/REC/2026/06/merged-without-qudt.ttl"/>
+        <rdfs:isDefinedBy rdf:resource="http://purl.allotrope.org/voc/afo/REC/2026/06/aft"/>
+        <rdfs:label>thickness (quality)</rdfs:label>
+        <skos:altLabel>thickness</skos:altLabel>
+        <skos:changeNote>2019-08-19 Changed pref label. [Allotrope]</skos:changeNote>
+        <skos:definition>A 1-D extent quality which is equal to the dimension through an object as opposed to its length or width. [PATO]</skos:definition>
+        <skos:prefLabel>thickness (quality)</skos:prefLabel>
+        <iof-av:directSource rdf:resource="http://purl.obolibrary.org/obo/pato-owl"/>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/PATO_0000918 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/PATO_0000918">
+        <rdfs:subClassOf rdf:resource="https://spec.industrialontologies.org/ontology/construct/ProcessParameter"/>
+        <property:AFX_0002818 rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</property:AFX_0002818>
+        <obo:IAO_0000412 rdf:resource="https://purl.allotrope.org/voc/afo/merged/REC/2026/06/merged-without-qudt.ttl"/>
+        <rdfs:isDefinedBy rdf:resource="http://purl.allotrope.org/voc/afo/REC/2026/06/aft"/>
+        <rdfs:label>volume (quality)</rdfs:label>
+        <skos:altLabel>volume</skos:altLabel>
+        <skos:altLabel>volume (datum)</skos:altLabel>
+        <skos:changeNote>2019-08-19 Changed pref label. [Allotrope]</skos:changeNote>
+        <skos:definition>A volume datum is a quality quantification facet that quantifies some amount of 3-dimensional space an entity occupies. [Allotrope]</skos:definition>
+        <skos:prefLabel>volume (quality)</skos:prefLabel>
+        <iof-av:directSource rdf:resource="http://purl.obolibrary.org/obo/pato.owl"/>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/PATO_0001024 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/PATO_0001024">
+        <rdfs:subClassOf rdf:resource="https://spec.industrialontologies.org/ontology/construct/ProcessParameter"/>
+        <obo:IAO_0000412 rdf:resource="https://purl.allotrope.org/voc/afo/merged/REC/2026/06/merged-without-qudt.ttl"/>
+        <rdfs:label>power (quality)</rdfs:label>
+        <skos:altLabel>power</skos:altLabel>
+        <skos:definition>Power is a physical quality inhering in a bearer by virtue of the bearer&apos;s rate of doing work. [PATO]</skos:definition>
+        <skos:prefLabel>power (quality)</skos:prefLabel>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/PATO_0001025 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/PATO_0001025">
+        <rdfs:subClassOf rdf:resource="https://spec.industrialontologies.org/ontology/construct/ProcessParameter"/>
+        <obo:IAO_0000412 rdf:resource="https://purl.allotrope.org/voc/afo/merged/REC/2026/06/merged-without-qudt.ttl"/>
+        <rdfs:isDefinedBy rdf:resource="http://purl.allotrope.org/voc/afo/REC/2026/06/aft"/>
+        <rdfs:label>pressure (quality)</rdfs:label>
+        <skos:altLabel>pressure</skos:altLabel>
+        <skos:changeNote>2019-09-20 Changed pref label for uniqueness. [Allotrope]</skos:changeNote>
+        <skos:definition>A physical quality that inheres in a bearer by virtue of the bearer&apos;s amount of force per unit area it exerts.</skos:definition>
+        <skos:prefLabel>pressure (quality)</skos:prefLabel>
+        <iof-av:directSource rdf:resource="http://purl.obolibrary.org/obo/pato-owl"/>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/PATO_0001035 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/PATO_0001035">
+        <rdfs:subClassOf rdf:resource="https://spec.industrialontologies.org/ontology/construct/ProcessParameter"/>
+        <obo:IAO_0000412 rdf:resource="https://purl.allotrope.org/voc/afo/merged/REC/2026/06/merged-without-qudt.ttl"/>
+        <rdfs:isDefinedBy rdf:resource="http://purl.allotrope.org/voc/afo/REC/2026/06/aft"/>
+        <rdfs:label>force (quality)</rdfs:label>
+        <skos:altLabel>force</skos:altLabel>
+        <skos:altLabel>force amplitude</skos:altLabel>
+        <skos:changeNote>2021-12-01 Changed pref label. [Allotrope]</skos:changeNote>
+        <skos:definition>A physical quality inhering in a bearer by virtue of the bearer&apos;s rate of change of momentum. [PATO]</skos:definition>
+        <skos:prefLabel>force (quality)</skos:prefLabel>
+        <iof-av:directSource rdf:resource="http://purl.obolibrary.org/obo/pato-owl"/>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/PATO_0001334 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/PATO_0001334">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000019"/>
+        <property:AFX_0002818 rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</property:AFX_0002818>
+        <obo:IAO_0000412 rdf:resource="https://purl.allotrope.org/voc/afo/merged/REC/2026/06/merged-without-qudt.ttl"/>
+        <rdfs:isDefinedBy rdf:resource="http://purl.allotrope.org/voc/afo/REC/2026/06/aft"/>
+        <rdfs:label>diameter (quality)</rdfs:label>
+        <skos:altLabel>diameter</skos:altLabel>
+        <skos:changeNote>2019-08-19 Changed pref label. [Allotrope]</skos:changeNote>
+        <skos:definition>A length quality which is equal to the length of any straight line segment that passes through the center of a circle and whose endpoints are on the circular boundary. [PATO]</skos:definition>
+        <skos:prefLabel>diameter (quality)</skos:prefLabel>
+        <iof-av:directSource rdf:resource="http://purl.obolibrary.org/obo/pato-owl"/>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/PATO_0001574 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/PATO_0001574">
+        <rdfs:subClassOf rdf:resource="https://spec.pistoiaalliance.org/cmc/ontology/CMC_1112204"/>
+        <obo:IAO_0000412 rdf:resource="https://purl.allotrope.org/voc/afo/merged/REC/2026/06/merged-without-qudt.ttl"/>
+        <dcterms:source rdf:resource="https://en.wikipedia.org/wiki/Volumetric_flow_rate"/>
+        <rdfs:isDefinedBy rdf:resource="http://purl.allotrope.org/voc/afo/REC/2026/06/aft"/>
+        <rdfs:label>flow rate (quality)</rdfs:label>
+        <skos:altLabel>flow rate</skos:altLabel>
+        <skos:changeNote>2019-09-20 Changed definition. [Allotrope]</skos:changeNote>
+        <skos:changeNote>2019-09-20 Changed pref label for uniqueness. [Allotrope]</skos:changeNote>
+        <skos:definition>A physical quality inhering in a bearer by virtue of the bearer&apos;s motion through a surface per time. [Allotrope]</skos:definition>
+        <skos:prefLabel>flow rate (quality)</skos:prefLabel>
+        <iof-av:directSource rdf:resource="http://purl.obolibrary.org/obo/pato-owl"/>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/PATO_0001842 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/PATO_0001842">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000019"/>
+        <property:AFX_0002808 rdf:resource="http://semanticscience.org/resource/CHEMINF_000442"/>
+        <property:AFX_0002818 rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</property:AFX_0002818>
+        <obo:IAO_0000412 rdf:resource="https://purl.allotrope.org/voc/afo/merged/REC/2026/06/merged-without-qudt.ttl"/>
+        <rdfs:isDefinedBy rdf:resource="http://purl.allotrope.org/voc/afo/REC/2026/06/aft"/>
+        <rdfs:label>pH (quality)</rdfs:label>
+        <skos:altLabel>pH</skos:altLabel>
+        <skos:changeNote>2019-08-19 Changed pref label. [Allotrope]</skos:changeNote>
+        <skos:changeNote>2019-08-29 Changed definition. [Allotrope]</skos:changeNote>
+        <skos:definition>A concentration quality inhering in a bearer by virtue of the bearer&apos;s containing acid (hydrogen ions). [PATO]</skos:definition>
+        <skos:prefLabel>pH (quality)</skos:prefLabel>
+        <iof-av:directSource rdf:resource="http://purl.obolibrary.org/obo/pato-owl"/>
+    </owl:Class>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/PATO_0002027 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/PATO_0002027">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000019"/>
+        <obo:IAO_0000412 rdf:resource="https://purl.allotrope.org/voc/afo/merged/REC/2026/06/merged-without-qudt.ttl"/>
+        <rdfs:isDefinedBy rdf:resource="http://purl.allotrope.org/voc/afo/REC/2026/06/aft"/>
+        <rdfs:label>osmolality (quality)</rdfs:label>
+        <skos:altLabel>osmolality</skos:altLabel>
+        <skos:changeNote>2019-08-19 Changed pref label. [Allotrope]</skos:changeNote>
+        <skos:changeNote>2019-08-29 Changed definition. [Allotrope]</skos:changeNote>
+        <skos:definition>A concentration quality inhering in a bearer by virtue of the bearer&apos;s amount of osmoles of solute per kilogram of solvent. [PATO]</skos:definition>
+        <skos:prefLabel>osmolality (quality)</skos:prefLabel>
+        <iof-av:directSource rdf:resource="http://purl.obolibrary.org/obo/pato-owl"/>
+    </owl:Class>
+    
+
+
+    <!-- http://semanticscience.org/resource/SIO_010056 -->
+
+    <owl:Class rdf:about="http://semanticscience.org/resource/SIO_010056">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000019"/>
+        <obo:IAO_0000412 rdf:resource="http://semanticscience.org/ontology/sio/v1.61/sio-release.owl"/>
+        <dc:identifier>SIO_010056</dc:identifier>
+        <dcterms:description xml:lang="en">A phenotype is an observable characteristic of an individual.</dcterms:description>
+        <rdfs:isDefinedBy rdf:resource="http://semanticscience.org/ontology/sio.owl"/>
+        <rdfs:label xml:lang="en">phenotype</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- https://spec.industrialontologies.org/ontology/construct/CriticalProcessParameter -->
+
+    <owl:Class rdf:about="https://spec.industrialontologies.org/ontology/construct/CriticalProcessParameter">
+        <rdfs:subClassOf rdf:resource="https://spec.industrialontologies.org/ontology/construct/ProcessParameter"/>
+        <obo:IAO_0000412 rdf:resource="https://spec.industrialontologies.org/ontology/202602/biopharma/AboutIOFProd/"/>
+        <rdfs:isDefinedBy rdf:resource="https://spec.industrialontologies.org/ontology/biopharma/BiopharmaParameter/"/>
+        <rdfs:label xml:lang="en-us">critical process parameter</rdfs:label>
+        <skos:example>pH during the viral inactivation process; temperature during the fermentation process; agitation speed during the cell culture mixing step</skos:example>
+        <iof-av:abbreviation>CPP</iof-av:abbreviation>
+        <iof-av:explanatoryNote>See the expanded definition under the corresponding specification class. The term is formalized here as a defined class by referring to its corresponding specification class and exists primarily for ontological modeling and implementation convenience.</iof-av:explanatoryNote>
+        <iof-av:firstOrderLogicDefinition>CriticalProcessParameter(x) ↔ ∃s(CriticalProcessParameterSpecification(s) ∧ prescribedBy(x, s)) ∧ (TemporalRegion(x) ∨ ProcessProfile(x) ∨ Quality(x))</iof-av:firstOrderLogicDefinition>
+        <iof-av:naturalLanguageDefinition xml:lang="en-us">process profile or temporal region or quality prescribed by a critical process parameter specification</iof-av:naturalLanguageDefinition>
+        <iof-av:semiFormalNaturalLanguageDefinition>every instance of &apos;critical process parameter&apos; is defined as exactly an instance that is either a &apos;temporal region&apos; or a &apos;process profile&apos; or &apos;quality&apos; and that is &apos;prescribed by&apos; some &apos;critical process parameter specification&apos;</iof-av:semiFormalNaturalLanguageDefinition>
+    </owl:Class>
+    
+
+
+    <!-- https://spec.industrialontologies.org/ontology/construct/CriticalProcessParameterSpecification -->
+
+    <owl:Class rdf:about="https://spec.industrialontologies.org/ontology/construct/CriticalProcessParameterSpecification">
+        <rdfs:subClassOf rdf:resource="https://spec.industrialontologies.org/ontology/construct/ProcessParameterSpecification"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://spec.industrialontologies.org/ontology/construct/isAbout"/>
+                <owl:someValuesFrom rdf:resource="https://spec.industrialontologies.org/ontology/construct/CriticalQualityAttributeSpecification"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <owl:disjointWith rdf:resource="https://spec.industrialontologies.org/ontology/construct/KeyProcessParameterSpecification"/>
+        <obo:IAO_0000412 rdf:resource="https://spec.industrialontologies.org/ontology/202602/biopharma/AboutIOFProd/"/>
+        <rdfs:isDefinedBy rdf:resource="https://spec.industrialontologies.org/ontology/biopharma/BiopharmaParameter/"/>
+        <rdfs:label xml:lang="en-us">critical process parameter specification</rdfs:label>
+        <skos:example>pH specification for the viral inactivation process, due to its impact on the viral clearance capability of the intermediate; temperature specification for the fermentation process, which affects product titer and impurity levels; agitation speed specification for the cell culture mixing step, where excessive shear stress can impact cell viability and product quality;</skos:example>
+        <iof-av:adaptedFrom>https://database.ich.org/sites/default/files/Q8%28R2%29%20Guideline.pdf</iof-av:adaptedFrom>
+        <iof-av:explanatoryNote>FROM ICH: process parameter specification whose variability has an impact on a critical quality attribute and, therefore, should be monitored or controlled to ensure the process obtains the desired quality</iof-av:explanatoryNote>
+        <iof-av:firstOrderLogicAxiom>CriticalProcessParameterSpecification(x) → ProcessParameterSpecification(x) ∧ ∃y (CriticalQualityAttributeSpecification(y) ∧ isAbout(x, y))</iof-av:firstOrderLogicAxiom>
+        <iof-av:isPrimitive rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</iof-av:isPrimitive>
+        <iof-av:naturalLanguageDefinition xml:lang="en-us">process parameter specification that prescribes a variable which has an impact on a critical quality attribute</iof-av:naturalLanguageDefinition>
+        <iof-av:primitiveRationale>There are insufficient constructs to have a set of necessary and sufficient conditions. In particular criticality determination is missing as well as a more semantically specific connection to a critical quality attribute specification</iof-av:primitiveRationale>
+        <iof-av:semiFormalNaturalLanguageAxiom>if x is a &apos;critical process parameter specification&apos; then x is a &apos;process parameter specification&apos; and x &apos;is about&apos; some &apos;critical quality attribute specification&apos;</iof-av:semiFormalNaturalLanguageAxiom>
+    </owl:Class>
+    
+
+
+    <!-- https://spec.industrialontologies.org/ontology/construct/CriticalQualityAttributeSpecification -->
+
+    <owl:Class rdf:about="https://spec.industrialontologies.org/ontology/construct/CriticalQualityAttributeSpecification">
+        <rdfs:subClassOf rdf:resource="https://spec.industrialontologies.org/ontology/construct/QualityAttributeSpecification"/>
+        <obo:IAO_0000412 rdf:resource="https://spec.industrialontologies.org/ontology/202602/biopharma/AboutIOFProd/"/>
+        <rdfs:isDefinedBy rdf:resource="https://spec.industrialontologies.org/ontology/biopharma/BiopharmaParameter/"/>
+        <rdfs:label xml:lang="en-us">critical quality attribute specification</rdfs:label>
+        <skos:example>host-cell protein impurity specification in the clarified lysate;aggregate level specification for the purified monoclonal antibody; endotoxin level specification for the filled drug product; glycan profile specification for the monoclonal antibody drug substance</skos:example>
+        <iof-av:adaptedFrom>https://database.ich.org/sites/default/files/Q8%28R2%29%20Guideline.pdf</iof-av:adaptedFrom>
+        <iof-av:explanatoryNote>1) From ICH: critical quality attribute is a physical, chemical, biological or microbiological property or characteristic that should be within an appropriate limit, range, or distribution to ensure the desired product quality.
+The  deviations of CQAs beyond defined limits have significant adverse impacts on product quality and, therefore, mandate stringent control, monitoring, and validation measures.
+2) This specification serves as a formal constraint on a quality attribute that is critical to product performance, safety, or efficacy, and is used to assess the acceptability of materials or products in manufacturing and quality control processes.
+3) Critical quality attributes are monitored throghout the manufacturing process and as such are measured on attributes of both final products and intermediate materials generated or used during the product production process .</iof-av:explanatoryNote>
+        <iof-av:firstOrderLogicAxiom>CriticalQualityAttributeSpecification(x) → QualityAttributeSpecification(x)</iof-av:firstOrderLogicAxiom>
+        <iof-av:isPrimitive rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</iof-av:isPrimitive>
+        <iof-av:naturalLanguageDefinition xml:lang="en-us">quality attribute specifications that prescribes some quality, capability, constitution, or composition deemed critical to ensuring safety, efficacy, or performance of a material product</iof-av:naturalLanguageDefinition>
+        <iof-av:primitiveRationale>There are insufficient constructs to create necessary and sufficient conditions. In particular criticality determination is missing</iof-av:primitiveRationale>
+        <iof-av:semiFormalNaturalLanguageAxiom>if x is a &apos;critical quality attribute specification&apos; then x is a &apos;quality attribute specification&apos;</iof-av:semiFormalNaturalLanguageAxiom>
+    </owl:Class>
+    
+
+
+    <!-- https://spec.industrialontologies.org/ontology/construct/KeyPerformanceIndicator -->
+
+    <owl:Class rdf:about="https://spec.industrialontologies.org/ontology/construct/KeyPerformanceIndicator">
+        <rdfs:subClassOf rdf:resource="https://spec.industrialontologies.org/ontology/construct/PerformanceIndicator"/>
+        <obo:IAO_0000412 rdf:resource="https://spec.industrialontologies.org/ontology/202602/biopharma/AboutIOFProd/"/>
+        <rdfs:isDefinedBy rdf:resource="https://spec.industrialontologies.org/ontology/biopharma/BiopharmaParameter/"/>
+        <rdfs:label xml:lang="en-us">key performance indicator</rdfs:label>
+        <skos:example>average deviation rate per production step due to CPP excursions; yield consistency over successive purification runs; final harvest titer for a specific production batch; Viral clearance log reduction amount for the purification step; batch release time within the specified regulatory window</skos:example>
+        <iof-av:explanatoryNote>See the expanded definition under the corresponding specification class. The term is formalized here as a defined class by referring to its corresponding specification class and exists primarily for ontological modeling and implementation convenience.</iof-av:explanatoryNote>
+        <iof-av:firstOrderLogicDefinition>KeyPerformanceIndicator(x) ↔ ∃s(KeyPerfornanceIndicatorSpecification(s) ∧ prescribedBy(x, s)) ∧ (TemporalRegion(x) ∨ ProcessProfile(x) ∨ Quality(x) v ProcessCharacteristic(x))</iof-av:firstOrderLogicDefinition>
+        <iof-av:naturalLanguageDefinition xml:lang="en-us">process profile, temporal region, quality or process characteristic prescribed by a key performance indicator specification</iof-av:naturalLanguageDefinition>
+        <iof-av:semiFormalNaturalLanguageDefinition>every instance of &apos;key performance indicator&apos; is defined as exactly an instance that is either a &apos;temporal region&apos; or a &apos;process profile&apos; or &apos;quality&apos; or &apos;process characterstic&apos; and that is &apos;prescribed by&apos; some &apos;key performance indicator specification&apos;</iof-av:semiFormalNaturalLanguageDefinition>
+    </owl:Class>
+    
+
+
+    <!-- https://spec.industrialontologies.org/ontology/construct/KeyProcessParameter -->
+
+    <owl:Class rdf:about="https://spec.industrialontologies.org/ontology/construct/KeyProcessParameter">
+        <rdfs:subClassOf rdf:resource="https://spec.industrialontologies.org/ontology/construct/ProcessParameter"/>
+        <obo:IAO_0000412 rdf:resource="https://spec.industrialontologies.org/ontology/202602/biopharma/AboutIOFProd/"/>
+        <rdfs:isDefinedBy rdf:resource="https://spec.industrialontologies.org/ontology/biopharma/BiopharmaParameter/"/>
+        <rdfs:label xml:lang="en-us">key process parameter</rdfs:label>
+        <skos:example>temperature during media hold; buffer addition flow rate during diafiltration</skos:example>
+        <iof-av:explanatoryNote>See the expanded definition under the corresponding specification class. The term is formalized here as a defined class by referring to its corresponding specification class and exists primarily for ontological modeling and implementation convenience.</iof-av:explanatoryNote>
+        <iof-av:firstOrderLogicDefinition>KeyProcessParameter(x) ↔ ∃s(KeyProcessParameterSpecification(s) ∧ prescribedBy(x, s)) ∧ (TemporalRegion(x) ∨ ProcessProfile(x) ∨ Quality(x))</iof-av:firstOrderLogicDefinition>
+        <iof-av:naturalLanguageDefinition xml:lang="en-us">process profile or temporal region or quality prescribed by a key process parameter specification</iof-av:naturalLanguageDefinition>
+        <iof-av:semiFormalNaturalLanguageDefinition>every instance of &apos;key process parameter&apos; is defined as exactly an instance that is either a &apos;temporal region&apos; or a &apos;process profile&apos; or &apos;quality&apos; and that is &apos;prescribed by&apos; some &apos;key process parameter specification&apos;</iof-av:semiFormalNaturalLanguageDefinition>
+    </owl:Class>
+    
+
+
+    <!-- https://spec.industrialontologies.org/ontology/construct/KeyProcessParameterSpecification -->
+
+    <owl:Class rdf:about="https://spec.industrialontologies.org/ontology/construct/KeyProcessParameterSpecification">
+        <rdfs:subClassOf rdf:resource="https://spec.industrialontologies.org/ontology/construct/ProcessParameterSpecification"/>
+        <obo:IAO_0000412 rdf:resource="https://spec.industrialontologies.org/ontology/202602/biopharma/AboutIOFProd/"/>
+        <rdfs:isDefinedBy rdf:resource="https://spec.industrialontologies.org/ontology/biopharma/BiopharmaParameter/"/>
+        <rdfs:label xml:lang="en-us">key process parameter specification</rdfs:label>
+        <skos:example>temperature specification for media hold, which is necessary to prevent microbial growth without affecting downstream CQAs; flow rate specification for diafiltration buffer addition, important for maintaining steady-state conditions but not directly impacting product purity;</skos:example>
+        <iof-av:adaptedFrom>https://www.biophorum.com/wp-content/uploads/bp_downloads/CPV-Case-Study-Interactive-Version.pdf</iof-av:adaptedFrom>
+        <iof-av:firstOrderLogicAxiom>KeyProcessParameterSpecification(x) → ProcessParameterSpecification(x)</iof-av:firstOrderLogicAxiom>
+        <iof-av:isPrimitive rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</iof-av:isPrimitive>
+        <iof-av:naturalLanguageDefinition xml:lang="en-us">process parameter specification that prescribes a variable which must be tightly controlled to ensure process consistency and that does not directly impact any critical quality attribute</iof-av:naturalLanguageDefinition>
+        <iof-av:primitiveRationale>There are insufficient constructs to create necessary and sufficient conditions.</iof-av:primitiveRationale>
+        <iof-av:semiFormalNaturalLanguageAxiom>if x is a &apos;key process parameter specification&apos; then x is a &apos;process parameter specification&apos;</iof-av:semiFormalNaturalLanguageAxiom>
+    </owl:Class>
+    
+
+
+    <!-- https://spec.industrialontologies.org/ontology/construct/KeyProcessPerformanceIndicator -->
+
+    <owl:Class rdf:about="https://spec.industrialontologies.org/ontology/construct/KeyProcessPerformanceIndicator">
+        <rdfs:comment>DEPRECATED indicator (3.8) of performance deemed by an organization (3.16) to be significant and giving prominence and attention to certain aspects</rdfs:comment>
+        <rdfs:comment>Unresolvable resource, imported from non official released 202401.</rdfs:comment>
+        <rdfs:label>DEPRECATED key process performance indicator</rdfs:label>
+        <rdfs:seeAlso rdf:resource="https://spec.pistoiaalliance.org/cmc/ontology/CMC_1112302"/>
+        <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    </owl:Class>
+    
+
+
+    <!-- https://spec.industrialontologies.org/ontology/construct/PerformanceIndicator -->
+
+    <owl:Class rdf:about="https://spec.industrialontologies.org/ontology/construct/PerformanceIndicator">
+        <obo:IAO_0000412 rdf:resource="https://spec.industrialontologies.org/ontology/202602/biopharma/AboutIOFProd/"/>
+        <rdfs:isDefinedBy rdf:resource="https://spec.industrialontologies.org/ontology/biopharma/BiopharmaParameter/"/>
+        <rdfs:label xml:lang="en-us">performance indicator</rdfs:label>
+        <skos:example>Yearly sales, monthly throughput, quarterly overall equipment effectiveness, 12-month on-time delivery percentage.</skos:example>
+        <iof-av:explanatoryNote>See the expanded definition under the corresponding specification class. The term is formalized here as a defined class by referring to its corresponding specification class and exists primarily for ontological modeling and implementation convenience.</iof-av:explanatoryNote>
+        <iof-av:firstOrderLogicDefinition>PerformanceIndicator(x) ↔ ∃s(PerfornanceIndicatorSpecification(s) ∧ prescribedBy(x, s)) ∧ (TemporalRegion(x) ∨ ProcessProfile(x) ∨ Quality(x) v ProcessCharacteristic(x))</iof-av:firstOrderLogicDefinition>
+        <iof-av:naturalLanguageDefinition xml:lang="en-us">process profile, temporal region, quality or process characteristic prescribed by a performance indicator specification</iof-av:naturalLanguageDefinition>
+        <iof-av:semiFormalNaturalLanguageDefinition>every instance of &apos;performance indicator&apos; is defined as exactly an instance that is either a &apos;temporal region&apos; or a &apos;process profile&apos; or &apos;quality&apos; or &apos;process characterstic&apos; and that is &apos;prescribed by&apos; some &apos;performance indicator specification&apos;</iof-av:semiFormalNaturalLanguageDefinition>
+    </owl:Class>
+    
+
+
+    <!-- https://spec.industrialontologies.org/ontology/construct/ProcessParameter -->
+
+    <owl:Class rdf:about="https://spec.industrialontologies.org/ontology/construct/ProcessParameter">
+        <obo:IAO_0000412 rdf:resource="https://spec.industrialontologies.org/ontology/202602/biopharma/AboutIOFProd/"/>
+        <rdfs:isDefinedBy rdf:resource="https://spec.industrialontologies.org/ontology/biopharma/BiopharmaParameter/"/>
+        <rdfs:label xml:lang="en-us">process parameter</rdfs:label>
+        <skos:example>agitation speed during the mixing process in a cell culture step; incubation time of the cell expansion process; temperature during the fermentation process; flow rate during the loading phase of a chromatography process; pH of the solution in the neutralization process; residence time in the viral inactivation process</skos:example>
+        <iof-av:explanatoryNote>See the expanded definition under the corresponding specification class. The term is formalized here as a defined class by referring to its corresponding specification class and exists primarily for ontological modeling and implementation convenience.</iof-av:explanatoryNote>
+        <iof-av:firstOrderLogicDefinition>ProcessParameter(x) ↔ ∃s(ProcessParameterSpecification(s) ∧ prescribedBy(x, s)) ∧ (TemporalRegion(x) ∨ ProcessProfile(x) ∨ Quality(x))</iof-av:firstOrderLogicDefinition>
+        <iof-av:naturalLanguageDefinition xml:lang="en-us">process profile or temporal region or quality prescribed by a process parameter specification</iof-av:naturalLanguageDefinition>
+        <iof-av:semiFormalNaturalLanguageDefinition>every instance of &apos;process parameter&apos; is defined as exactly an instance that is either a &apos;temporal region&apos; or a &apos;process profile&apos; or &apos;quality&apos; and that is &apos;prescribed by&apos; some &apos;process parameter specification&apos;</iof-av:semiFormalNaturalLanguageDefinition>
+    </owl:Class>
+    
+
+
+    <!-- https://spec.industrialontologies.org/ontology/construct/ProcessParameterSpecification -->
+
+    <owl:Class rdf:about="https://spec.industrialontologies.org/ontology/construct/ProcessParameterSpecification">
+        <owl:disjointWith rdf:resource="https://spec.industrialontologies.org/ontology/construct/QualityAttributeSpecification"/>
+        <obo:IAO_0000412 rdf:resource="https://spec.industrialontologies.org/ontology/202602/biopharma/AboutIOFProd/"/>
+        <rdfs:isDefinedBy rdf:resource="https://spec.industrialontologies.org/ontology/biopharma/BiopharmaParameter/"/>
+        <rdfs:label xml:lang="en-us">process parameter specification</rdfs:label>
+        <skos:example>agitation speed specification for the mixing process in a cell culture step; incubation time specification for the cell expansion process; temperature specification for the fermentation process; flow rate specification for the loading phase of a chromatography process; pH specification for the neutralization process in buffer preparation; and residence time specification for the viral inactivation process</skos:example>
+        <iof-av:adaptedFrom>https://www.biophorum.com/wp-content/uploads/bp_downloads/CPV-Case-Study-Interactive-Version.pdf; https://www.ema.europa.eu/en/documents/scientific-guideline/guideline-manufacture-finished-dosage-form-revision-1_en.pdf and ISA88</iof-av:adaptedFrom>
+        <iof-av:counterExample>a material specification for a raw material, which defines material properties rather than process behavior; and a specification stating the amount of glucose to be added to a bioreactor, which is an input specification describing material inputs rather than a process parameter; model number of a chromatography column or chromatography type (affinity)</iof-av:counterExample>
+        <iof-av:explanatoryNote>1)  Process parameters must be defined with its target value or acceptable range. A process parameter may be critical or non-critical.
+2) Ranges for process parameters are established during process development, and changes to operating ranges will be managed within the quality system.
+3) Process parameters are used to describe and control the conditions under which a process operates, ensuring that the process achieves its intended results. 
+4) Process parameters are essential for defining how a process should be carried out and are typically specified in process documentation or recipes. They provide the necessary details for operators and control systems to maintain the process within desired conditions, supporting consistent product quality and process performance.</iof-av:explanatoryNote>
+        <iof-av:firstOrderLogicAxiom>ProcessParameterSpecification(x) → InformationContentEntity(x) ∧ ∃y (PlanSpecification(y) ∧ continuantPartOfAtAllTimes(x, y)) ∧ ∃z ((TemporalRegion(z) ∨ ProcessProfile(z) ∨ Quality(z)) ∧ prescribes(x, z))</iof-av:firstOrderLogicAxiom>
+        <iof-av:isPrimitive rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</iof-av:isPrimitive>
+        <iof-av:naturalLanguageDefinition xml:lang="en-us">information content entity that prescribes a monitorable or controllable variable associated with some planned process</iof-av:naturalLanguageDefinition>
+        <iof-av:primitiveRationale>There are insufficient constructs to represent monitorable and controlable.</iof-av:primitiveRationale>
+        <iof-av:semiFormalNaturalLanguageAxiom>if x is a &apos;process parameter specification&apos; then x is an &apos;information content entity&apos; and x is a &apos;continuant part of at all times&apos; some &apos;plan specification&apos; and x &apos;prescribes&apos; some &apos;temporal region&apos; or &apos;process profile&apos; or &apos;quality&apos;</iof-av:semiFormalNaturalLanguageAxiom>
+        <iof-av:usageNote>Process parameter specifications are used to prescribe process parameters, which may take the form of process profiles, qualities, or temporal regions. Process profiles may reflect the realization of capabilities inhering in equipment or consumables, such as the agitation speed of an impeller, or describe dynamic properties of participating entities, such as the flow rate of a fluid stream or the sampling frequency in a monitoring subprocess. Temporal parameters, such as incubation time or residence time, are modeled as temporal regions that represent the duration or timing of a process or subprocess. Qualities refer to intrinsic characteristics of process participants, such as temperature, pH, pressure, or concentration, which are constrained or controlled during the process. When prescribed by a specification, these qualities represent targeted or acceptable ranges of measurable features during the process. The axiom that a process parameter specification must prescribe some temporal region, process profile, or quality formally captures the scope of what qualifies as a process parameter.</iof-av:usageNote>
+    </owl:Class>
+    
+
+
+    <!-- https://spec.industrialontologies.org/ontology/construct/ProcessPerformanceIndicator -->
+
+    <owl:Class rdf:about="https://spec.industrialontologies.org/ontology/construct/ProcessPerformanceIndicator">
+        <rdfs:comment>Unresolvable resource, imported from non official released 202401.</rdfs:comment>
+        <rdfs:label>DEPRECATED process performance indicator</rdfs:label>
+        <rdfs:seeAlso rdf:resource="https://spec.pistoiaalliance.org/cmc/ontology/CMC_1112303"/>
+        <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    </owl:Class>
+    
+
+
+    <!-- https://spec.industrialontologies.org/ontology/construct/ProvenAcceptableRangeValueExpression -->
+
+    <owl:Class rdf:about="https://spec.industrialontologies.org/ontology/construct/ProvenAcceptableRangeValueExpression">
+        <rdfs:subClassOf rdf:resource="https://spec.industrialontologies.org/ontology/construct/ValueExpression"/>
+        <obo:IAO_0000412 rdf:resource="https://spec.industrialontologies.org/ontology/202602/biopharma/AboutIOFProd/"/>
+        <rdfs:isDefinedBy rdf:resource="https://spec.industrialontologies.org/ontology/biopharma/BiopharmaParameter/"/>
+        <rdfs:label xml:lang="en-us">proven acceptable range value expression</rdfs:label>
+        <skos:altLabel>proven acceptable range</skos:altLabel>
+        <skos:example>35.0–38.0 °C as the proven acceptable range for bioreactor temperature during mammalian cell culture; pH 6.5–7.5 as the proven acceptable range for culture medium pH during fermentation;</skos:example>
+        <iof-av:acronym>PAR</iof-av:acronym>
+        <iof-av:adaptedFrom>https://www.fda.gov/media/71535/download (Guidance for Industry Q8 R2 Development)</iof-av:adaptedFrom>
+        <iof-av:explanatoryNote>The PAR is established based on process development and validation activities, and it is typically narrower than the full instrument span. It defines the boundaries for making saleable product, and excursions outside this range are considered process deviations that may require investigation and corrective action.</iof-av:explanatoryNote>
+        <iof-av:firstOrderLogicAxiom>ProvenAcceptableRangeValueExpression(x) → ValueExpression(x) ∧ ∃y (ProcessParameterSpecification(y) ∧ continuantPartOfAtAllTimes(x, y))</iof-av:firstOrderLogicAxiom>
+        <iof-av:isPrimitive rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</iof-av:isPrimitive>
+        <iof-av:naturalLanguageDefinition xml:lang="en-us">value expression range that has been validated through testing or documented experience and that is a prescribed range within which a single process parameter may vary without adversely affecting product quality, assuming all other process parameters are held constant at their target values</iof-av:naturalLanguageDefinition>
+        <iof-av:primitiveRationale>There are insufficient constructs to create necessary and sufficient conditions.</iof-av:primitiveRationale>
+        <iof-av:semiFormalNaturalLanguageAxiom>if x is a &apos;proven acceptable range value expression&apos; then x is a &apos;value expression&apos; and x is a &apos;continuant part of at all times&apos; some &apos;process parameter specification&apos;</iof-av:semiFormalNaturalLanguageAxiom>
+    </owl:Class>
+    
+
+
+    <!-- https://spec.industrialontologies.org/ontology/construct/QualityAttributeSpecification -->
+
+    <owl:Class rdf:about="https://spec.industrialontologies.org/ontology/construct/QualityAttributeSpecification">
+        <obo:IAO_0000412 rdf:resource="https://spec.industrialontologies.org/ontology/202602/biopharma/AboutIOFProd/"/>
+        <rdfs:isDefinedBy rdf:resource="https://spec.industrialontologies.org/ontology/biopharma/BiopharmaParameter/"/>
+        <rdfs:label xml:lang="en-us">quality attribute specification</rdfs:label>
+        <skos:example>content uniformity specification; degradation product specification; residual solvent specification; drug release specification; dissolution specification; moisture content specification; microbial limit specification; color specification; shape specification; size specification; odor specification;</skos:example>
+        <iof-av:adaptedFrom>https://www.biophorum.com/wp-content/uploads/bp_downloads/CPV-Case-Study-Interactive-Version.pdf
+“https://pmc.ncbi.nlm.nih.gov/articles/PMC4070262/pdf/12248_2014_Article_9598.pdf</iof-av:adaptedFrom>
+        <iof-av:counterExample>Specification stating that purification yield must be ≥ 70% - This is a process performance constraint, not a specification for a quality of the product or process intermediate material.</iof-av:counterExample>
+        <iof-av:explanatoryNote>Attributes can be critical or not critical. In pharma criticality of an attribute is primarily based upon the severity of harm to the patient should the product fall outside the acceptable range for that attribute. Probability of occurrence, detectability, or controllability does not impact criticality of an attribute.</iof-av:explanatoryNote>
+        <iof-av:firstOrderLogicAxiom>QualityAttributeSpecification(x) → OutputObjectiveSpecification(x) ∧ ∃q∃m((Quality(q) ∨ Capability(q)) ∧ (ProcessIntermediateMaterial(m) ∨ MaterialProduct(m)) ∧ ((∃z(MaterialEntity(z) ∧ continuantPartOfAtAllTimes(z, m) ∧ inheresIn(q, z))) ∨ inheresIn(q, m)) ∧ prescribes(x, q))</iof-av:firstOrderLogicAxiom>
+        <iof-av:isPrimitive rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</iof-av:isPrimitive>
+        <iof-av:naturalLanguageDefinition xml:lang="en-us">output objective specification that prescribes some quality, capability, constitution, or composition that a material product or process intermediate material must possess in order to satisfy predefined quality requirements</iof-av:naturalLanguageDefinition>
+        <iof-av:primitiveRationale>There are insufficient constructs to create necessary and sufficient conditions. Specifically the constructs for predefined quality requirements are missing.</iof-av:primitiveRationale>
+        <iof-av:semiFormalNaturalLanguageAxiom>if x is a &apos;quality attribute specification&apos; then x is an &apos;output objective specification&apos; and x &apos;prescribes&apos; some &apos;quality&apos; or &apos;capability&apos; that &apos;inheres in&apos; either: some &apos;material entity&apos; that is &apos;continuant part of at all times&apos; some &apos;process intermediate material&apos; or &apos;material product&apos;, or that same &apos;process intermediate material&apos; or &apos;material product</iof-av:semiFormalNaturalLanguageAxiom>
+        <iof-av:usageNote>These specifications may refer to intrinsic physical or chemical properties (such as pH or viscosity), to capabilities (such as binding affinity), or to the identity and proportion of distinguishable components (such as glycoforms, excipients, or host cell proteins). In cases where constitution or composition is relevant, the specification typically should me modeled as a quality that inheres in a continuant part of the material, such as the concentration or proportion of a specific component which is the &apos;quality of&apos; (inheres in) that specific component.</iof-av:usageNote>
+    </owl:Class>
+    
+
+
+    <!-- https://spec.industrialontologies.org/ontology/construct/SetpointValueExpression -->
+
+    <owl:Class rdf:about="https://spec.industrialontologies.org/ontology/construct/SetpointValueExpression">
+        <rdfs:subClassOf rdf:resource="https://spec.industrialontologies.org/ontology/construct/ValueExpression"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/BFO_0000177"/>
+                <owl:someValuesFrom rdf:resource="https://spec.industrialontologies.org/ontology/construct/ProcessParameterSpecification"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000412 rdf:resource="https://spec.industrialontologies.org/ontology/202602/biopharma/AboutIOFProd/"/>
+        <rdfs:isDefinedBy rdf:resource="https://spec.industrialontologies.org/ontology/biopharma/BiopharmaParameter/"/>
+        <rdfs:label xml:lang="en-us">setpoint value expression</rdfs:label>
+        <skos:altLabel>process parameter target value</skos:altLabel>
+        <skos:altLabel>setpoint</skos:altLabel>
+        <skos:example>for a residential dwelling temperature control process, the set point might be 72 degrees Fahrenheit during the day and 68 degrees Fahrenheit during the day; 250 rpm as the setpoint for agitation speed in a formulation tank; 20 minutes as the setpoint for residence time in the protein purification chromatography step</skos:example>
+        <iof-av:explanatoryNote>The setpoint represents the value of a physical condition that a control system aims to achieve and maintain. The set point is used by the control system as a reference for comparison against the actual measured value of the process parameter. Specifically, a control system performs regulation by actuating one or more final control devices to modify process parameters, thereby driving the process variable toward the set point. Representation of this control behavior will be included in a future version of the ontology</iof-av:explanatoryNote>
+        <iof-av:firstOrderLogicAxiom>SetpointValueExpression(x) → ValueExpression(x) ∧ ∃y (ProcessParameterSpecification(y) ∧ continuantPartOfAtAllTimes(x, y))</iof-av:firstOrderLogicAxiom>
+        <iof-av:isPrimitive rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</iof-av:isPrimitive>
+        <iof-av:naturalLanguageDefinition xml:lang="en-us">value expression which is a prescribed value that a process parameter should have at a particular time point or during a particular time interval of some planned process</iof-av:naturalLanguageDefinition>
+        <iof-av:primitiveRationale>There are insufficient constructs to create necessary and sufficient conditions.</iof-av:primitiveRationale>
+        <iof-av:semiFormalNaturalLanguageAxiom>if x is a &apos;setpoint value expression&apos; then x is a &apos;value expression&apos; and x is a &apos;continuant part of at all times&apos; some &apos;process parameter specification&apos;</iof-av:semiFormalNaturalLanguageAxiom>
+    </owl:Class>
+    
+
+
+    <!-- https://spec.industrialontologies.org/ontology/construct/ValueExpression -->
+
+    <owl:Class rdf:about="https://spec.industrialontologies.org/ontology/construct/ValueExpression">
+        <obo:IAO_0000412 rdf:resource="https://spec.industrialontologies.org/ontology/202602/biopharma/AboutIOFProd/"/>
+        <rdfs:isDefinedBy rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://spec.industrialontologies.org/ontology/core/Core/</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="en-us">value expression</rdfs:label>
+        <skos:example xml:lang="en-us">1cm is the value expression of the diameter of a screw head that is specified in its design; 37C is the value expression of the temperature of a bioreactor measured during the production process; &quot;low risk&quot; is the value expression of a process parameter based on the risk analysis classification scheme; 3 g/l is the value expression of titer of an antibody generated by a process simulation</skos:example>
+        <iof-av:adaptedFrom>http://purl.obolibrary.org/obo/OBI_0001933</iof-av:adaptedFrom>
+        <iof-av:explanatoryNote>1. Value expressions comprehend qualitative, semi-quantitative, or quantitative values.
+
+2. All value expressions have a value associated with them through ‘has simple expression value’. This part is not formally captured as we do not want to impose a specific datatype constraint (e.g., xsd:int,rdfs:Literal) with the value expression. Nevertheless, any instance of ‘value expression’ MUST have a ‘has simple expression value’ or its subproperty pointing to a value.
+
+3. This class is intended to provide a single framework for representing unit-value pairs and the connection between a value and a particular classification scheme in the case of qualitative values. While currently, IOF still needs to define classification schemes and quantitative scales, this class is compatible with and thus can be mapped to external ontologies such as the QUDT and the Units Ontology to get the necessary representation of units.</iof-av:explanatoryNote>
+        <iof-av:firstOrderLogicAxiom>ValueExpression(x) → InformationContentEntity(x) ∧ ∃e(Entity(e) ∧ isValueExpressionOfAtSomeTime(x,e))</iof-av:firstOrderLogicAxiom>
+        <iof-av:isPrimitive rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</iof-av:isPrimitive>
+        <iof-av:naturalLanguageDefinition xml:lang="en-us">information content entity that contains a value of an entity within a classification scheme or on a quantitative scale</iof-av:naturalLanguageDefinition>
+        <iof-av:primitiveRationale>There are insufficient constructs to create necessary and sufficient conditions. Namely constructs for representing classification schemes and quantitative scales are still missing.</iof-av:primitiveRationale>
+        <iof-av:semiFormalNaturalLanguageAxiom>If x is a &apos;value expression&apos; then x is an &apos;information content entity&apos; that &apos;is value expression of at some time&apos; some &apos;entity&apos;</iof-av:semiFormalNaturalLanguageAxiom>
+        <iof-av:synonym xml:lang="en-us">value information content entity</iof-av:synonym>
+    </owl:Class>
+    
+
+
+    <!-- https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000183 -->
+
+    <owl:Class rdf:about="https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000183">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000019"/>
+        <dcterms:author>Pistoia Alliance Pharmaceutical CMC Process Ontology WG</dcterms:author>
+        <dcterms:references>https://mpl.loesungsfabrik.de/en/english-blog/high-performance-liquid-chromatography/hplc-peak-symmetry</dcterms:references>
+        <rdfs:label>Asymmetry</rdfs:label>
+        <skos:definition>Asymmetry quantifies distortion of a peak: the ratio of back/front widths at 10 % of peak height.</skos:definition>
+        <skos:prefLabel>Asymmetry</skos:prefLabel>
+        <skos:relatedMatch rdf:resource="http://purl.allotrope.org/ontologies/result#AFR_0002512"/>
+    </owl:Class>
+    
+
+
+    <!-- https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000184 -->
+
+    <owl:Class rdf:about="https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000184">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000019"/>
+        <dcterms:author>Pistoia Alliance Pharmaceutical CMC Process Ontology WG</dcterms:author>
+        <dcterms:references>https://www.sciencedirect.com/topics/medicine-and-dentistry/bioburden</dcterms:references>
+        <rdfs:label>Bioburden</rdfs:label>
+        <skos:definition>Description of the number of contaminated organisms found in a given amount of material before undergoing a sterilizing procedure.</skos:definition>
+        <skos:prefLabel>Bioburden</skos:prefLabel>
+    </owl:Class>
+    
+
+
+    <!-- https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000185 -->
+
+    <owl:Class rdf:about="https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000185">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000019"/>
+        <dcterms:author>Pistoia Alliance Pharmaceutical CMC Process Ontology WG</dcterms:author>
+        <dcterms:references>https://www.pion-inc.com/blog/what-is-blend-uniformity</dcterms:references>
+        <rdfs:label>Blend Uniformity</rdfs:label>
+        <skos:definition>The measure of even distribution of the active pharmaceutical ingredient (API) and excipients throughout a powder blend used to make solid dosage forms like tablets or capsules.</skos:definition>
+        <skos:prefLabel>Blend Uniformity</skos:prefLabel>
+    </owl:Class>
+    
+
+
+    <!-- https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000187 -->
+
+    <owl:Class rdf:about="https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000187">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000019"/>
+        <dcterms:author>Pistoia Alliance Pharmaceutical CMC Process Ontology WG</dcterms:author>
+        <dcterms:references>https://www.coriolis-pharma.com/our-services/cake-appearance/</dcterms:references>
+        <rdfs:label>Cake Appearance</rdfs:label>
+        <skos:definition>A critical quality attribute that assesses texture, uniformity, absence of collapse, shrinkage or discoloration.</skos:definition>
+        <skos:prefLabel>Cake Appearance</skos:prefLabel>
+    </owl:Class>
+    
+
+
+    <!-- https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000188 -->
+
+    <owl:Class rdf:about="https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000188">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000019"/>
+        <dcterms:author>Pistoia Alliance Pharmaceutical CMC Process Ontology WG</dcterms:author>
+        <rdfs:label>Calibration Status</rdfs:label>
+        <skos:definition>Current verification state of measurement equipment against known standards.</skos:definition>
+        <skos:prefLabel>Calibration Status</skos:prefLabel>
+    </owl:Class>
+    
+
+
+    <!-- https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000189 -->
+
+    <owl:Class rdf:about="https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000189">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000019"/>
+        <dcterms:author>Pistoia Alliance Pharmaceutical CMC Process Ontology WG</dcterms:author>
+        <dcterms:references>https://doi.org/10.1007/978-1-61779-108-6_1</dcterms:references>
+        <rdfs:label>Cell Viability</rdfs:label>
+        <skos:definition>Cell Viability measures the proportion or number of living cells within a population.</skos:definition>
+        <skos:prefLabel>Cell Viability</skos:prefLabel>
+    </owl:Class>
+    
+
+
+    <!-- https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000190 -->
+
+    <owl:Class rdf:about="https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000190">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000019"/>
+        <dcterms:author>Pistoia Alliance Pharmaceutical CMC Process Ontology WG</dcterms:author>
+        <dcterms:references>https://en.wikipedia.org/wiki/Theoretical_plate</dcterms:references>
+        <rdfs:label>Density of Theoretical Plates</rdfs:label>
+        <skos:definition>A concept from separation science representing the number of equilibrium stages (theoretical plates) per unit height of a packed bed or chromatography column.</skos:definition>
+        <skos:prefLabel>Density of Theoretical Plates</skos:prefLabel>
+    </owl:Class>
+    
+
+
+    <!-- https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000193 -->
+
+    <owl:Class rdf:about="https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000193">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000019"/>
+        <dcterms:author>Pistoia Alliance Pharmaceutical CMC Process Ontology WG</dcterms:author>
+        <dcterms:references>https://www.jpharmsci.org/article/S0022-3549%2823%2900370-2/fulltext</dcterms:references>
+        <rdfs:label>Drug to Antibody Ratio (DAR)</rdfs:label>
+        <skos:definition>Mean number of cytotoxic drug molecules attached to each antibody .</skos:definition>
+        <skos:prefLabel>Drug to Antibody Ratio (DAR)</skos:prefLabel>
+    </owl:Class>
+    
+
+
+    <!-- https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000194 -->
+
+    <owl:Class rdf:about="https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000194">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000019"/>
+        <dcterms:author>Pistoia Alliance Pharmaceutical CMC Process Ontology WG</dcterms:author>
+        <rdfs:label>Dynamic Binding Capacity</rdfs:label>
+        <skos:definition>A measure of the amount of target molecule (e.g., protein or antibody) that a chromatography resin can bind under flow conditions before breakthrough occurs.</skos:definition>
+        <skos:prefLabel>Dynamic Binding Capacity</skos:prefLabel>
+    </owl:Class>
+    
+
+
+    <!-- https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000195 -->
+
+    <owl:Class rdf:about="https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000195">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000019"/>
+        <dcterms:author>Pistoia Alliance Pharmaceutical CMC Process Ontology WG</dcterms:author>
+        <rdfs:label>Equipment Status</rdfs:label>
+        <skos:definition>Operational condition of manufacturing machinery for production or lab readiness.</skos:definition>
+        <skos:prefLabel>Equipment Status</skos:prefLabel>
+    </owl:Class>
+    
+
+
+    <!-- https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000196 -->
+
+    <owl:Class rdf:about="https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000196">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000019"/>
+        <dcterms:author>Pistoia Alliance Pharmaceutical CMC Process Ontology WG</dcterms:author>
+        <dcterms:references>https://www.biorealty.com/blog/overview-of-aseptic-fillfinish-manufacturing/</dcterms:references>
+        <rdfs:label>Fill Level</rdfs:label>
+        <skos:definition>The fill level refers to the precise volume or mass of product dispensed into any container system.</skos:definition>
+        <skos:prefLabel>Fill Level</skos:prefLabel>
+    </owl:Class>
+    
+
+
+    <!-- https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000198 -->
+
+    <owl:Class rdf:about="https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000198">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000019"/>
+        <dcterms:author>Pistoia Alliance Pharmaceutical CMC Process Ontology WG</dcterms:author>
+        <dcterms:references>https://www.cytivalifesciences.com/en/us/knowledge-center/Process-considerations-for-closed-connected-processing?srsltid=AfmBOopso5liq0oxq5DaW227pkX_iHDbrwZa0mS_szJPexrrDzDEnErr&amp;</dcterms:references>
+        <rdfs:label>Flow Path</rdfs:label>
+        <skos:definition>A flowsheet or physical routing in manufacturing equipment.</skos:definition>
+        <skos:prefLabel>Flow Path</skos:prefLabel>
+    </owl:Class>
+    
+
+
+    <!-- https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000199 -->
+
+    <owl:Class rdf:about="https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000199">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000019"/>
+        <dcterms:author>Pistoia Alliance Pharmaceutical CMC Process Ontology WG</dcterms:author>
+        <dcterms:references>https://www.fda.gov/media/71417/download</dcterms:references>
+        <rdfs:label>In Vitro Cell Age</rdfs:label>
+        <skos:definition>Description of time between thaw of the master cell bank vial(s) to harvest of the production vessel measured by elapsed chronological time in culture, by population doubling level of the cells, or by passage level of the cells when sub cultivated by a defined procedure for dilution of the culture</skos:definition>
+        <skos:prefLabel>In Vitro Cell Age</skos:prefLabel>
+    </owl:Class>
+    
+
+
+    <!-- https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000200 -->
+
+    <owl:Class rdf:about="https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000200">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000019"/>
+        <dcterms:author>Pistoia Alliance Pharmaceutical CMC Process Ontology WG</dcterms:author>
+        <dcterms:references>https://www.americanpharmaceuticalreview.com/Featured-Articles/585290-Microbial-Control-During-Process-Pool-Holds-of-Biological-Products-Building-Quality-into-the-Production-Process/</dcterms:references>
+        <rdfs:label>Microbial Load</rdfs:label>
+        <skos:definition>The quantity of microorganisms present in a sample or process stream.</skos:definition>
+        <skos:prefLabel>Microbial Load</skos:prefLabel>
+    </owl:Class>
+    
+
+
+    <!-- https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000201 -->
+
+    <owl:Class rdf:about="https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000201">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000019"/>
+        <dcterms:author>Pistoia Alliance Pharmaceutical CMC Process Ontology WG</dcterms:author>
+        <dcterms:references>https://dspace.mit.edu/bitstream/handle/1721.1/62672/714254959-MIT.pdf;sequence=2</dcterms:references>
+        <rdfs:label>Observed Yield</rdfs:label>
+        <skos:definition>The actual mass ratio of processed material exiting a manufacturing step to the amount entering it, expressed as a percentage.</skos:definition>
+        <skos:prefLabel>Observed Yield</skos:prefLabel>
+    </owl:Class>
+    
+
+
+    <!-- https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000202 -->
+
+    <owl:Class rdf:about="https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000202">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000019"/>
+        <dcterms:author>Pistoia Alliance Pharmaceutical CMC Process Ontology WG</dcterms:author>
+        <dcterms:references>https://en.wikipedia.org/wiki/Packed_bed</dcterms:references>
+        <rdfs:label>Packed Bed Height</rdfs:label>
+        <skos:definition>The physical height of the packing material inside a column or vessel used in separation or catalytic processes.</skos:definition>
+        <skos:prefLabel>Packed Bed Height</skos:prefLabel>
+        <skos:relatedMatch rdf:resource="http://purl.allotrope.org/ontologies/quality#AFQ_0000014"/>
+    </owl:Class>
+    
+
+
+    <!-- https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000204 -->
+
+    <owl:Class rdf:about="https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000204">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000019"/>
+        <dcterms:author>Pistoia Alliance Pharmaceutical CMC Process Ontology WG</dcterms:author>
+        <dcterms:references>https://www.americanpharmaceuticalreview.com/Featured-Articles/559534-Considering-Residual-Moisture-Measurement-in-Lyophilized-Drug-Product/</dcterms:references>
+        <rdfs:label>Residual Moisture</rdfs:label>
+        <skos:definition>The remaining water content present in a pharmaceutical product after manufacturing processes, which cannot be completely removed by practical processing technique.</skos:definition>
+        <skos:prefLabel>Residual Moisture</skos:prefLabel>
+    </owl:Class>
+    
+
+
+    <!-- https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000205 -->
+
+    <owl:Class rdf:about="https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000205">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000019"/>
+        <dcterms:author>Pistoia Alliance Pharmaceutical CMC Process Ontology WG</dcterms:author>
+        <dcterms:references>https://pmc.ncbi.nlm.nih.gov/articles/PMC3167253/</dcterms:references>
+        <rdfs:label>Ribbon Density</rdfs:label>
+        <skos:definition>The density of compacted material (ribbon) produced during roller compaction, a dry granulation process.</skos:definition>
+        <skos:prefLabel>Ribbon Density</skos:prefLabel>
+    </owl:Class>
+    
+
+
+    <!-- https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000206 -->
+
+    <owl:Class rdf:about="https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000206">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000019"/>
+        <dcterms:author>Pistoia Alliance Pharmaceutical CMC Process Ontology WG</dcterms:author>
+        <rdfs:label>Solid Form</rdfs:label>
+        <skos:definition>Molecular arrangement pattern of pharmaceutical solids characterized by either ordered crystalline lattice structures or disordered amorphous organizations.</skos:definition>
+        <skos:prefLabel>Solid Form</skos:prefLabel>
+    </owl:Class>
+    
+
+
+    <!-- https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000207 -->
+
+    <owl:Class rdf:about="https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000207">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000019"/>
+        <dcterms:author>Pistoia Alliance Pharmaceutical CMC Process Ontology WG</dcterms:author>
+        <dcterms:references>https://www.sciencedirect.com/topics/engineering/sterility-assurance-level</dcterms:references>
+        <rdfs:label>Sterility Status</rdfs:label>
+        <skos:definition>Dimension of microbiological cleanliness—ensuring no viable microorganisms post-sterilization or aseptic processing.</skos:definition>
+        <skos:prefLabel>Sterility Status</skos:prefLabel>
+    </owl:Class>
+    
+
+
+    <!-- https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000208 -->
+
+    <owl:Class rdf:about="https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000208">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000019"/>
+        <dcterms:author>Pistoia Alliance Pharmaceutical CMC Process Ontology WG</dcterms:author>
+        <dcterms:references>https://doi.org/10.1186/s12967-025-06524-0</dcterms:references>
+        <rdfs:label>Transduction Efficiency</rdfs:label>
+        <skos:definition>The effectiveness with which a vector (e.g., viral) delivers genetic material into target cells, often expressed as the percentage of cells successfully transduced.</skos:definition>
+        <skos:prefLabel>Transduction Efficiency</skos:prefLabel>
+    </owl:Class>
+    
+
+
+    <!-- https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000209 -->
+
+    <owl:Class rdf:about="https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000209">
+        <rdfs:subClassOf rdf:resource="https://spec.industrialontologies.org/ontology/construct/ProcessParameter"/>
+        <dcterms:author>Pistoia Alliance Pharmaceutical CMC Process Ontology WG</dcterms:author>
+        <dcterms:references>https://bmcimmunol.biomedcentral.com/articles/10.1186/s12865-021-00435-7</dcterms:references>
+        <rdfs:label>Bead to Cell Ratio</rdfs:label>
+        <skos:definition>A process parameter that specifies the relative number of bead particles introduced per cell in a given volume, which governs the probability and extent of bead–cell interactions required for cell activation, selection, or separation.</skos:definition>
+        <skos:prefLabel>Bead to Cell Ratio</skos:prefLabel>
+    </owl:Class>
+    
+
+
+    <!-- https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000211 -->
+
+    <owl:Class rdf:about="https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000211">
+        <rdfs:subClassOf rdf:resource="https://spec.industrialontologies.org/ontology/construct/ProcessParameter"/>
+        <dcterms:author>Pistoia Alliance Pharmaceutical CMC Process Ontology WG</dcterms:author>
+        <dcterms:references>Schaschke, C. (2014). A Dictionary of Chemical Engineering. : Oxford University Press. Retrieved 8 Jan. 2024, from https://www.oxfordreference.com/view/10.1093/acref/9780199651450.001.0001/acref-9780199651450.</dcterms:references>
+        <rdfs:label>Differential Pressure</rdfs:label>
+        <skos:definition>Description of the difference in pressure between two points</skos:definition>
+        <skos:prefLabel>Differential Pressure</skos:prefLabel>
+    </owl:Class>
+    
+
+
+    <!-- https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000212 -->
+
+    <owl:Class rdf:about="https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000212">
+        <rdfs:subClassOf rdf:resource="https://spec.industrialontologies.org/ontology/construct/ProcessParameter"/>
+        <dcterms:author>Pistoia Alliance Pharmaceutical CMC Process Ontology WG</dcterms:author>
+        <dcterms:references>https://analyticalsciencejournals.onlinelibrary.wiley.com/doi/abs/10.1002/biot.202300667?utm_source=chatgpt.com</dcterms:references>
+        <rdfs:label>Helper to GOI Ratio</rdfs:label>
+        <skos:altLabel>Ratio: Helper - GOI</skos:altLabel>
+        <skos:definition>A quantitative parameter representing the proportion between the amount of helper genetic material and the amount of gene-of-interest genetic material used or expressed</skos:definition>
+        <skos:prefLabel>Helper to GOI Ratio</skos:prefLabel>
+    </owl:Class>
+    
+
+
+    <!-- https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000213 -->
+
+    <owl:Class rdf:about="https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000213">
+        <rdfs:subClassOf rdf:resource="https://spec.industrialontologies.org/ontology/construct/ProcessParameter"/>
+        <dcterms:author>Pistoia Alliance Pharmaceutical CMC Process Ontology WG</dcterms:author>
+        <dcterms:references>https://pmc.ncbi.nlm.nih.gov/articles/PMC4070262/?utm_source=chatgpt.com</dcterms:references>
+        <rdfs:label>Transfection agent to plasmid ratio</rdfs:label>
+        <skos:altLabel>Ratio: Transfection Agent - Plasmid</skos:altLabel>
+        <skos:definition>The ratio refers to the molar or volume/mass balance between cationic transfection reagent and plasmid DNA.</skos:definition>
+        <skos:prefLabel>Transfection agent to plasmid ratio</skos:prefLabel>
+    </owl:Class>
+    
+
+
+    <!-- https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000215 -->
+
+    <owl:Class rdf:about="https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000215">
+        <rdfs:subClassOf rdf:resource="https://spec.industrialontologies.org/ontology/construct/ProcessParameter"/>
+        <dcterms:author>Pistoia Alliance Pharmaceutical CMC Process Ontology WG</dcterms:author>
+        <rdfs:label>Multiplicity of Infection (MOI)</rdfs:label>
+        <skos:definition>Ratio of infectious particles to target cells, guiding viral-based transduction processes.</skos:definition>
+        <skos:prefLabel>Multiplicity of Infection (MOI)</skos:prefLabel>
+    </owl:Class>
+    
+
+
+    <!-- https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000989 -->
+
+    <owl:Class rdf:about="https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000989">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000019"/>
+        <dcterms:author>Pistoia Alliance Pharmaceutical CMC Process Ontology WG</dcterms:author>
+        <dcterms:references>https://doi.org/10.1201/9780429258770</dcterms:references>
+        <rdfs:label>Cell Density</rdfs:label>
+        <skos:definition>Cell density is defined as the number of cells per unit area or volume.</skos:definition>
+        <skos:prefLabel>Cell Density</skos:prefLabel>
+    </owl:Class>
+    
+
+
+    <!-- https://spec.pistoiaalliance.org/cmc/ontology/CMC_1001083 -->
+
+    <owl:Class rdf:about="https://spec.pistoiaalliance.org/cmc/ontology/CMC_1001083">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000019"/>
+        <dcterms:author>Pistoia Alliance Pharmaceutical CMC Process Ontology WG</dcterms:author>
+        <dcterms:references>https://link.springer.com/article/10.1007/s00216-022-03910-1</dcterms:references>
+        <rdfs:label>Absorbance at 280nm</rdfs:label>
+        <skos:altLabel>A280</skos:altLabel>
+        <skos:altLabel>Absorbance (A280)</skos:altLabel>
+        <skos:definition>The quantity of 280nm light that is not transmitted through a substance or solution.</skos:definition>
+        <skos:prefLabel>Absorbance at 280nm</skos:prefLabel>
+        <skos:relatedMatch rdf:resource="http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C48170"/>
+    </owl:Class>
+    
+
+
+    <!-- https://spec.pistoiaalliance.org/cmc/ontology/CMC_1001084 -->
+
+    <owl:Class rdf:about="https://spec.pistoiaalliance.org/cmc/ontology/CMC_1001084">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000019"/>
+        <dcterms:author>Pistoia Alliance Pharmaceutical CMC Process Ontology WG</dcterms:author>
+        <rdfs:label>Aggregation</rdfs:label>
+        <skos:altLabel>Aggregates</skos:altLabel>
+        <skos:definition>Quality of a particulate material which reflects the formation or presence of aggregates within the material</skos:definition>
+        <skos:prefLabel>Aggregation</skos:prefLabel>
+    </owl:Class>
+    
+
+
+    <!-- https://spec.pistoiaalliance.org/cmc/ontology/CMC_1001086 -->
+
+    <owl:Class rdf:about="https://spec.pistoiaalliance.org/cmc/ontology/CMC_1001086">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000019"/>
+        <dcterms:author>Pistoia Alliance Pharmaceutical CMC Process Ontology WG</dcterms:author>
+        <dcterms:references>https://doi.org/10.1016/S1081-1206(10)61904-7</dcterms:references>
+        <rdfs:label>Potency</rdfs:label>
+        <skos:definition>The determination of the strength of a material, as measured by the ability to produce a specific response. The potency of a pharmacologic substance is measured by the amount needed to produce a certain effect.</skos:definition>
+        <skos:prefLabel>Potency</skos:prefLabel>
+        <skos:relatedMatch rdf:resource="http://purl.obolibrary.org/obo/NCIT_C134270"/>
+    </owl:Class>
+    
+
+
+    <!-- https://spec.pistoiaalliance.org/cmc/ontology/CMC_1001187 -->
+
+    <owl:Class rdf:about="https://spec.pistoiaalliance.org/cmc/ontology/CMC_1001187">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000019"/>
+        <dcterms:author>Pistoia Alliance Pharmaceutical CMC Process Ontology WG</dcterms:author>
+        <rdfs:label>Integrity</rdfs:label>
+        <skos:altLabel>Integrity</skos:altLabel>
+        <skos:definition>The state of being complete or undivided, of being sound or undamaged.</skos:definition>
+        <skos:prefLabel>Integrity</skos:prefLabel>
+        <skos:relatedMatch rdf:resource="http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C62446"/>
+    </owl:Class>
+    
+
+
+    <!-- https://spec.pistoiaalliance.org/cmc/ontology/CMC_1001190 -->
+
+    <owl:Class rdf:about="https://spec.pistoiaalliance.org/cmc/ontology/CMC_1001190">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000019"/>
+        <dcterms:author>Pistoia Alliance Pharmaceutical CMC Process Ontology WG</dcterms:author>
+        <rdfs:label>Loss on Drying</rdfs:label>
+        <skos:definition>The determination of the total change in weight of a material as a result of drying. It determines the moisture content of a sample</skos:definition>
+        <skos:prefLabel>Loss on Drying</skos:prefLabel>
+        <skos:relatedMatch rdf:resource="http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C134255"/>
+    </owl:Class>
+    
+
+
+    <!-- https://spec.pistoiaalliance.org/cmc/ontology/CMC_1002008 -->
+
+    <owl:Class rdf:about="https://spec.pistoiaalliance.org/cmc/ontology/CMC_1002008">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000019"/>
+        <dcterms:author>Pistoia Alliance Pharmaceutical CMC Process Ontology WG</dcterms:author>
+        <rdfs:label>Vector Copy Number</rdfs:label>
+        <skos:altLabel>VCN</skos:altLabel>
+        <skos:definition>The number of vector molecules present in a cell or sub-cellular location, sometimes stated as copies per diploid genome.</skos:definition>
+        <skos:prefLabel>Vector Copy Number</skos:prefLabel>
+        <skos:relatedMatch rdf:resource="http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C180599"/>
+    </owl:Class>
+    
+
+
+    <!-- https://spec.pistoiaalliance.org/cmc/ontology/CMC_1003002 -->
+
+    <owl:Class rdf:about="https://spec.pistoiaalliance.org/cmc/ontology/CMC_1003002">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000019"/>
+        <dcterms:author>Pistoia Alliance Pharmaceutical CMC Process Ontology WG</dcterms:author>
+        <dcterms:references>ICH Q3C(R8) - https://database.ich.org/sites/default/files/ICH_Q3C-R8_Guideline_Step4_2021_0422_1.pdf</dcterms:references>
+        <rdfs:label>Residual Solvent</rdfs:label>
+        <skos:definition>Organic volatile chemicals that are used or produced in the manufacture of drug substances or excipients, or in the preparation of drug products, and are not completely removed by practical manufacturing techniques</skos:definition>
+        <skos:prefLabel>Residual Solvent</skos:prefLabel>
+        <skos:relatedMatch rdf:resource="http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C176815"/>
+    </owl:Class>
+    
+
+
+    <!-- https://spec.pistoiaalliance.org/cmc/ontology/CMC_1003008 -->
+
+    <owl:Class rdf:about="https://spec.pistoiaalliance.org/cmc/ontology/CMC_1003008">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000019"/>
+        <dcterms:author>Pistoia Alliance Pharmaceutical CMC Process Ontology WG</dcterms:author>
+        <rdfs:label>Weight</rdfs:label>
+        <skos:definition>The vertical force exerted by a mass as a result of gravity.</skos:definition>
+        <skos:prefLabel>Weight</skos:prefLabel>
+        <skos:relatedMatch rdf:resource="http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C25208"/>
+    </owl:Class>
+    
+
+
+    <!-- https://spec.pistoiaalliance.org/cmc/ontology/CMC_1004007 -->
+
+    <owl:Class rdf:about="https://spec.pistoiaalliance.org/cmc/ontology/CMC_1004007">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000019"/>
+        <dcterms:author>Pistoia Alliance Pharmaceutical CMC Process Ontology WG</dcterms:author>
+        <rdfs:label>Tap Density</rdfs:label>
+        <skos:definition>The density, compared to the bulk density, of dry particles, expressed in mass/volume, obtained by mechanically tapping a cylinder containing the powder sample until no more change in volume occurs.</skos:definition>
+        <skos:prefLabel>Tap Density</skos:prefLabel>
+        <skos:relatedMatch rdf:resource="http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C134266"/>
+    </owl:Class>
+    
+
+
+    <!-- https://spec.pistoiaalliance.org/cmc/ontology/CMC_1009089 -->
+
+    <owl:Class rdf:about="https://spec.pistoiaalliance.org/cmc/ontology/CMC_1009089">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000019"/>
+        <dcterms:author>Pistoia Alliance Pharmaceutical CMC Process Ontology WG</dcterms:author>
+        <dcterms:references>https://www.horiba.com/usa/water-quality/support/electrochemistry/the-basis-of-conductivity/the-concept-of-conductivity/</dcterms:references>
+        <rdfs:label>Conductivity</rdfs:label>
+        <skos:definition>A measure of the ion-facilitated electron current through a material.</skos:definition>
+        <skos:prefLabel>Conductivity</skos:prefLabel>
+        <skos:relatedMatch rdf:resource="http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C134263"/>
+    </owl:Class>
+    
+
+
+    <!-- https://spec.pistoiaalliance.org/cmc/ontology/CMC_1009099 -->
+
+    <owl:Class rdf:about="https://spec.pistoiaalliance.org/cmc/ontology/CMC_1009099">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000019"/>
+        <dcterms:author>Pistoia Alliance Pharmaceutical CMC Process Ontology WG</dcterms:author>
+        <rdfs:label>Container Closure Integrity</rdfs:label>
+        <skos:definition>An assessment of the structural characteristics of the container closure system to ensure the required specifications for integrity are met.</skos:definition>
+        <skos:prefLabel>Container Closure Integrity</skos:prefLabel>
+        <skos:relatedMatch rdf:resource="http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C134249"/>
+    </owl:Class>
+    
+
+
+    <!-- https://spec.pistoiaalliance.org/cmc/ontology/CMC_1009999 -->
+
+    <owl:Class rdf:about="https://spec.pistoiaalliance.org/cmc/ontology/CMC_1009999">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000019"/>
+        <dcterms:author>Pistoia Alliance Pharmaceutical CMC Process Ontology WG</dcterms:author>
+        <rdfs:label>Content Uniformity</rdfs:label>
+        <skos:altLabel>Content Uniformity</skos:altLabel>
+        <skos:definition>An assessment of the quality of the sameness of the contents of a substance.</skos:definition>
+        <skos:prefLabel>Content Uniformity</skos:prefLabel>
+        <skos:relatedMatch rdf:resource="http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C134250"/>
+    </owl:Class>
+    
+
+
+    <!-- https://spec.pistoiaalliance.org/cmc/ontology/CMC_1100187 -->
+
+    <owl:Class rdf:about="https://spec.pistoiaalliance.org/cmc/ontology/CMC_1100187">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000019"/>
+        <dcterms:author>Pistoia Alliance Pharmaceutical CMC Process Ontology WG</dcterms:author>
+        <rdfs:label>Friability</rdfs:label>
+        <skos:definition>A finding indicating the tendency of a tissue sample or solid substance to break into small pieces under pressure or contact.</skos:definition>
+        <skos:prefLabel>Friability</skos:prefLabel>
+        <skos:relatedMatch rdf:resource="http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C142884"/>
+    </owl:Class>
+    
+
+
+    <!-- https://spec.pistoiaalliance.org/cmc/ontology/CMC_1100194 -->
+
+    <owl:Class rdf:about="https://spec.pistoiaalliance.org/cmc/ontology/CMC_1100194">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000019"/>
+        <dcterms:author>Pistoia Alliance Pharmaceutical CMC Process Ontology WG</dcterms:author>
+        <dcterms:references>https://www.usp.org/sites/default/files/usp/document/harmonization/gen-chapter/april-2019-m99460.pdf</dcterms:references>
+        <rdfs:label>Disintegration</rdfs:label>
+        <skos:definition>Description of how quickly a tablet will fall apart in a liquid medium under certain experimental conditions.</skos:definition>
+        <skos:prefLabel>Disintegration</skos:prefLabel>
+        <skos:relatedMatch rdf:resource="http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C134252"/>
+    </owl:Class>
+    
+
+
+    <!-- https://spec.pistoiaalliance.org/cmc/ontology/CMC_1100204 -->
+
+    <owl:Class rdf:about="https://spec.pistoiaalliance.org/cmc/ontology/CMC_1100204">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000019"/>
+        <dcterms:author>Pistoia Alliance Pharmaceutical CMC Process Ontology WG</dcterms:author>
+        <dcterms:references>http://dx.doi.org/10.2136/sssabookser5.4.c11</dcterms:references>
+        <rdfs:label>Porosity</rdfs:label>
+        <skos:definition>Porosity is the measurement of the empty spaces/voids in a material.</skos:definition>
+        <skos:prefLabel>Porosity</skos:prefLabel>
+        <skos:relatedMatch rdf:resource="http://purl.obolibrary.org/obo/NCIT_C205030"/>
+    </owl:Class>
+    
+
+
+    <!-- https://spec.pistoiaalliance.org/cmc/ontology/CMC_1112193 -->
+
+    <owl:Class rdf:about="https://spec.pistoiaalliance.org/cmc/ontology/CMC_1112193">
+        <rdfs:subClassOf rdf:resource="https://spec.industrialontologies.org/ontology/construct/ProcessParameter"/>
+        <dcterms:author>Pistoia Alliance Pharmaceutical CMC Process Ontology WG</dcterms:author>
+        <dcterms:references>Griffiths DJ. Introduction to Electrodynamics. 4th ed. Cambridge University Press; 2017.</dcterms:references>
+        <rdfs:label>Magnetic Field Strength</rdfs:label>
+        <skos:altLabel>MagneticFieldStrength</skos:altLabel>
+        <skos:definition>A measurement of the force of magnetism that acts in the region around a magnetic material or a moving electrical charge.</skos:definition>
+        <skos:prefLabel>Magnetic Field Strength</skos:prefLabel>
+        <skos:relatedMatch rdf:resource="http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C156494"/>
+    </owl:Class>
+    
+
+
+    <!-- https://spec.pistoiaalliance.org/cmc/ontology/CMC_1112204 -->
+
+    <owl:Class rdf:about="https://spec.pistoiaalliance.org/cmc/ontology/CMC_1112204">
+        <rdfs:subClassOf rdf:resource="https://spec.industrialontologies.org/ontology/construct/ProcessParameter"/>
+        <dcterms:author>Pistoia Alliance Pharmaceutical CMC Process Ontology WG</dcterms:author>
+        <rdfs:label>Rate</rdfs:label>
+        <skos:definition>A quality of a single process inhering in a bearer by virtue of the bearer&apos;s occurrence per unit time.</skos:definition>
+        <skos:prefLabel>Rate</skos:prefLabel>
+        <skos:relatedMatch rdf:resource="http://purl.obolibrary.org/obo/PATO_0000161"/>
+    </owl:Class>
+    
+
+
+    <!-- https://spec.pistoiaalliance.org/cmc/ontology/CMC_1112206 -->
+
+    <owl:Class rdf:about="https://spec.pistoiaalliance.org/cmc/ontology/CMC_1112206">
+        <rdfs:subClassOf rdf:resource="https://spec.pistoiaalliance.org/cmc/ontology/CMC_1112204"/>
+        <dcterms:author>Pistoia Alliance Pharmaceutical CMC Process Ontology WG</dcterms:author>
+        <dcterms:references>https://link.springer.com/content/pdf/10.1007/s40964-021-00220-3.pdf</dcterms:references>
+        <rdfs:label xml:lang="en">Addition rate</rdfs:label>
+        <skos:definition>A rate representing the quantity of material added to a process or system per unit time.</skos:definition>
+        <skos:prefLabel xml:lang="en">Addition rate</skos:prefLabel>
+        <skos:relatedMatch rdf:resource="http://purl.allotrope.org/ontologies/process#AFP_0003741"/>
+    </owl:Class>
+    
+
+
+    <!-- https://spec.pistoiaalliance.org/cmc/ontology/CMC_1112207 -->
+
+    <owl:Class rdf:about="https://spec.pistoiaalliance.org/cmc/ontology/CMC_1112207">
+        <rdfs:subClassOf rdf:resource="http://purl.allotrope.org/ontologies/quality#AFQ_0000318"/>
+        <dcterms:author>Pistoia Alliance Pharmaceutical CMC Process Ontology WG</dcterms:author>
+        <rdfs:label>Heating Rate</rdfs:label>
+        <skos:definition>A heating rate is a thermal quality which describes the heating over time in some material bearer</skos:definition>
+        <skos:prefLabel>Heating Rate</skos:prefLabel>
+        <iof-av:adaptedFrom rdf:resource="http://purl.allotrope.org/ontologies/process#AFP_0003755"/>
+    </owl:Class>
+    
+
+
+    <!-- https://spec.pistoiaalliance.org/cmc/ontology/CMC_1112208 -->
+
+    <owl:Class rdf:about="https://spec.pistoiaalliance.org/cmc/ontology/CMC_1112208">
+        <rdfs:subClassOf rdf:resource="http://purl.allotrope.org/ontologies/quality#AFQ_0000318"/>
+        <dcterms:author>Pistoia Alliance Pharmaceutical CMC Process Ontology WG</dcterms:author>
+        <rdfs:label>Cooling Rate</rdfs:label>
+        <skos:definition>A cooling rate is a thermal quality which describes the cooling over time in some material bearer</skos:definition>
+        <skos:prefLabel>Cooling Rate</skos:prefLabel>
+        <iof-av:adaptedFrom rdf:resource="http://purl.allotrope.org/ontologies/process#AFP_0003755"/>
+    </owl:Class>
+    
+
+
+    <!-- https://spec.pistoiaalliance.org/cmc/ontology/CMC_1112300 -->
+
+    <owl:Class rdf:about="https://spec.pistoiaalliance.org/cmc/ontology/CMC_1112300">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000019"/>
+        <dcterms:author>Pistoia Alliance Pharmaceutical CMC Process Ontology WG</dcterms:author>
+        <rdfs:label xml:lang="en">Void Volume</rdfs:label>
+        <skos:definition xml:lang="en">The volume occupied between the particles in a material such as a packed section of a chromatography column or a powder.</skos:definition>
+        <skos:prefLabel xml:lang="en">Void Volume</skos:prefLabel>
+    </owl:Class>
+    
+
+
+    <!-- https://spec.pistoiaalliance.org/cmc/ontology/CMC_1112301 -->
+
+    <owl:Class rdf:about="https://spec.pistoiaalliance.org/cmc/ontology/CMC_1112301">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000019"/>
+        <dcterms:author>Pistoia Alliance Pharmaceutical CMC Process Ontology WG</dcterms:author>
+        <dcterms:references>https://doi.org/10.1351/goldbook.15158</dcterms:references>
+        <rdfs:label xml:lang="en">Bulk Density</rdfs:label>
+        <skos:definition xml:lang="en">A quality of a particulate material whose magnitude is the mass of the material divided by the total volume they occupy. The total volume includes particle volume, inter-particle void volume and internal pore volume.</skos:definition>
+        <skos:prefLabel xml:lang="en">Bulk Density</skos:prefLabel>
+    </owl:Class>
+    
+
+
+    <!-- https://spec.pistoiaalliance.org/cmc/ontology/CMC_1112302 -->
+
+    <owl:Class rdf:about="https://spec.pistoiaalliance.org/cmc/ontology/CMC_1112302">
+        <rdfs:subClassOf rdf:resource="https://spec.industrialontologies.org/ontology/construct/KeyPerformanceIndicator"/>
+        <rdfs:comment>indicator (3.8) of performance deemed by an organization (3.16) to be significant and giving prominence and attention to certain aspects</rdfs:comment>
+        <rdfs:label xml:lang="en">Key Process Performance Indicator</rdfs:label>
+        <skos:altLabel>key process indicator</skos:altLabel>
+        <skos:changeNote>2026-09-18: Minted in v1.1.0 to replace the IOF term of the same name, which was removed from the IOF biopharma module in July 2025 without a deprecation record or replacement. IOF 202602 provides KeyPerformanceIndicator but no process-specific subtype; this class is minted as its subclass and as a subclass of cmc:ProcessPerformanceIndicator.</skos:changeNote>
+        <skos:definition>Performance indicator that reflects the consistency or reproducibility of a part or the whole of a product production process or manufacturing process</skos:definition>
+        <skos:editorialNote>pharma specific interpretation where the key objective is consistency and reproducibility</skos:editorialNote>
+        <skos:prefLabel>Key Process Performance Indicator</skos:prefLabel>
+        <iof-av:adaptedFrom>White Paper: Biopharma PATQuality Attributes, Critical Process Parameters &amp; Key Performance Indicators at the Bioreactor and https://www.gmp-compliance.org/gmp-news/fdas-current-thinking-on-kpis-and-quality-metrics</iof-av:adaptedFrom>
+        <iof-av:explanatoryNote>KPIs are indirectly related to CQAs and therefore influenced, as well, by the CPPs. As the CPPs remain within the pre-defined limits, the KPIs should indicate that each production step proceeds accordingly resulting, in the end, in a product having its CQAs within the appropriate limits, too.</iof-av:explanatoryNote>
+    </owl:Class>
+    
+
+
+    <!-- https://spec.pistoiaalliance.org/cmc/ontology/CMC_1112303 -->
+
+    <owl:Class rdf:about="https://spec.pistoiaalliance.org/cmc/ontology/CMC_1112303">
+        <rdfs:subClassOf rdf:resource="https://spec.industrialontologies.org/ontology/construct/PerformanceIndicator"/>
+        <rdfs:label xml:lang="en">Process Performance Indicator</rdfs:label>
+        <skos:changeNote>2026-09-18: Minted in v1.1.0 to replace the IOF term of the same name, which was removed from the IOF biopharma module in July 2025 without a deprecation record or replacement. IOF 202602 provides PerformanceIndicator but no process-specific subtype; this class is minted as its subclass to preserve that distinction.</skos:changeNote>
+        <skos:definition>Performance indicator which reflects the performance of a planned process</skos:definition>
+        <skos:example>viable cell density, yield, titer, clearance factor</skos:example>
+        <skos:prefLabel>Process Performance Indicator</skos:prefLabel>
+        <iof-av:explanatoryNote>1) Process indicators serve as observable characteristics of process behavior (e.g., cell viability, column backpressure) and are used to assess the reproducibility and consistency of the process. While they are not directly controlled, they may correlate with critical quality or performance outcomes. 
+2) In case of manufacturing, process performance indicators can be indirectly related to the quality of the product and/or
+the performance of the process and is used to demonstrate the reproducibility and consistency of the manufacturing process
+3) In case of pharma, they are used to monitor the effectiveness of processes within the pharmaceutical quality system</iof-av:explanatoryNote>
+    </owl:Class>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+

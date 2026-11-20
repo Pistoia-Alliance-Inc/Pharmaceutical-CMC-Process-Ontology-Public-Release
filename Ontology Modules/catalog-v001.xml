@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<catalog prefer="public" xmlns="urn:oasis:names:tc:entity:xmlns:xml:catalog">
+    <uri id="Imports Wizard Entry" name="https://spec.pistoiaalliance.org/cmc/ontology/PharmaceuticalProcess" uri="PharmaceuticalProcess.rdf"/>
+    <uri id="User Entered Import Resolution" name="https://spec.pistoiaalliance.org/cmc/ontology/PharmaceuticalProcess/Recipe" uri="Recipe.rdf"/>
+    <uri id="User Entered Import Resolution" name="https://spec.pistoiaalliance.org/cmc/ontology/PharmaceuticalProcess/Parameter" uri="Parameter.rdf"/>
+</catalog>

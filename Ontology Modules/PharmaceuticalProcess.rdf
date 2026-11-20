@@ -1,0 +1,802 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="https://spec.pistoiaalliance.org/cmc/ontology/PharmaceuticalProcess#"
+     xml:base="https://spec.pistoiaalliance.org/cmc/ontology/PharmaceuticalProcess"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:iao="http://purl.obolibrary.org/obo/IAO_"
+     xmlns:obo="http://purl.obolibrary.org/obo/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:gdmt="https://w3id.org/gdmt/"
+     xmlns:prov="http://www.w3.org/ns/prov#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+     xmlns:pa-cmc="https://spec.pistoiaalliance.org/cmc/ontology/"
+     xmlns:cmns-av="https://www.omg.org/spec/Commons/AnnotationVocabulary/"
+     xmlns:dcterms="http://purl.org/dc/terms/"
+     xmlns:oboInOwl="http://www.geneontology.org/formats/oboInOwl#"
+     xmlns:ontology="http://spec.pistoiaalliance.org/cmc/ontology/"
+     xmlns:property="http://purl.allotrope.org/ontologies/property#"
+     xmlns:annotation="https://spec.industrialontologies.org/ontology/annotation/"
+     xmlns:iof-constr="https://spec.industrialontologies.org/ontology/construct/">
+    <owl:Ontology rdf:about="https://spec.pistoiaalliance.org/cmc/ontology/PharmaceuticalProcess">
+        <owl:versionIRI rdf:resource="https://spec.pistoiaalliance.org/cmc/ontology/20260921/PharmaceuticalProcess"/>
+        <owl:imports rdf:resource="https://spec.pistoiaalliance.org/cmc/ontology/PharmaceuticalProcess/Parameter"/>
+        <owl:imports rdf:resource="https://spec.pistoiaalliance.org/cmc/ontology/PharmaceuticalProcess/Recipe"/>
+        <dcterms:abstract xml:lang="en">The pharmaceutical CMC process ontology, developed by the Pistoia Alliance using the ISA88/95 framework, standardizes laboratory and plant production process recipes with uniform definitions to enable seamless digital technology transfers and integration with execution systems. It captures structured process data for material lot genealogy tracking, streamlined technology transfers, and advanced process analytics, thereby enhancing efficiency and transparency throughout the pharmaceutical production lifecycle.</dcterms:abstract>
+        <dcterms:bibliographicCitation rdf:resource="https://pistoiaalliance.org/project/cmc-process-ontology/"/>
+        <dcterms:contributor>Crown Point Technologies, LLC</dcterms:contributor>
+        <dcterms:contributor>Pistoia Alliance, Inc.</dcterms:contributor>
+        <dcterms:contributor>The Hyve B.V.</dcterms:contributor>
+        <dcterms:contributor>ZS Associates, Inc.</dcterms:contributor>
+        <dcterms:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2024-05-21</dcterms:created>
+        <dcterms:issued>2026-09-21</dcterms:issued>
+        <dcterms:license>This ontology is  released under the MIT License (https://opensource.org/licenses/MIT).</dcterms:license>
+        <dcterms:references xml:lang="en">This is a version of the CMC Pharmaceutical Process Ontology that imports its constituent modules and selectively reuses terms from the BFO and IOF Core upper-level ontologies. Reused ontologies are pinned to the following versions:
+http://purl.obolibrary.org/obo/bfo/2020/bfo.owl [CC BY 4.0]; IOF (biopharma) — https://spec.industrialontologies.org/ontology/202602/biopharma/AboutIOFProd/ [MIT]; AFO — http://purl.allotrope.org/voc/afo/merged/REC/2026/06/merged-without-qudt [CC BY 4.0; individual third-party-sourced terms subject to their source licenses]; CHMO — http://purl.obolibrary.org/obo/chmo/releases/2026-05-28/chmo.owl [CC BY 4.0]; OBI — http://purl.obolibrary.org/obo/obi/2026-07-27/obi.owl [CC BY 4.0]; PATO — http://purl.obolibrary.org/obo/pato/releases/2025-05-14/pato.owl [CC BY 3.0]; SIO — http://semanticscience.org/ontology/sio/v1.61/sio-release.owl [CC BY 4.0].</dcterms:references>
+        <dcterms:rights xml:lang="en">© 2025, 2026 Pistoia Alliance. All rights reserved.</dcterms:rights>
+        <dcterms:title xml:lang="en">Pharmaceutical CMC Process Ontology</dcterms:title>
+        <rdfs:label xml:lang="en">Pharmaceutical CMC Process Ontology</rdfs:label>
+        <owl:versionInfo>1.1.0</owl:versionInfo>
+        <gdmt:Sponsor>Amgen Inc.</gdmt:Sponsor>
+        <gdmt:Sponsor>AstraZeneca PLC</gdmt:Sponsor>
+        <gdmt:Sponsor>Eli Lilly and Company</gdmt:Sponsor>
+        <gdmt:Sponsor>GSK plc</gdmt:Sponsor>
+        <gdmt:Sponsor>Johnson &amp; Johnson</gdmt:Sponsor>
+        <gdmt:Sponsor>Merck &amp; Co., Inc.</gdmt:Sponsor>
+        <gdmt:Sponsor>Pistoia Alliance, Inc.</gdmt:Sponsor>
+        <cmns-av:abbreviation>CMCP-O</cmns-av:abbreviation>
+    </owl:Ontology>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotation properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/IAO_0000115 -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.obolibrary.org/obo/IAO_0000115"/>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/IAO_0000412 -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.obolibrary.org/obo/IAO_0000412"/>
+    
+
+
+    <!-- http://purl.org/dc/elements/1.1/identifier -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/elements/1.1/identifier"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/abstract -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/abstract"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/bibliographicCitation -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/bibliographicCitation"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/contributor -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/contributor"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/created -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/created"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/description -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/description"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/identifier -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/identifier"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/issued -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/issued"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/license -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/license"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/references -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/references"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/rights -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/rights"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/title -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/title"/>
+    
+
+
+    <!-- http://www.w3.org/2002/07/owl#versionIRI -->
+
+    <owl:AnnotationProperty rdf:about="http://www.w3.org/2002/07/owl#versionIRI"/>
+    
+
+
+    <!-- http://www.w3.org/2004/02/skos/core#altLabel -->
+
+    <owl:AnnotationProperty rdf:about="http://www.w3.org/2004/02/skos/core#altLabel"/>
+    
+
+
+    <!-- http://www.w3.org/2004/02/skos/core#definition -->
+
+    <owl:AnnotationProperty rdf:about="http://www.w3.org/2004/02/skos/core#definition"/>
+    
+
+
+    <!-- http://www.w3.org/2004/02/skos/core#example -->
+
+    <owl:AnnotationProperty rdf:about="http://www.w3.org/2004/02/skos/core#example"/>
+    
+
+
+    <!-- http://www.w3.org/2004/02/skos/core#prefLabel -->
+
+    <owl:AnnotationProperty rdf:about="http://www.w3.org/2004/02/skos/core#prefLabel"/>
+    
+
+
+    <!-- http://www.w3.org/2004/02/skos/core#scopeNote -->
+
+    <owl:AnnotationProperty rdf:about="http://www.w3.org/2004/02/skos/core#scopeNote"/>
+    
+
+
+    <!-- https://spec.industrialontologies.org/ontology/annotation/adaptedFrom -->
+
+    <owl:AnnotationProperty rdf:about="https://spec.industrialontologies.org/ontology/annotation/adaptedFrom"/>
+    
+
+
+    <!-- https://spec.industrialontologies.org/ontology/annotation/explanatoryNote -->
+
+    <owl:AnnotationProperty rdf:about="https://spec.industrialontologies.org/ontology/annotation/explanatoryNote"/>
+    
+
+
+    <!-- https://spec.industrialontologies.org/ontology/annotation/firstOrderLogicAxiom -->
+
+    <owl:AnnotationProperty rdf:about="https://spec.industrialontologies.org/ontology/annotation/firstOrderLogicAxiom"/>
+    
+
+
+    <!-- https://spec.industrialontologies.org/ontology/annotation/naturalLanguageDefinition -->
+
+    <owl:AnnotationProperty rdf:about="https://spec.industrialontologies.org/ontology/annotation/naturalLanguageDefinition"/>
+    
+
+
+    <!-- https://spec.industrialontologies.org/ontology/annotation/semiFormalNaturalLanguageAxiom -->
+
+    <owl:AnnotationProperty rdf:about="https://spec.industrialontologies.org/ontology/annotation/semiFormalNaturalLanguageAxiom"/>
+    
+
+
+    <!-- https://w3id.org/gdmt/Sponsor -->
+
+    <owl:AnnotationProperty rdf:about="https://w3id.org/gdmt/Sponsor"/>
+    
+
+
+    <!-- https://www.omg.org/spec/Commons/AnnotationVocabulary/abbreviation -->
+
+    <owl:AnnotationProperty rdf:about="https://www.omg.org/spec/Commons/AnnotationVocabulary/abbreviation"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Datatypes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.w3.org/2001/XMLSchema#date -->
+
+    <rdfs:Datatype rdf:about="http://www.w3.org/2001/XMLSchema#date"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/BFO_0000062 -->
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/BFO_0000062">
+        <owl:inverseOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000063"/>
+        <obo:IAO_0000412 rdf:resource="http://purl.obolibrary.org/obo/bfo.owl"/>
+        <dc:identifier>213-BFO</dc:identifier>
+        <rdfs:label xml:lang="en">preceded by</rdfs:label>
+        <skos:definition xml:lang="en">b preceded by c =Def b precedes c</skos:definition>
+        <skos:example xml:lang="en">The temporal region occupied by the second half of the match is preceded by the temporal region occupied by the first half of the match.</skos:example>
+        <skos:prefLabel xml:lang="en">preceded by</skos:prefLabel>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/BFO_0000063 -->
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/BFO_0000063">
+        <obo:IAO_0000412 rdf:resource="http://purl.obolibrary.org/obo/bfo.owl"/>
+        <dc:identifier>270-BFO</dc:identifier>
+        <rdfs:label xml:lang="en">precedes</rdfs:label>
+        <skos:definition xml:lang="en">(Elucidation) If o, o&apos; are occurrents and t is the temporal extent of o and t&apos; is the temporal extent of o&apos; then o precedes o&apos; means: either last instant of o is before first instant of o&apos;  or last instant of o = first instant of o&apos; and neither o nor o&apos; are temporal instants</skos:definition>
+        <skos:example xml:lang="en">The temporal region occupied by Mary&apos;s birth precedes the temporal region occupied by Mary&apos;s death. NOTE 1: Each temporal region is its own temporal extent. The temporal extent of a spatiotemporal region is the temporal region it temporally projects onto. The temporal extent of a process or process boundary that occupies temporal region t is t. NOTE 2: Precedes defines a strict partial order on occurrents.</skos:example>
+        <skos:prefLabel xml:lang="en">precedes</skos:prefLabel>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/BFO_0000110 -->
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/BFO_0000110">
+        <rdfs:subPropertyOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000178"/>
+        <obo:IAO_0000412 rdf:resource="http://purl.obolibrary.org/obo/bfo.owl"/>
+        <dc:identifier>223-BFO</dc:identifier>
+        <rdfs:label xml:lang="en">has continuant part at all times</rdfs:label>
+        <skos:definition xml:lang="en">b has continuant part c at all times =Def for all times t, b exists at t implies (b and c are continuants &amp; b is a part of c at t)</skos:definition>
+        <skos:prefLabel xml:lang="en">has continuant part at all times</skos:prefLabel>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/BFO_0000117 -->
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/BFO_0000117">
+        <owl:inverseOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000132"/>
+        <obo:IAO_0000412 rdf:resource="http://purl.obolibrary.org/obo/bfo.owl"/>
+        <dc:identifier>202-BFO</dc:identifier>
+        <rdfs:label xml:lang="en">has occurrent part</rdfs:label>
+        <skos:definition xml:lang="en">(Elucidation) b has occurrent part c means: c is a part of b &amp; b and c are occurrents</skos:definition>
+        <skos:example xml:lang="en">Mary&apos;s life has occurrent part Mary&apos;s 5th birthday.</skos:example>
+        <skos:prefLabel xml:lang="en">has occurrent part</skos:prefLabel>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/BFO_0000132 -->
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/BFO_0000132">
+        <obo:IAO_0000412 rdf:resource="http://purl.obolibrary.org/obo/bfo.owl"/>
+        <dc:identifier>003-BFO</dc:identifier>
+        <rdfs:label xml:lang="en">occurrent part of</rdfs:label>
+        <skos:definition xml:lang="en">(Elucidation) b occurrent part of c =Def c has occurrent part b</skos:definition>
+        <skos:example xml:lang="en">Mary&apos;s 5th birthday is an occurrent part of Mary&apos;s life; the first set of the tennis match is an occurrent part of the tennis match.</skos:example>
+        <skos:prefLabel xml:lang="en">occurrent part of</skos:prefLabel>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/BFO_0000176 -->
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/BFO_0000176">
+        <owl:inverseOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000178"/>
+        <obo:IAO_0000412 rdf:resource="http://purl.obolibrary.org/obo/bfo.owl"/>
+        <dc:identifier>221-BFO</dc:identifier>
+        <rdfs:label xml:lang="en">continuant part of at some time</rdfs:label>
+        <skos:definition xml:lang="en">b continuant part of c at some time =Def for some time t (b exists at t and c exists at t and b continuant part of c at t &amp; t is a temporal region &amp; b and c are continuants)</skos:definition>
+        <skos:example xml:lang="en">Milk teeth continuant part of human at some time; surgically removed tumour continuant part of organism at some time.</skos:example>
+        <skos:prefLabel xml:lang="en">continuant part of at some time</skos:prefLabel>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/BFO_0000177 -->
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/BFO_0000177">
+        <rdfs:subPropertyOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000176"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+        <obo:IAO_0000412 rdf:resource="http://purl.obolibrary.org/obo/bfo.owl"/>
+        <dc:identifier>222-BFO</dc:identifier>
+        <rdfs:label xml:lang="en">continuant part of at all times</rdfs:label>
+        <skos:definition xml:lang="en">b continuant part of c at all times =Def for all times t, (b exists at t, implies b continuant part of c at t &amp; t is a temporal region &amp; b and c are continuants)</skos:definition>
+        <skos:example xml:lang="en">Centre of mass of a material entity continuant part of material entity at all times; continuant fiat external boundary of an object continuant part of object at all times.</skos:example>
+        <skos:prefLabel xml:lang="en">continuant part of at all times</skos:prefLabel>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/BFO_0000178 -->
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/BFO_0000178">
+        <obo:IAO_0000412 rdf:resource="http://purl.obolibrary.org/obo/bfo.owl"/>
+        <dc:identifier>271-BFO</dc:identifier>
+        <rdfs:label xml:lang="en">has continuant part at some time</rdfs:label>
+        <skos:definition xml:lang="en">b has continuant part c at some time =Def for some time t (b and c are continuants &amp; b is a part of c at t)</skos:definition>
+        <skos:prefLabel xml:lang="en">has continuant part at some time</skos:prefLabel>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/BFO_0000195 -->
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/BFO_0000195">
+        <obo:IAO_0000412 rdf:resource="http://purl.obolibrary.org/obo/bfo.owl"/>
+        <dc:identifier>012-BFO</dc:identifier>
+        <rdfs:label xml:lang="en">specifically depends on</rdfs:label>
+        <skos:altLabel xml:lang="en">s-depends on</skos:altLabel>
+        <skos:definition xml:lang="en">(Elucidation) b specifically depends on c means: b and c do not share common parts &amp; b is of a nature such that at all times t it cannot exist at t unless c exists at t &amp; b is not a boundary of c</skos:definition>
+        <skos:example xml:lang="en">A shape s-depends on the shaped object, hue, saturation and brightness of a colour sample s-depend on each other.</skos:example>
+        <skos:prefLabel xml:lang="en">specifically depends on</skos:prefLabel>
+        <skos:scopeNote xml:lang="en">The analogue of s-dependence for occurrents is has participant.</skos:scopeNote>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/BFO_0000197 -->
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/BFO_0000197">
+        <rdfs:subPropertyOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000195"/>
+        <obo:IAO_0000412 rdf:resource="http://purl.obolibrary.org/obo/bfo.owl"/>
+        <dc:identifier>051-BFO</dc:identifier>
+        <rdfs:label xml:lang="en">inheres in</rdfs:label>
+        <skos:definition xml:lang="en">b inheres in c =Def b is a specifically dependent continuant &amp; c is an independent continuant that is not a spatial region &amp; b s-depends on c</skos:definition>
+        <skos:example xml:lang="en">A shape inheres in a shaped object; a mass inheres in a material entity.</skos:example>
+        <skos:prefLabel xml:lang="en">inheres in</skos:prefLabel>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://spec.industrialontologies.org/ontology/construct/denotedBy -->
+
+    <owl:ObjectProperty rdf:about="https://spec.industrialontologies.org/ontology/construct/denotedBy">
+        <rdfs:subPropertyOf rdf:resource="https://spec.industrialontologies.org/ontology/construct/isSubjectOf"/>
+        <owl:inverseOf rdf:resource="https://spec.industrialontologies.org/ontology/construct/denotes"/>
+        <rdfs:range rdf:resource="https://spec.industrialontologies.org/ontology/construct/InformationContentEntity"/>
+        <obo:IAO_0000412 rdf:resource="https://spec.industrialontologies.org/ontology/202602/biopharma/AboutIOFProd/"/>
+        <rdfs:isDefinedBy rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://spec.industrialontologies.org/ontology/core/Core/</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="en-us">denoted by</rdfs:label>
+        <skos:example xml:lang="en-us">one or more individuals are denoted by the name &apos;John&apos;; vehicle is denoted by a &apos;vehicle identification number&apos;; molecules with the structure CH3-CH2-OH is denoted by &apos;ethanol&apos;</skos:example>
+        <annotation:naturalLanguageDefinition xml:lang="en-us">relation from an entity to an information content entity that distinguishes the entity</annotation:naturalLanguageDefinition>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://spec.industrialontologies.org/ontology/construct/denotes -->
+
+    <owl:ObjectProperty rdf:about="https://spec.industrialontologies.org/ontology/construct/denotes">
+        <rdfs:subPropertyOf rdf:resource="https://spec.industrialontologies.org/ontology/construct/isAbout"/>
+        <rdfs:domain rdf:resource="https://spec.industrialontologies.org/ontology/construct/InformationContentEntity"/>
+        <obo:IAO_0000412 rdf:resource="https://spec.industrialontologies.org/ontology/202602/biopharma/AboutIOFProd/"/>
+        <rdfs:isDefinedBy rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://spec.industrialontologies.org/ontology/core/Core/</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="en-us">denotes</rdfs:label>
+        <skos:example xml:lang="en-us">the name &apos;John&apos; denotes one or more individuals that have that name; &apos;vehicle identification number&apos; denotes a vehicle; &apos;ethanol&apos; is a name given by IUPAC which denotes molecules with the structure CH3-CH2-OH</skos:example>
+        <annotation:explanatoryNote>The distinguishment implied by denotes is not necessarily unique, which is why this property is not made functional. For example, a name can, at one point, &apos;denote&apos; multiple individuals.</annotation:explanatoryNote>
+        <annotation:naturalLanguageDefinition xml:lang="en-us">relation from an information content entity to an entity that the information content entity distinguishes</annotation:naturalLanguageDefinition>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://spec.industrialontologies.org/ontology/construct/designatedBy -->
+
+    <owl:ObjectProperty rdf:about="https://spec.industrialontologies.org/ontology/construct/designatedBy">
+        <rdfs:subPropertyOf rdf:resource="https://spec.industrialontologies.org/ontology/construct/denotedBy"/>
+        <owl:inverseOf rdf:resource="https://spec.industrialontologies.org/ontology/construct/designates"/>
+        <obo:IAO_0000412 rdf:resource="https://spec.industrialontologies.org/ontology/202602/biopharma/AboutIOFProd/"/>
+        <rdfs:isDefinedBy rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://spec.industrialontologies.org/ontology/core/Core/</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="en-us">designated by</rdfs:label>
+        <skos:example xml:lang="en-us">a Web Page&apos;s location on the internet is designated by an URL; an individual in USA is designated by SSN ; a particular lot of product is designated by a &apos;lot number&apos;</skos:example>
+        <annotation:adaptedFrom rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">http://www.ontologyrepository.com/CommonCoreOntologies/Mid/InformationEntityOntology</annotation:adaptedFrom>
+        <annotation:naturalLanguageDefinition xml:lang="en-us">relation from an entity to an information content entity that uniquely distinguishes the entity from other entities</annotation:naturalLanguageDefinition>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://spec.industrialontologies.org/ontology/construct/designates -->
+
+    <rdf:Description rdf:about="https://spec.industrialontologies.org/ontology/construct/designates">
+        <rdfs:subPropertyOf rdf:resource="https://spec.industrialontologies.org/ontology/construct/denotes"/>
+        <rdfs:domain rdf:resource="https://spec.industrialontologies.org/ontology/construct/InformationContentEntity"/>
+        <obo:IAO_0000412 rdf:resource="https://spec.industrialontologies.org/ontology/202602/biopharma/AboutIOFProd/"/>
+        <rdfs:isDefinedBy rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://spec.industrialontologies.org/ontology/core/Core/</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="en-us">designates</rdfs:label>
+        <skos:example xml:lang="en-us">a URL designates the location of a Web Page on the internet;SSN designates an individual; &apos;lot number&apos; designates a particular lot of product</skos:example>
+        <annotation:adaptedFrom rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">http://www.ontologyrepository.com/CommonCoreOntologies/Mid/InformationEntityOntology</annotation:adaptedFrom>
+        <annotation:explanatoryNote>1. To ensure uniqueness, each information content entity can designate exactly one entity. As such, this property is made functional.
+2. The uniqueness of the entity is typically within a particular context that is represented in the identification scheme that conveys the meaning of the assignment.</annotation:explanatoryNote>
+        <annotation:naturalLanguageDefinition xml:lang="en-us">relation from an information content entity to an entity that the information content entity uniquely distinguishes from other entities</annotation:naturalLanguageDefinition>
+    </rdf:Description>
+    
+
+
+    <!-- https://spec.industrialontologies.org/ontology/construct/hasQuality -->
+
+    <owl:ObjectProperty rdf:about="https://spec.industrialontologies.org/ontology/construct/hasQuality">
+        <rdfs:range rdf:resource="http://purl.obolibrary.org/obo/BFO_0000019"/>
+        <obo:IAO_0000412 rdf:resource="https://spec.industrialontologies.org/ontology/202602/biopharma/AboutIOFProd/"/>
+        <rdfs:isDefinedBy rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://spec.industrialontologies.org/ontology/core/Core/</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="en-us">has quality</rdfs:label>
+        <skos:example xml:lang="en-us">this apple has quality this red color</skos:example>
+        <annotation:adaptedFrom>http://purl.obolibrary.org/obo/RO_0000086</annotation:adaptedFrom>
+        <annotation:explanatoryNote xml:lang="en-us">A bearer can have many qualities, and its qualities can exist for different periods of time, but none of its qualities can exist when the bearer does not exist.</annotation:explanatoryNote>
+        <annotation:firstOrderLogicAxiom>hasQuality(x,y) → IndependentContinuant(x) ∧ Quality(y) ∧ bearerOf(x,y)</annotation:firstOrderLogicAxiom>
+        <annotation:naturalLanguageDefinition xml:lang="en-us">relation from an independent continuant (the bearer) to a quality, in which the quality specifically depends on the bearer for its existence</annotation:naturalLanguageDefinition>
+        <annotation:semiFormalNaturalLanguageAxiom>x has function y holds when x is a &apos;independent continuant&apos; and y is a &apos;quality&apos; and x is &apos;bearer of&apos; y</annotation:semiFormalNaturalLanguageAxiom>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://spec.industrialontologies.org/ontology/construct/hasValueExpressionAtAllTimes -->
+
+    <owl:ObjectProperty rdf:about="https://spec.industrialontologies.org/ontology/construct/hasValueExpressionAtAllTimes">
+        <rdfs:subPropertyOf rdf:resource="https://spec.industrialontologies.org/ontology/construct/hasValueExpressionAtSomeTime"/>
+        <owl:inverseOf rdf:resource="https://spec.industrialontologies.org/ontology/construct/isValueExpressionOfAtAllTimes"/>
+        <rdfs:range rdf:resource="https://spec.industrialontologies.org/ontology/construct/ValueExpression"/>
+        <obo:IAO_0000412 rdf:resource="https://spec.industrialontologies.org/ontology/202602/biopharma/AboutIOFProd/"/>
+        <rdfs:isDefinedBy rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://spec.industrialontologies.org/ontology/core/Core/</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="en-us">has value expression at all times</rdfs:label>
+        <skos:example xml:lang="en-us">speed of light in a vacuum has value expression 3×10^8 m/s ; electric charge carried by a single proton has the value expression 1.602176634×10−19 coulombs</skos:example>
+        <annotation:naturalLanguageDefinition xml:lang="en-us">relation from an entity to a value expression that contains the value of the entity which does not change during the entire existence of the entity</annotation:naturalLanguageDefinition>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://spec.industrialontologies.org/ontology/construct/hasValueExpressionAtSomeTime -->
+
+    <owl:ObjectProperty rdf:about="https://spec.industrialontologies.org/ontology/construct/hasValueExpressionAtSomeTime">
+        <rdfs:subPropertyOf rdf:resource="https://spec.industrialontologies.org/ontology/construct/isSubjectOf"/>
+        <rdfs:range rdf:resource="https://spec.industrialontologies.org/ontology/construct/ValueExpression"/>
+        <obo:IAO_0000412 rdf:resource="https://spec.industrialontologies.org/ontology/202602/biopharma/AboutIOFProd/"/>
+        <rdfs:isDefinedBy rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://spec.industrialontologies.org/ontology/core/Core/</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="en-us">has value expression at some time</rdfs:label>
+        <skos:example xml:lang="en-us">the diameter of a screw head has value expression 1cm that is specified in its design; a bioreactor has value expression 37C that was measured during the production process; &quot;low risk&quot; is the value expression of a process parameter &quot;low risk&quot; that is based on the risk analysis classification scheme; an antibody has value expression 3 g/l that was generated by a process simulation</skos:example>
+        <annotation:explanatoryNote>determined in this context can be interpreted as either being simulated or being measured</annotation:explanatoryNote>
+        <annotation:naturalLanguageDefinition xml:lang="en-us">relation from an entity to a value expression that contains the value of the entity determined or set at some time t</annotation:naturalLanguageDefinition>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://spec.industrialontologies.org/ontology/construct/isAbout -->
+
+    <owl:ObjectProperty rdf:about="https://spec.industrialontologies.org/ontology/construct/isAbout">
+        <owl:inverseOf rdf:resource="https://spec.industrialontologies.org/ontology/construct/isSubjectOf"/>
+        <rdfs:domain rdf:resource="https://spec.industrialontologies.org/ontology/construct/InformationContentEntity"/>
+        <obo:IAO_0000412 rdf:resource="https://spec.industrialontologies.org/ontology/202602/biopharma/AboutIOFProd/"/>
+        <rdfs:isDefinedBy rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://spec.industrialontologies.org/ontology/core/Core/</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="en-us">is about</rdfs:label>
+        <skos:example xml:lang="en-us">a temperature recording is about temperature; SSN is about a particular individual; commercial service agreement is about a commercial service</skos:example>
+        <annotation:adaptedFrom>IAO:http://purl.obolibrary.org/obo/IAO_0000136 and CCO:http://www.ontologyrepository.com/CommonCoreOntologies/Mid/InformationEntityOntology</annotation:adaptedFrom>
+        <annotation:naturalLanguageDefinition xml:lang="en-us">primitive, generic relationship between an information content entity and some entity</annotation:naturalLanguageDefinition>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://spec.industrialontologies.org/ontology/construct/isSubjectOf -->
+
+    <owl:ObjectProperty rdf:about="https://spec.industrialontologies.org/ontology/construct/isSubjectOf">
+        <obo:IAO_0000412 rdf:resource="https://spec.industrialontologies.org/ontology/202602/biopharma/AboutIOFProd/"/>
+        <rdfs:isDefinedBy rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://spec.industrialontologies.org/ontology/core/Core/</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="en-us">is subject of</rdfs:label>
+        <skos:example xml:lang="en-us">temperature is subject of temperature recording; particular individual is subject of SSN; commercial service is subject of commercial service agreement</skos:example>
+        <annotation:adaptedFrom rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">http://www.ontologyrepository.com/CommonCoreOntologies/Mid/InformationEntityOntology</annotation:adaptedFrom>
+        <annotation:naturalLanguageDefinition xml:lang="en-us">primitive, generic relationship between an entity and some information content entity</annotation:naturalLanguageDefinition>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://spec.industrialontologies.org/ontology/construct/isValueExpressionOfAtAllTimes -->
+
+    <owl:ObjectProperty rdf:about="https://spec.industrialontologies.org/ontology/construct/isValueExpressionOfAtAllTimes">
+        <rdfs:subPropertyOf rdf:resource="https://spec.industrialontologies.org/ontology/construct/isValueExpressionOfAtSomeTime"/>
+        <rdfs:domain rdf:resource="https://spec.industrialontologies.org/ontology/construct/ValueExpression"/>
+        <obo:IAO_0000412 rdf:resource="https://spec.industrialontologies.org/ontology/202602/biopharma/AboutIOFProd/"/>
+        <rdfs:isDefinedBy rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://spec.industrialontologies.org/ontology/core/Core/</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="en-us">is value expression of at all times</rdfs:label>
+        <skos:example xml:lang="en-us">3×10^8 m/s is the value expression of the speed of light in a vacuum; 1.602176634×10−19 coulombs is the value expression of the electric charge carried by a single proton</skos:example>
+        <annotation:naturalLanguageDefinition xml:lang="en-us">relation from a value expression to an entity indicating that the value expression contains the value of the entity which does not change during the entire existence of the entity</annotation:naturalLanguageDefinition>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://spec.industrialontologies.org/ontology/construct/isValueExpressionOfAtSomeTime -->
+
+    <owl:ObjectProperty rdf:about="https://spec.industrialontologies.org/ontology/construct/isValueExpressionOfAtSomeTime">
+        <rdfs:domain rdf:resource="https://spec.industrialontologies.org/ontology/construct/ValueExpression"/>
+        <obo:IAO_0000412 rdf:resource="https://spec.industrialontologies.org/ontology/202602/biopharma/AboutIOFProd/"/>
+        <rdfs:isDefinedBy rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://spec.industrialontologies.org/ontology/core/Core/</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="en-us">is value expression of at some time</rdfs:label>
+        <skos:example xml:lang="en-us">1cm is the value expression of the diameter of a screw head that is specified in its design; 37C is the value expression of the temperature of a bioreactor measured during the production process; &quot;low risk&quot; is the value expression of a process parameter based on the risk analysis classification scheme; 3 g/l is the value expression of titer of an antibody generated by a process simulation</skos:example>
+        <annotation:adaptedFrom>http://purl.obolibrary.org/obo/OBI_0001938</annotation:adaptedFrom>
+        <annotation:naturalLanguageDefinition xml:lang="en-us">relation from a value expression to the entity indicating that the value expression contains the value of the entity determined or set at some time t</annotation:naturalLanguageDefinition>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://spec.industrialontologies.org/ontology/construct/occursSimultaneouslyWith -->
+
+    <owl:ObjectProperty rdf:about="https://spec.industrialontologies.org/ontology/construct/occursSimultaneouslyWith">
+        <obo:IAO_0000412 rdf:resource="https://spec.industrialontologies.org/ontology/202602/biopharma/AboutIOFProd/"/>
+        <rdfs:isDefinedBy rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://spec.industrialontologies.org/ontology/core/Core/</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="en-us">occurs simultaneously with</rdfs:label>
+        <skos:example xml:lang="en-us">The rotation of the chuck in a lathe occurs simultaneously with the running of the motor.</skos:example>
+        <annotation:adaptedFrom>https://dl.acm.org/doi/10.1145/182.358434</annotation:adaptedFrom>
+        <annotation:firstOrderLogicAxiom>LA1: occursSimultaneouslyWith(i,j) → (TemporalInstant(i) ∧ TemporalInstant(j)) ∨ (TemporalInterval(i) ∧ TemporalInterval(j)) ∨ (Process(i) ∧ Process(j)) ∧ (ProcessBoundary(i) ∧ ProcessBoundary(j))</annotation:firstOrderLogicAxiom>
+        <annotation:firstOrderLogicAxiom>LA2: TemporalInstant(i) ∧ TemporalInstant(j) ∧ occursSimultaneouslyWith(i,j) → ∃k∃l(TemporalInstantValueExpression(k) ∧ TemporalInstantValueExpression(l) ∧ hasValueExpressionAtAllTimes(i,k) ∧ hasValueExpressionAtAllTimes(j,l) ∧ ∃v1∃v2(hasDateTimeInstantValue(k,v1) ∧ hasDateTimeInstantValue(l,v2) ∧ (v1 = v2)))</annotation:firstOrderLogicAxiom>
+        <annotation:firstOrderLogicAxiom>LA3: TemporalInterval(i) ∧ TemporalInterval(j) ∧ occursSimultaneouslyWith(i,j) → ∃i1∃i2∃j1∃j2(TemporalInstant(i1) ∧ TemporalInstant(j1) ∧ TemporalInstant(i2) ∧ TemporalInstant(j2) ∧ hasFirstInstant(i,i1) ∧ hasLastInstant(i,i2) ∧ hasFirstInstant(j,j1) ∧ hasLastInstant(j,j2) ∧ occursSimultaneouslyWith(i1,j1) ∧ occursSimultaneouslyWith(i2,j2))</annotation:firstOrderLogicAxiom>
+        <annotation:firstOrderLogicAxiom>LA4: Process(i) ∧ Process(j) ∧ occursSimultaneouslyWith(i,j) → ∃i1∃j1(TemporalInterval(i1) ∧ TemporalInterval(j1) ∧ occupiesTemporalRegion(i,i1) ∧ occupiesTemporalRegion(j,j1) ∧ occursSimultaneouslyWith(i1,j1))</annotation:firstOrderLogicAxiom>
+        <annotation:firstOrderLogicAxiom>LA5: ProcessBoundary(i) ∧ ProcessBoundary(j) ∧ occursSimultaneouslyWith(i,j) → ∃i1∃j1(TemporalInstant(i1) ∧ TemporalInstant(j1) ∧ occupiesTemporalRegion(i,i1) ∧ occupiesTemporalRegion(j,j1) ∧ occursSimultaneouslyWith(i1,j1))</annotation:firstOrderLogicAxiom>
+        <annotation:naturalLanguageDefinition xml:lang="en-us">relation that holds between two time instants when they are simultaneous or between two intervals when they have same first and last instants or between two processes or two process boundaries when their temporal extents are the same</annotation:naturalLanguageDefinition>
+        <annotation:semiFormalNaturalLanguageAxiom>LA1: if i &apos;occurs simultaneously with&apos; j then either i and j are both ‘temporal instant’, or both are ‘temporal interval’ or both are ‘process’ or both are ‘process boundary’</annotation:semiFormalNaturalLanguageAxiom>
+        <annotation:semiFormalNaturalLanguageAxiom>LA2: If both i and j are both ‘temporal instant’ and i &apos;occurs simoultaneously with&apos; j then &apos;temporal instant value expression&apos; of i is equal to the &apos;temporal instant value expression&apos; of j</annotation:semiFormalNaturalLanguageAxiom>
+        <annotation:semiFormalNaturalLanguageAxiom>LA3: If i and j are both ‘temporal interval’ and i &apos;occurs simoultaneously with&apos; j then the &apos;first instant of&apos; i &apos;occurs simoultaneously with&apos; the &apos;first instant of&apos; j and the &apos;last instant of&apos; i &apos;occurs simoultaneously with&apos; the &apos;last instant of&apos; j</annotation:semiFormalNaturalLanguageAxiom>
+        <annotation:semiFormalNaturalLanguageAxiom>LA4: If both i and j are ‘process’ and i &apos;occurs simoultaneously with&apos; j then the ‘temporal interval’ occupied by i ‘occurs simoultaneously with’ the ‘temporal interval’ occupied by j</annotation:semiFormalNaturalLanguageAxiom>
+        <annotation:semiFormalNaturalLanguageAxiom>LA5: If i and j are both ‘process boundary’ and i &apos;occurs simoultaneously with&apos; j then the ‘temporal instant’ that i occupies &apos;occurs simoultaneously with&apos; ‘temporal instant’ that j occupies</annotation:semiFormalNaturalLanguageAxiom>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://spec.industrialontologies.org/ontology/construct/prescribedBy -->
+
+    <owl:ObjectProperty rdf:about="https://spec.industrialontologies.org/ontology/construct/prescribedBy">
+        <rdfs:subPropertyOf rdf:resource="https://spec.industrialontologies.org/ontology/construct/isSubjectOf"/>
+        <owl:inverseOf rdf:resource="https://spec.industrialontologies.org/ontology/construct/prescribes"/>
+        <rdfs:range rdf:resource="https://spec.industrialontologies.org/ontology/construct/InformationContentEntity"/>
+        <obo:IAO_0000412 rdf:resource="https://spec.industrialontologies.org/ontology/202602/biopharma/AboutIOFProd/"/>
+        <rdfs:isDefinedBy rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://spec.industrialontologies.org/ontology/core/Core/</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="en-us">prescribed by</rdfs:label>
+        <skos:example xml:lang="en-us">some Artifact or Facility is modeled by a blueprint; a set of rules to be followed while acting in a role within a profession are prescribed by a professional code of conduct; tasks that need to be performed to achieve the Objectives of the Operation are prescribed by the Operation Plan</skos:example>
+        <annotation:adaptedFrom rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">http://www.ontologyrepository.com/CommonCoreOntologies/Mid/InformationEntityOntology</annotation:adaptedFrom>
+        <annotation:naturalLanguageDefinition xml:lang="en-us">relation from an entity to an information content entity that the information content entity serves as a collection of rules or guide for if the entity is something that unfolds in time (occurrent), or as a model if the entity is someone or something physical or digital (continuant)</annotation:naturalLanguageDefinition>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://spec.industrialontologies.org/ontology/construct/prescribedToPrecede -->
+
+    <owl:ObjectProperty rdf:about="https://spec.industrialontologies.org/ontology/construct/prescribedToPrecede">
+        <rdfs:subPropertyOf rdf:resource="https://spec.industrialontologies.org/ontology/construct/isAbout"/>
+        <rdfs:domain rdf:resource="https://spec.industrialontologies.org/ontology/construct/PlanSpecification"/>
+        <rdfs:range rdf:resource="https://spec.industrialontologies.org/ontology/construct/PlanSpecification"/>
+        <obo:IAO_0000412 rdf:resource="https://spec.industrialontologies.org/ontology/202602/biopharma/AboutIOFProd/"/>
+        <rdfs:isDefinedBy rdf:resource="https://spec.industrialontologies.org/ontology/biopharma/Recipe/"/>
+        <rdfs:label xml:lang="en-us">prescribed to precede</rdfs:label>
+        <skos:example>The viral inactivation operation is prescribed to precede the protein A chromatography operation; The filter integrity test is prescribed to precede the sterile filtration unit procedure</skos:example>
+        <annotation:explanatoryNote>This relation captures a prescriptive temporal ordering between two plan specifications. It is used to represent that, according to the structural constraints of a plan, one planned process is to precede another. This does not assert actual temporal precedence in an execution trace, but rather defines the intended order of execution.</annotation:explanatoryNote>
+        <annotation:naturalLanguageDefinition xml:lang="en-us">relation between two plan specifications indicating that the planned process prescribed by the first must precede the planned process prescribed by the second in order to conform to the ordering constraints of the plan specification</annotation:naturalLanguageDefinition>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://spec.industrialontologies.org/ontology/construct/prescribes -->
+
+    <owl:ObjectProperty rdf:about="https://spec.industrialontologies.org/ontology/construct/prescribes">
+        <rdfs:subPropertyOf rdf:resource="https://spec.industrialontologies.org/ontology/construct/isAbout"/>
+        <rdfs:domain rdf:resource="https://spec.industrialontologies.org/ontology/construct/InformationContentEntity"/>
+        <obo:IAO_0000412 rdf:resource="https://spec.industrialontologies.org/ontology/202602/biopharma/AboutIOFProd/"/>
+        <rdfs:isDefinedBy rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://spec.industrialontologies.org/ontology/core/Core/</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="en-us">prescribes</rdfs:label>
+        <skos:example xml:lang="en-us">a blueprint serves as a model of some Artifact or Facility; a professional code of conduct serves as a set of rules to be followed while acting in a role within that profession; an Operations Plan serves as a guide for the tasks that need to be performed to achieve the Objectives of the Operation</skos:example>
+        <annotation:adaptedFrom rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">http://www.ontologyrepository.com/CommonCoreOntologies/Mid/InformationEntityOntology</annotation:adaptedFrom>
+        <annotation:naturalLanguageDefinition xml:lang="en-us">relation from an information content entity to an entity such that the information content entity serves as a collection of rules or guide for the entity if the entity is something that unfolds in time (occurrent), or as a model if the entity is someone or something physical or digital (continuant)</annotation:naturalLanguageDefinition>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://spec.industrialontologies.org/ontology/construct/qualityOf -->
+
+    <owl:ObjectProperty rdf:about="https://spec.industrialontologies.org/ontology/construct/qualityOf">
+        <rdfs:domain rdf:resource="http://purl.obolibrary.org/obo/BFO_0000019"/>
+        <obo:IAO_0000412 rdf:resource="https://spec.industrialontologies.org/ontology/202602/biopharma/AboutIOFProd/"/>
+        <rdfs:isDefinedBy rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://spec.industrialontologies.org/ontology/core/Core/</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="en-us">quality of</rdfs:label>
+        <skos:example xml:lang="en-us">this red color is a quality of this apple</skos:example>
+        <annotation:adaptedFrom>http://purl.obolibrary.org/obo/RO_0000080</annotation:adaptedFrom>
+        <annotation:firstOrderLogicAxiom>qualityOf(x,y) → Quality(x) ∧ IndependentContinuant(y) ∧ inheresIn(x,y)</annotation:firstOrderLogicAxiom>
+        <annotation:naturalLanguageDefinition xml:lang="en-us">relation from a quality to an independent continuant (the bearer), in which the quality specifically depends on the bearer for its existence</annotation:naturalLanguageDefinition>
+        <annotation:semiFormalNaturalLanguageAxiom>x disposition of y holds when x is a &apos;quality&apos; and y is a &apos;independent continuant&apos; and x is &apos;inheres in&apos; y</annotation:semiFormalNaturalLanguageAxiom>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://spec.industrialontologies.org/ontology/construct/hasSimpleExpressionValue -->
+
+    <owl:DatatypeProperty rdf:about="https://spec.industrialontologies.org/ontology/construct/hasSimpleExpressionValue">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+        <rdfs:domain rdf:resource="https://spec.industrialontologies.org/ontology/construct/ValueExpression"/>
+        <rdfs:isDefinedBy rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://spec.industrialontologies.org/ontology/core/Core/</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="en-us">has simple expression value</rdfs:label>
+        <skos:example xml:lang="en-us">value expression with the unit &apos;C&apos; that is the value expression of temperature has simple expression value &quot;37&quot;</skos:example>
+        <annotation:explanatoryNote>1. the literal represents the magnitude or a
+category within a classification scheme of an entity that the value expression is the value expression of
+2. The label &apos;simple expression&apos; was chosen due to the possiblity of introduction of a &apos;complex expression&apos; object property in the future release that would be utilized for representation of things such as mathematical formulas</annotation:explanatoryNote>
+        <annotation:naturalLanguageDefinition xml:lang="en-us">data property that relates a value expression to a literal</annotation:naturalLanguageDefinition>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://spec.pistoiaalliance.org/cmc/ontology/CMC_1112272 -->
+
+    <owl:DatatypeProperty rdf:about="https://spec.pistoiaalliance.org/cmc/ontology/CMC_1112272">
+        <rdfs:subPropertyOf rdf:resource="https://spec.industrialontologies.org/ontology/construct/hasSimpleExpressionValue"/>
+        <rdfs:domain rdf:resource="https://spec.industrialontologies.org/ontology/construct/ValueExpression"/>
+        <rdfs:label xml:lang="en">has lower limit expression value</rdfs:label>
+        <skos:changeNote>2026-08-25 Changed IRI to align with CMCP-O prefix_id pattern.</skos:changeNote>
+        <skos:definition>Data property that relates a value expression expressing a range of values, to the literal representing its lower bound</skos:definition>
+        <skos:example xml:lang="en-us">value expression with the unit &apos;C&apos; that is the value expression of temperature has a lower limit of &apos;34&apos; and upper limit of &apos;40&apos;</skos:example>
+        <skos:prefLabel>has lower limit expression value</skos:prefLabel>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://spec.pistoiaalliance.org/cmc/ontology/CMC_1112273 -->
+
+    <owl:DatatypeProperty rdf:about="https://spec.pistoiaalliance.org/cmc/ontology/CMC_1112273">
+        <rdfs:subPropertyOf rdf:resource="https://spec.industrialontologies.org/ontology/construct/hasSimpleExpressionValue"/>
+        <rdfs:domain rdf:resource="https://spec.industrialontologies.org/ontology/construct/ValueExpression"/>
+        <rdfs:label xml:lang="en">has upper limit expression value</rdfs:label>
+        <skos:changeNote>2026-08-25 Changed IRI to align with CMCP-O prefix_id pattern.</skos:changeNote>
+        <skos:definition>Data property that relates a value expression expressing a range of values, to the literal representing its upper bound</skos:definition>
+        <skos:prefLabel>has upper limit expression value</skos:prefLabel>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/BFO_0000019 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/BFO_0000019"/>
+    
+
+
+    <!-- https://spec.industrialontologies.org/ontology/construct/BatchRun -->
+
+    <owl:Class rdf:about="https://spec.industrialontologies.org/ontology/construct/BatchRun"/>
+    
+
+
+    <!-- https://spec.industrialontologies.org/ontology/construct/Identifier -->
+
+    <owl:Class rdf:about="https://spec.industrialontologies.org/ontology/construct/Identifier">
+        <rdfs:subClassOf rdf:resource="https://spec.industrialontologies.org/ontology/construct/InformationContentEntity"/>
+    </owl:Class>
+    
+
+
+    <!-- https://spec.industrialontologies.org/ontology/construct/InformationContentEntity -->
+
+    <owl:Class rdf:about="https://spec.industrialontologies.org/ontology/construct/InformationContentEntity">
+        <obo:IAO_0000412 rdf:resource="https://spec.industrialontologies.org/ontology/202602/biopharma/AboutIOFProd/"/>
+        <rdfs:isDefinedBy rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://spec.industrialontologies.org/ontology/core/Core/</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="en-us">information content entity</rdfs:label>
+        <skos:example xml:lang="en-us">the content of an email; the content of a document; the content in a CAD file; an algorithm for solving the quadratic equation; a guide or standard for writing and formatting conference papers.</skos:example>
+        <annotation:abbreviation>ICE</annotation:abbreviation>
+        <annotation:adaptedFrom>Information Artifact Ontology, http://purl.obolibrary.org/obo/IAO_0000030 and also the Common Core Ontology, http://www.ontologyrepository.com/CommonCoreOntologies/Mid/InformationEntityOntology</annotation:adaptedFrom>
+        <annotation:explanatoryNote>1. Information content entity is intended to be a class of entities whose instances represent some distinct content or pattern independent from the various ways of conveying it by physical, electronic, or other means. For example, three instances of information bearers -- a bar chart, a color-coded map, and a written report -- each conveying the GDP of Countries for the year 2010, are each different carriers of the same information content. It is this content that is generically dependent upon its carrier. This treatment of information content entity leads to a principle of subtyping based upon the relationship that ICE&apos;s have with the entity they are about rather than attributes such as format, language, measurement scale, or media. The latter are treated here as various qualities of the material entities that have them. 
+
+2. Information content entities are typically textual or schematic.</annotation:explanatoryNote>
+        <annotation:firstOrderLogicAxiom>GenericallyDependentContinuant(x) ∧ ∃e(Entity(e) ∧ isAbout(x,e)) → InformationContentEntity(x)</annotation:firstOrderLogicAxiom>
+        <annotation:isPrimitive rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</annotation:isPrimitive>
+        <annotation:naturalLanguageDefinition xml:lang="en-us">content or a pattern (generically dependent continuant) that is about some entity</annotation:naturalLanguageDefinition>
+        <annotation:primitiveRationale>Information content entities may well &quot;be about&quot; entity types for which no instances ever come into existence (e.g., a plan or requirement not implemented or satisfied, a command or directive never obeyed or followed, or an objective never achieved). IOF&apos;s current approach to modeling such informational entity types is to provide one or more sufficient conditions that can be readily expressed in OWL.</annotation:primitiveRationale>
+        <annotation:semiFormalNaturalLanguageAxiom>if x is a &apos;generically dependent continuant&apos; that &apos;is about&apos; some &apos;entity&apos; then x is an &apos;information content entity&apos;</annotation:semiFormalNaturalLanguageAxiom>
+        <annotation:synonym xml:lang="en-us">Information</annotation:synonym>
+    </owl:Class>
+    
+
+
+    <!-- https://spec.industrialontologies.org/ontology/construct/ManufacturingProcess -->
+
+    <owl:Class rdf:about="https://spec.industrialontologies.org/ontology/construct/ManufacturingProcess"/>
+    
+
+
+    <!-- https://spec.industrialontologies.org/ontology/construct/PerformanceIndicator -->
+
+    <owl:Class rdf:about="https://spec.industrialontologies.org/ontology/construct/PerformanceIndicator"/>
+    
+
+
+    <!-- https://spec.industrialontologies.org/ontology/construct/PlanSpecification -->
+
+    <owl:Class rdf:about="https://spec.industrialontologies.org/ontology/construct/PlanSpecification">
+        <rdfs:subClassOf rdf:resource="https://spec.industrialontologies.org/ontology/construct/InformationContentEntity"/>
+    </owl:Class>
+    
+
+
+    <!-- https://spec.industrialontologies.org/ontology/construct/PlannedProcess -->
+
+    <owl:Class rdf:about="https://spec.industrialontologies.org/ontology/construct/PlannedProcess"/>
+    
+
+
+    <!-- https://spec.industrialontologies.org/ontology/construct/ProcessParameterSpecification -->
+
+    <owl:Class rdf:about="https://spec.industrialontologies.org/ontology/construct/ProcessParameterSpecification">
+        <rdfs:subClassOf rdf:resource="https://spec.industrialontologies.org/ontology/construct/InformationContentEntity"/>
+    </owl:Class>
+    
+
+
+    <!-- https://spec.industrialontologies.org/ontology/construct/QualityAttributeSpecification -->
+
+    <owl:Class rdf:about="https://spec.industrialontologies.org/ontology/construct/QualityAttributeSpecification">
+        <rdfs:subClassOf rdf:resource="https://spec.industrialontologies.org/ontology/construct/InformationContentEntity"/>
+    </owl:Class>
+    
+
+
+    <!-- https://spec.industrialontologies.org/ontology/construct/ValueExpression -->
+
+    <owl:Class rdf:about="https://spec.industrialontologies.org/ontology/construct/ValueExpression">
+        <rdfs:subClassOf rdf:resource="https://spec.industrialontologies.org/ontology/construct/InformationContentEntity"/>
+    </owl:Class>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+

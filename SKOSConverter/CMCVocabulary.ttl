@@ -1,0 +1,1075 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vocab: <https://spec.pistoiaalliance.org/cmc/vocabulary/> .
+
+vocab:000001 a skos:Concept ;
+    rdfs:label "drying" ;
+    skos:definition "The process of removing liquid from a substance by evaporation. [Allotrope]" ;
+    skos:exactMatch <http://purl.allotrope.org/ontologies/process#AFP_0001876> ;
+    skos:inScheme vocab:PharmaceuticalProcessScheme ;
+    skos:prefLabel "drying" .
+
+vocab:000002 a skos:Concept ;
+    rdfs:label "recording" ;
+    skos:definition "The process of copying the information in a signal into a persistent information bearer. [Allotrope]" ;
+    skos:exactMatch <http://purl.allotrope.org/ontologies/process#AFP_0003325> ;
+    skos:inScheme vocab:PharmaceuticalProcessScheme ;
+    skos:prefLabel "recording" .
+
+vocab:000003 a skos:Concept ;
+    rdfs:label "relative retention time (quality)" ;
+    skos:definition "Relative retention time is a ratio quality of the adjusted or net retention time of a component relative to that of a standard, obtained under identical conditions. [Allotrope]" ;
+    skos:exactMatch <http://purl.allotrope.org/ontologies/quality#AFQ_0000019> ;
+    skos:inScheme vocab:QualityScheme ;
+    skos:prefLabel "relative retention time (quality)" .
+
+vocab:000004 a skos:Concept ;
+    rdfs:label "particle size (quality)" ;
+    skos:definition "Quality of an independent continuant which describes the dimensions of an individual particle. [Allotrope]" ;
+    skos:exactMatch <http://purl.allotrope.org/ontologies/quality#AFQ_0000026> ;
+    skos:inScheme vocab:QualityScheme ;
+    skos:prefLabel "particle size (quality)" .
+
+vocab:000005 a skos:Concept ;
+    rdfs:label "torque (quality)" ;
+    skos:definition "A physical quality that inheres in a bearer by virtue of its rotational force. [Allotrope]" ;
+    skos:exactMatch <http://purl.allotrope.org/ontologies/quality#AFQ_0000045> ;
+    skos:inScheme vocab:ProcessParameterScheme ;
+    skos:prefLabel "torque (quality)" .
+
+vocab:000006 a skos:Concept ;
+    rdfs:label "purity (quality)" ;
+    skos:definition "Purity is a composition quality inhering in an bearer by virtue of the bearer lacking undesired components. [Allotrope]" ;
+    skos:exactMatch <http://purl.allotrope.org/ontologies/quality#AFQ_0000209> ;
+    skos:inScheme vocab:QualityScheme ;
+    skos:prefLabel "purity (quality)" .
+
+vocab:000007 a skos:Concept ;
+    rdfs:label "impurity (quality)" ;
+    skos:definition "Impurity is a composition quality inhering in an bearer by virtue of the bearer having undesired components. [Allotrope]" ;
+    skos:exactMatch <http://purl.allotrope.org/ontologies/quality#AFQ_0000222> ;
+    skos:inScheme vocab:QualityScheme ;
+    skos:prefLabel "impurity (quality)" .
+
+vocab:000008 a skos:Concept ;
+    rdfs:label "pore size" ;
+    skos:definition "The average radius of the pores within a material entity. [Allotrope]" ;
+    skos:exactMatch <http://purl.allotrope.org/ontologies/quality#AFQ_0000244> ;
+    skos:inScheme vocab:QualityScheme ;
+    skos:prefLabel "pore size" .
+
+vocab:000009 a skos:Concept ;
+    rdfs:label "turbidity (quality)" ;
+    skos:definition "Turbidity is an optical quality that is the apparent absorbance of the incident radiation due to scattering. For small particles, direct proportionality exists between turbidity and the Rayleigh ratio. [IUPAC]" ;
+    skos:exactMatch <http://purl.allotrope.org/ontologies/quality#AFQ_0000290> ;
+    skos:inScheme vocab:QualityScheme ;
+    skos:prefLabel "turbidity (quality)" .
+
+vocab:000010 a skos:Concept ;
+    rdfs:label "rotational speed (quality)" ;
+    skos:definition "A rotational speed is a movement quality inhering in a bearer by virtue of the bearer's frequency of rotation. [Allotrope]" ;
+    skos:exactMatch <http://purl.allotrope.org/ontologies/quality#AFQ_0000359> ;
+    skos:inScheme vocab:ProcessParameterScheme ;
+    skos:prefLabel "rotational speed (quality)" .
+
+vocab:000011 a skos:Concept ;
+    rdfs:label "duration" ;
+    skos:definition "A measure of the magnitude of the time region in which the process occurs. [Allotrope]" ;
+    skos:exactMatch <http://purl.allotrope.org/ontologies/result#AFR_0000951> ;
+    skos:inScheme vocab:ProcessParameterScheme ;
+    skos:prefLabel "duration" .
+
+vocab:000012 a skos:Concept ;
+    rdfs:label "baseline (chromatography)" ;
+    skos:definition "The portion of the chromatogram recording the detector response when only the mobile phase emerges from the column. [IUPAC]" ;
+    skos:exactMatch <http://purl.allotrope.org/ontologies/result#AFR_0001220> ;
+    skos:inScheme vocab:ProcessParameterScheme ;
+    skos:prefLabel "baseline (chromatography)" .
+
+vocab:000013 a skos:Concept ;
+    rdfs:label "height equivalent to a theoretical plate" ;
+    skos:definition "A height equivalent to a theoretical plate is a chromatography peak facet quantifying the ratio of the absorption bed length divided by the number of theoretical plates in the absorption bed. [Wikipedia]" ;
+    skos:exactMatch <http://purl.allotrope.org/ontologies/result#AFR_0002513> ;
+    skos:inScheme vocab:QualityScheme ;
+    skos:prefLabel "height equivalent to a theoretical plate" .
+
+vocab:000014 a skos:Concept ;
+    rdfs:label "relative humidity" ;
+    skos:definition "Relative humidity is the ratio, often expressed as a percentage, of the partial pressure of water in the atmosphere at some observed temperature, to the saturation vapor pressure of pure water at this temperature. [IUPAC]" ;
+    skos:exactMatch <http://purl.allotrope.org/ontologies/result#AFR_0002614> ;
+    skos:inScheme vocab:ProcessParameterScheme ;
+    skos:prefLabel "relative humidity" .
+
+vocab:000015 a skos:Concept ;
+    rdfs:label "chromatography column void volume" ;
+    skos:definition "A void volume is the volume occupied by the mobile phase between the particles in the packed section of a column. [IUPAC]" ;
+    skos:exactMatch <http://purl.allotrope.org/ontologies/result#AFR_0002812> ;
+    skos:inScheme vocab:ProcessParameterScheme,
+        vocab:QualityScheme ;
+    skos:prefLabel "chromatography column void volume" .
+
+vocab:000016 a skos:Concept ;
+    rdfs:label "distillation" ;
+    skos:exactMatch <http://purl.obolibrary.org/obo/CHMO_0001532> ;
+    skos:inScheme vocab:PharmaceuticalProcessScheme .
+
+vocab:000017 a skos:Concept ;
+    rdfs:label "extraction" ;
+    skos:exactMatch <http://purl.obolibrary.org/obo/CHMO_0001577> ;
+    skos:inScheme vocab:PharmaceuticalProcessScheme .
+
+vocab:000018 a skos:Concept ;
+    rdfs:label "filtration" ;
+    skos:exactMatch <http://purl.obolibrary.org/obo/CHMO_0001640> ;
+    skos:inScheme vocab:PharmaceuticalProcessScheme .
+
+vocab:000019 a skos:Concept ;
+    rdfs:label "transfection"@en ;
+    skos:exactMatch <http://purl.obolibrary.org/obo/OBI_0001152> ;
+    skos:inScheme vocab:PharmaceuticalProcessScheme .
+
+vocab:000020 a skos:Concept ;
+    rdfs:label "washing"@en ;
+    skos:exactMatch <http://purl.obolibrary.org/obo/OBI_0302888> ;
+    skos:inScheme vocab:PharmaceuticalProcessScheme .
+
+vocab:000021 a skos:Concept ;
+    rdfs:label "concentration (quality)" ;
+    skos:definition "Concentration is a molecular quality inhering in a substance by virtue of the amount of the bearer's there is mixed with another substance. [PATO]" ;
+    skos:exactMatch <http://purl.obolibrary.org/obo/PATO_0000033> ;
+    skos:inScheme vocab:QualityScheme ;
+    skos:prefLabel "concentration (quality)" .
+
+vocab:000022 a skos:Concept ;
+    rdfs:label "hardness (quality)" ;
+    skos:definition "A physical quality inhering in a bearer by virtue of the bearer's resistance to pressure, being broken, or pierced." ;
+    skos:exactMatch <http://purl.obolibrary.org/obo/PATO_0000048> ;
+    skos:inScheme vocab:QualityScheme ;
+    skos:prefLabel "hardness (quality)" .
+
+vocab:000023 a skos:Concept ;
+    rdfs:label "mass (quality)" ;
+    skos:definition "A physical quality that inheres in a bearer by virtue of the proportion of the bearer's amount of matter. [PATO]" ;
+    skos:exactMatch <http://purl.obolibrary.org/obo/PATO_0000125> ;
+    skos:inScheme vocab:ProcessParameterScheme ;
+    skos:prefLabel "mass (quality)" .
+
+vocab:000024 a skos:Concept ;
+    rdfs:label "temperature (quality)" ;
+    skos:definition "A physical quality of the thermal energy of a system. [PATO]" ;
+    skos:exactMatch <http://purl.obolibrary.org/obo/PATO_0000146> ;
+    skos:inScheme vocab:ProcessParameterScheme ;
+    skos:prefLabel "temperature (quality)" .
+
+vocab:000025 a skos:Concept ;
+    rdfs:label "thickness (quality)" ;
+    skos:definition "A 1-D extent quality which is equal to the dimension through an object as opposed to its length or width. [PATO]" ;
+    skos:exactMatch <http://purl.obolibrary.org/obo/PATO_0000915> ;
+    skos:inScheme vocab:QualityScheme ;
+    skos:prefLabel "thickness (quality)" .
+
+vocab:000026 a skos:Concept ;
+    rdfs:label "power (quality)" ;
+    skos:exactMatch <http://purl.obolibrary.org/obo/PATO_0001024> ;
+    skos:inScheme vocab:ProcessParameterScheme ;
+    skos:prefLabel "power (quality)" .
+
+vocab:000027 a skos:Concept ;
+    rdfs:label "pressure (quality)" ;
+    skos:definition "A physical quality that inheres in a bearer by virtue of the bearer's amount of force per unit area it exerts." ;
+    skos:exactMatch <http://purl.obolibrary.org/obo/PATO_0001025> ;
+    skos:inScheme vocab:ProcessParameterScheme ;
+    skos:prefLabel "pressure (quality)" .
+
+vocab:000028 a skos:Concept ;
+    rdfs:label "diameter (quality)" ;
+    skos:definition "A length quality which is equal to the length of any straight line segment that passes through the center of a circle and whose endpoints are on the circular boundary. [PATO]" ;
+    skos:exactMatch <http://purl.obolibrary.org/obo/PATO_0001334> ;
+    skos:inScheme vocab:QualityScheme ;
+    skos:prefLabel "diameter (quality)" .
+
+vocab:000029 a skos:Concept ;
+    rdfs:label "flow rate (quality)" ;
+    skos:definition "A physical quality inhering in a bearer by virtue of the bearer's motion through a surface per time. [Allotrope]" ;
+    skos:exactMatch <http://purl.obolibrary.org/obo/PATO_0001574> ;
+    skos:inScheme vocab:ProcessParameterScheme ;
+    skos:prefLabel "flow rate (quality)" .
+
+vocab:000030 a skos:Concept ;
+    rdfs:label "pH (quality)" ;
+    skos:definition "A concentration quality inhering in a bearer by virtue of the bearer's containing acid (hydrogen ions). [PATO]" ;
+    skos:exactMatch <http://purl.obolibrary.org/obo/PATO_0001842> ;
+    skos:inScheme vocab:QualityScheme ;
+    skos:prefLabel "pH (quality)" .
+
+vocab:000031 a skos:Concept ;
+    rdfs:label "osmolality (quality)" ;
+    skos:definition "A concentration quality inhering in a bearer by virtue of the bearer's amount of osmoles of solute per kilogram of solvent. [PATO]" ;
+    skos:exactMatch <http://purl.obolibrary.org/obo/PATO_0002027> ;
+    skos:inScheme vocab:QualityScheme ;
+    skos:prefLabel "osmolality (quality)" .
+
+vocab:000032 a skos:Concept ;
+    rdfs:label "phenotype"@en ;
+    skos:exactMatch <http://semanticscience.org/resource/SIO_010056> ;
+    skos:inScheme vocab:QualityScheme .
+
+vocab:000033 a skos:Concept ;
+    rdfs:label "batch run"@en-us ;
+    skos:exactMatch <https://spec.industrialontologies.org/ontology/construct/BatchRun> ;
+    skos:inScheme vocab:PharmaceuticalProcessScheme .
+
+vocab:000034 a skos:Concept ;
+    rdfs:label "critical process parameter"@en-us ;
+    skos:exactMatch <https://spec.industrialontologies.org/ontology/construct/CriticalProcessParameter> ;
+    skos:inScheme vocab:ProcessParameterScheme .
+
+vocab:000035 a skos:Concept ;
+    rdfs:label "key process parameter"@en-us ;
+    skos:exactMatch <https://spec.industrialontologies.org/ontology/construct/KeyProcessParameter> ;
+    skos:inScheme vocab:ProcessParameterScheme .
+
+vocab:000036 a skos:Concept ;
+    rdfs:label "Measuring"@en ;
+    skos:definition "The process of determining a quantitative value for a specific attribute through observation or the use of instrumentation." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_0000003> ;
+    skos:inScheme vocab:PharmaceuticalProcessScheme ;
+    skos:prefLabel "Measuring" .
+
+vocab:000037 a skos:Concept ;
+    rdfs:label "Adding" ;
+    skos:definition "Process of increasing the amount or volume of a specified substance." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000101> ;
+    skos:inScheme vocab:PharmaceuticalProcessScheme ;
+    skos:prefLabel "Adding" .
+
+vocab:000038 a skos:Concept ;
+    rdfs:label "Antibody Drug Conjugation" ;
+    skos:definition "Chemical linking of a cytotoxic drug to an antibody via a stable linker to create targeted therapies (ADCs)." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000103> ;
+    skos:inScheme vocab:PharmaceuticalProcessScheme ;
+    skos:prefLabel "Antibody Drug Conjugation" .
+
+vocab:000039 a skos:Concept ;
+    rdfs:label "Bead Preparation" ;
+    skos:definition "Bead preparation is the process of functionalizing beads with specific molecules, so they can perform a specific function" ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000104> ;
+    skos:inScheme vocab:PharmaceuticalProcessScheme ;
+    skos:prefLabel "Bead Preparation" .
+
+vocab:000040 a skos:Concept ;
+    rdfs:label "Blowdown" ;
+    skos:definition "The application of air or inert gas to remove residual liquid." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000105> ;
+    skos:inScheme vocab:PharmaceuticalProcessScheme ;
+    skos:prefLabel "Blowdown" .
+
+vocab:000041 a skos:Concept ;
+    rdfs:label "Calibration" ;
+    skos:definition "The process of configuring an instrument or equipment to provide accurate and precise measurements by comparing it against a known standard." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000106> ;
+    skos:inScheme vocab:PharmaceuticalProcessScheme ;
+    skos:prefLabel "Calibration" .
+
+vocab:000042 a skos:Concept ;
+    rdfs:label "Dissociation" ;
+    skos:definition "Process of separating adherent cells from each other or from tissue using enzymes or mechanical methods, enabling single-cell suspensions for culture, analysis, or therapy." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000107> ;
+    skos:inScheme vocab:PharmaceuticalProcessScheme ;
+    skos:prefLabel "Dissociation" .
+
+vocab:000043 a skos:Concept ;
+    rdfs:label "Cell Harvesting" ;
+    skos:definition "Collection of a material of interest from a cell culture" ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000108> ;
+    skos:inScheme vocab:PharmaceuticalProcessScheme ;
+    skos:prefLabel "Cell Harvesting" .
+
+vocab:000044 a skos:Concept ;
+    rdfs:label "Centrifugation" ;
+    skos:definition "The process of applying centrifugal force to separate components of a mixture based on their density differences." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000109> ;
+    skos:inScheme vocab:PharmaceuticalProcessScheme ;
+    skos:prefLabel "Centrifugation" .
+
+vocab:000045 a skos:Concept ;
+    rdfs:label "Confirming" ;
+    skos:definition "A verification process in which information, a state, or an outcome is evaluated against defined criteria or expectations to establish its validity." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000110> ;
+    skos:inScheme vocab:PharmaceuticalProcessScheme ;
+    skos:prefLabel "Confirming" .
+
+vocab:000046 a skos:Concept ;
+    rdfs:label "Cleaning" ;
+    skos:definition "A process in which residues are removed from surfaces, vessels or processing environments to a defined acceptable level" ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000111> ;
+    skos:inScheme vocab:PharmaceuticalProcessScheme ;
+    skos:prefLabel "Cleaning" .
+
+vocab:000047 a skos:Concept ;
+    rdfs:label "Condensation" ;
+    skos:definition "Condensation is a process during which a gas undergoes a phase transition into a liquid." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000113> ;
+    skos:inScheme vocab:PharmaceuticalProcessScheme ;
+    skos:prefLabel "Condensation" .
+
+vocab:000048 a skos:Concept ;
+    rdfs:label "Delumping" ;
+    skos:definition "Breaking lumps/agglomerates into free-flowing powders." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000115> ;
+    skos:inScheme vocab:PharmaceuticalProcessScheme ;
+    skos:prefLabel "Delumping" .
+
+vocab:000049 a skos:Concept ;
+    rdfs:label "Discharging" ;
+    skos:definition "Discharging is a description of the process of allowing (a liquid, gas, or other substance) to flow out from where it has been confined." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000117> ;
+    skos:inScheme vocab:PharmaceuticalProcessScheme ;
+    skos:prefLabel "Discharging" .
+
+vocab:000050 a skos:Concept ;
+    rdfs:label "Dissolution" ;
+    skos:definition "The mixing of two phases with the formation of one new homogeneous phase (i.e. the solution)." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000118> ;
+    skos:inScheme vocab:PharmaceuticalProcessScheme ;
+    skos:prefLabel "Dissolution" .
+
+vocab:000051 a skos:Concept ;
+    rdfs:label "Elution" ;
+    skos:definition "The process of extracting one material from another by washing with a solvent to remove adsorbed material from an adsorbent (as in washing of loaded ion-exchange resins to remove captured ions)" ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000119> ;
+    skos:inScheme vocab:PharmaceuticalProcessScheme ;
+    skos:prefLabel "Elution" .
+
+vocab:000052 a skos:Concept ;
+    rdfs:label "Equilibration" ;
+    skos:definition "A process in which a system of two or more phases is brought to a condition where further changes with time do not occur." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000120> ;
+    skos:inScheme vocab:PharmaceuticalProcessScheme ;
+    skos:prefLabel "Equilibration" .
+
+vocab:000053 a skos:Concept ;
+    rdfs:label "Exclusion" ;
+    skos:definition "Separation based mainly on exclusion effects, such as differences in molecular size and/or shape or in charge." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000122> ;
+    skos:inScheme vocab:PharmaceuticalProcessScheme ;
+    skos:prefLabel "Exclusion" .
+
+vocab:000054 a skos:Concept ;
+    rdfs:label "Flushing" ;
+    skos:definition "The process of passing a fluid (usually water or buffer) through equipment or piping to remove residual materials or contaminants." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000126> ;
+    skos:inScheme vocab:PharmaceuticalProcessScheme ;
+    skos:prefLabel "Flushing" .
+
+vocab:000055 a skos:Concept ;
+    rdfs:label "Setting" ;
+    skos:definition "To specify and apply fixed values to process parameters to ensure consistent and controlled operation of a system or unit." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000128> ;
+    skos:inScheme vocab:PharmaceuticalProcessScheme ;
+    skos:prefLabel "Setting" .
+
+vocab:000056 a skos:Concept ;
+    rdfs:label "Holding" ;
+    skos:definition "A planned state during which materials, intermediates, or equipment remain idle under controlled conditions to maintain quality before further processing." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000129> ;
+    skos:inScheme vocab:PharmaceuticalProcessScheme ;
+    skos:prefLabel "Holding" .
+
+vocab:000057 a skos:Concept ;
+    rdfs:label "Incubation" ;
+    skos:definition "The act of keeping an entity in a controlled environment to promote favorable growth, development, or reaction." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000130> ;
+    skos:inScheme vocab:PharmaceuticalProcessScheme ;
+    skos:prefLabel "Incubation" .
+
+vocab:000058 a skos:Concept ;
+    rdfs:label "Inoculation" ;
+    skos:definition "The introduction of a small sample of organisms (microbial, plant or animal cells) into a culture medium to act as a seed for the production of large numbers of the same organism by growth and propagation." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000131> ;
+    skos:inScheme vocab:PharmaceuticalProcessScheme ;
+    skos:prefLabel "Inoculation" .
+
+vocab:000059 a skos:Concept ;
+    rdfs:label "Inoculum Expansion" ;
+    skos:definition "Process in which a cell population is sequentially propagated through one or more cultivation stages under controlled conditions to increase cell number, viable biomass, and/or physiological readiness for a downstream use." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000132> ;
+    skos:inScheme vocab:PharmaceuticalProcessScheme ;
+    skos:prefLabel "Inoculum Expansion" .
+
+vocab:000060 a skos:Concept ;
+    rdfs:label "Nucleation" ;
+    skos:definition "A process in a phase transition in which nuclei of a new phase are first formed, followed by the propagation of the new phase at a faster rate." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000136> ;
+    skos:inScheme vocab:PharmaceuticalProcessScheme ;
+    skos:prefLabel "Nucleation" .
+
+vocab:000061 a skos:Concept ;
+    rdfs:label "Pelleting" ;
+    skos:definition "The process in which particulate matter within a mixture is consolidated into a dense mass under centrifugal force" ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000137> ;
+    skos:inScheme vocab:PharmaceuticalProcessScheme ;
+    skos:prefLabel "Pelleting" .
+
+vocab:000062 a skos:Concept ;
+    rdfs:label "Quenching" ;
+    skos:definition "The process of rapidly stopping or terminating a reaction, process, or physical state change to preserve a desired condition or prevent unwanted progression." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000139> ;
+    skos:inScheme vocab:PharmaceuticalProcessScheme ;
+    skos:prefLabel "Quenching" .
+
+vocab:000063 a skos:Concept ;
+    rdfs:label "Reaction" ;
+    skos:definition "A process that results in the interconversion of chemical species. Chemical reactions may be elementary reactions or stepwise reactions." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000140> ;
+    skos:inScheme vocab:PharmaceuticalProcessScheme ;
+    skos:prefLabel "Reaction" .
+
+vocab:000064 a skos:Concept ;
+    rdfs:label "Recirculation" ;
+    skos:definition "The process of continuously circulating contents the system or loop to maintain homogeneity or control conditions." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000141> ;
+    skos:inScheme vocab:PharmaceuticalProcessScheme ;
+    skos:prefLabel "Recirculation" .
+
+vocab:000065 a skos:Concept ;
+    rdfs:label "Reduction" ;
+    skos:definition "A chemical reaction that results in a gain of electrons by one of the chemical species involved in the reaction" ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000142> ;
+    skos:inScheme vocab:PharmaceuticalProcessScheme ;
+    skos:prefLabel "Reduction" .
+
+vocab:000066 a skos:Concept ;
+    rdfs:label "Sanitization" ;
+    skos:definition "The process of reducing microbial contamination on surfaces or equipment to an acceptable level using chemical or physical methods." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000143> ;
+    skos:inScheme vocab:PharmaceuticalProcessScheme ;
+    skos:prefLabel "Sanitization" .
+
+vocab:000067 a skos:Concept ;
+    rdfs:label "Flow-through Chromatography" ;
+    skos:definition "Flow-through chromatography is a rapid purification technique where target molecules pass through the column while impurities are retained." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000145> ;
+    skos:inScheme vocab:PharmaceuticalProcessScheme ;
+    skos:prefLabel "Flow-through Chromatography" .
+
+vocab:000068 a skos:Concept ;
+    rdfs:label "Mixing" ;
+    skos:definition "The process of combining components, particles or layers into a more homogeneous state." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000146> ;
+    skos:inScheme vocab:PharmaceuticalProcessScheme ;
+    skos:prefLabel "Mixing" .
+
+vocab:000069 a skos:Concept ;
+    rdfs:label "Column Packing" ;
+    skos:definition "To fill a chromatography column with stationary phase material in a controlled manner to create a uniform and stable bed for the separation of components during chromatographic processes." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000147> ;
+    skos:inScheme vocab:PharmaceuticalProcessScheme ;
+    skos:prefLabel "Column Packing" .
+
+vocab:000070 a skos:Concept ;
+    rdfs:label "Bioactivation" ;
+    skos:definition "A process in which a biological entity is converted into its biologically active form through controlled physical, chemical, or biochemical treatment." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000148> ;
+    skos:inScheme vocab:PharmaceuticalProcessScheme ;
+    skos:prefLabel "Bioactivation" .
+
+vocab:000071 a skos:Concept ;
+    rdfs:label "Supersaturation" ;
+    skos:definition "The process to create a metastable state in which a solution contains more dissolved solute than it can hold under equilibrium conditions." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000149> ;
+    skos:inScheme vocab:PharmaceuticalProcessScheme ;
+    skos:prefLabel "Supersaturation" .
+
+vocab:000072 a skos:Concept ;
+    rdfs:label "Cell Enrichment" ;
+    skos:definition "Cell enrichment is a technique used to increase the concentration of specific cell types or subpopulations within a heterogeneous sample" ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000150> ;
+    skos:inScheme vocab:PharmaceuticalProcessScheme ;
+    skos:prefLabel "Cell Enrichment" .
+
+vocab:000073 a skos:Concept ;
+    rdfs:label "Transduction" ;
+    skos:definition "Introduction of genetic material into cells using modified viruses to achieve stable or transient gene expression." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000152> ;
+    skos:inScheme vocab:PharmaceuticalProcessScheme ;
+    skos:prefLabel "Transduction" .
+
+vocab:000074 a skos:Concept ;
+    rdfs:label "Blending" ;
+    skos:definition "A mixing process in which particles are reoriented relative to one another through random motion, while interparticle friction is reduced as a consequence of bed expansion, typically within a rotating vessel." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000157> ;
+    skos:inScheme vocab:PharmaceuticalProcessScheme ;
+    skos:prefLabel "Blending" .
+
+vocab:000075 a skos:Concept ;
+    rdfs:label "Container Closure Process" ;
+    skos:definition "Placement of product into its primary container/closure system" ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000158> ;
+    skos:inScheme vocab:PharmaceuticalProcessScheme ;
+    skos:prefLabel "Container Closure Process" .
+
+vocab:000076 a skos:Concept ;
+    rdfs:label "Compression" ;
+    skos:definition "Compression is the act of reducing volume by applying a force." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000160> ;
+    skos:inScheme vocab:PharmaceuticalProcessScheme ;
+    skos:prefLabel "Compression" .
+
+vocab:000077 a skos:Concept ;
+    rdfs:label "Dedusting" ;
+    skos:definition "Dedusting is the process of removal of dust." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000161> ;
+    skos:inScheme vocab:PharmaceuticalProcessScheme ;
+    skos:prefLabel "Dedusting" .
+
+vocab:000078 a skos:Concept ;
+    rdfs:label "Desorption" ;
+    skos:definition "Removing adsorbed substances from surfaces or chromatography media." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000163> ;
+    skos:inScheme vocab:PharmaceuticalProcessScheme ;
+    skos:prefLabel "Desorption" .
+
+vocab:000079 a skos:Concept ;
+    rdfs:label "Dry Granulation" ;
+    skos:definition "The act of forming granules by mechanically applying pressure by rollers to form a compact that is subsequently milled and screened resulting in dry granules." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000165> ;
+    skos:inScheme vocab:PharmaceuticalProcessScheme ;
+    skos:prefLabel "Dry Granulation" .
+
+vocab:000080 a skos:Concept ;
+    rdfs:label "Filling" ;
+    skos:definition "A process which consists of introducing a substance into a container to create a filled product" ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000167> ;
+    skos:inScheme vocab:PharmaceuticalProcessScheme ;
+    skos:prefLabel "Filling" .
+
+vocab:000081 a skos:Concept ;
+    rdfs:label "Fill Finish" ;
+    skos:definition "Filling and sealing drug products under aseptic conditions." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000168> ;
+    skos:inScheme vocab:PharmaceuticalProcessScheme ;
+    skos:prefLabel "Fill Finish" .
+
+vocab:000082 a skos:Concept ;
+    rdfs:label "Fluidization" ;
+    skos:definition "A process that consists of using a gas or liquid to suspend and move solid particles, often used for drying, mixing, or other thermal treatments." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000169> ;
+    skos:inScheme vocab:PharmaceuticalProcessScheme ;
+    skos:prefLabel "Fluidization" .
+
+vocab:000083 a skos:Concept ;
+    rdfs:label "Freezing" ;
+    skos:definition "Lowering temperature below freezing point for preservation." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000170> ;
+    skos:inScheme vocab:PharmaceuticalProcessScheme ;
+    skos:prefLabel "Freezing" .
+
+vocab:000084 a skos:Concept ;
+    rdfs:label "Hot Melt Extrusion" ;
+    skos:definition "A process that involves melting and mixing API and an excipient (generally a polymer) using low or high shear kneading screws followed by cooling and then milling into granules." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000172> ;
+    skos:inScheme vocab:PharmaceuticalProcessScheme ;
+    skos:prefLabel "Hot Melt Extrusion" .
+
+vocab:000085 a skos:Concept ;
+    rdfs:label "Lubrication" ;
+    skos:definition "Adding lubricants to powders to improve flow and prevent sticking." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000173> ;
+    skos:inScheme vocab:PharmaceuticalProcessScheme ;
+    skos:prefLabel "Lubrication" .
+
+vocab:000086 a skos:Concept ;
+    rdfs:label "Melting" ;
+    skos:definition "The process of converting a solid to a liquid by the application of heat and/or pressure" ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000174> ;
+    skos:inScheme vocab:PharmaceuticalProcessScheme ;
+    skos:prefLabel "Melting" .
+
+vocab:000087 a skos:Concept ;
+    rdfs:label "Sieving" ;
+    skos:definition "Sieving is performed to break down large lumps, get uniform-sized materials for mixing, remove foreign contaminants, and obtain uniform granules for compression." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000177> ;
+    skos:inScheme vocab:PharmaceuticalProcessScheme ;
+    skos:prefLabel "Sieving" .
+
+vocab:000088 a skos:Concept ;
+    rdfs:label "Spraying" ;
+    skos:definition "A process of dispensing liquids in atomized form as fine droplets to enhance surface area for coating, granulation, drying, or other process applications" ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000178> ;
+    skos:inScheme vocab:PharmaceuticalProcessScheme ;
+    skos:prefLabel "Spraying" .
+
+vocab:000089 a skos:Concept ;
+    rdfs:label "Sterilization" ;
+    skos:definition "A material processing technique that eliminates (removes) or kills all forms of life, including transmissible agents (such as fungi, bacteria, viruses, spore forms, etc.) present on a surface, contained in a fluid, in medication, or in a compound such as biological culture media" ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000179> ;
+    skos:inScheme vocab:PharmaceuticalProcessScheme ;
+    skos:prefLabel "Sterilization" .
+
+vocab:000090 a skos:Concept ;
+    rdfs:label "Tabletting" ;
+    skos:definition "The division of a powder blend in which compression force is applied to form a single unit dose." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000182> ;
+    skos:inScheme vocab:PharmaceuticalProcessScheme ;
+    skos:prefLabel "Tabletting" .
+
+vocab:000091 a skos:Concept ;
+    rdfs:label "Asymmetry" ;
+    skos:definition "Asymmetry quantifies distortion of a peak: the ratio of back/front widths at 10 % of peak height." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000183> ;
+    skos:inScheme vocab:QualityScheme ;
+    skos:prefLabel "Asymmetry" .
+
+vocab:000092 a skos:Concept ;
+    rdfs:label "Bioburden" ;
+    skos:definition "Description of the number of contaminated organisms found in a given amount of material before undergoing a sterilizing procedure." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000184> ;
+    skos:inScheme vocab:QualityScheme ;
+    skos:prefLabel "Bioburden" .
+
+vocab:000093 a skos:Concept ;
+    rdfs:label "Blend Uniformity" ;
+    skos:definition "The measure of even distribution of the active pharmaceutical ingredient (API) and excipients throughout a powder blend used to make solid dosage forms like tablets or capsules." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000185> ;
+    skos:inScheme vocab:QualityScheme ;
+    skos:prefLabel "Blend Uniformity" .
+
+vocab:000094 a skos:Concept ;
+    rdfs:label "Cake Appearance" ;
+    skos:definition "A critical quality attribute that assesses texture, uniformity, absence of collapse, shrinkage or discoloration." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000187> ;
+    skos:inScheme vocab:QualityScheme ;
+    skos:prefLabel "Cake Appearance" .
+
+vocab:000095 a skos:Concept ;
+    rdfs:label "Calibration Status" ;
+    skos:definition "Current verification state of measurement equipment against known standards." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000188> ;
+    skos:inScheme vocab:QualityScheme ;
+    skos:prefLabel "Calibration Status" .
+
+vocab:000096 a skos:Concept ;
+    rdfs:label "Cell Viability" ;
+    skos:definition "Cell Viability measures the proportion or number of living cells within a population." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000189> ;
+    skos:inScheme vocab:QualityScheme ;
+    skos:prefLabel "Cell Viability" .
+
+vocab:000097 a skos:Concept ;
+    rdfs:label "Density of Theoretical Plates" ;
+    skos:definition "A concept from separation science representing the number of equilibrium stages (theoretical plates) per unit height of a packed bed or chromatography column." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000190> ;
+    skos:inScheme vocab:QualityScheme ;
+    skos:prefLabel "Density of Theoretical Plates" .
+
+vocab:000098 a skos:Concept ;
+    rdfs:label "Drug to Antibody Ratio (DAR)" ;
+    skos:definition "Mean number of cytotoxic drug molecules attached to each antibody ." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000193> ;
+    skos:inScheme vocab:QualityScheme ;
+    skos:prefLabel "Drug to Antibody Ratio (DAR)" .
+
+vocab:000099 a skos:Concept ;
+    rdfs:label "Dynamic Binding Capacity" ;
+    skos:definition "A measure of the amount of target molecule (e.g., protein or antibody) that a chromatography resin can bind under flow conditions before breakthrough occurs." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000194> ;
+    skos:inScheme vocab:QualityScheme ;
+    skos:prefLabel "Dynamic Binding Capacity" .
+
+vocab:000100 a skos:Concept ;
+    rdfs:label "Equipment Status" ;
+    skos:definition "Operational condition of manufacturing machinery for production or lab readiness." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000195> ;
+    skos:inScheme vocab:QualityScheme ;
+    skos:prefLabel "Equipment Status" .
+
+vocab:000101 a skos:Concept ;
+    rdfs:label "Fill Level" ;
+    skos:definition "The fill level refers to the precise volume or mass of product dispensed into any container system." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000196> ;
+    skos:inScheme vocab:QualityScheme ;
+    skos:prefLabel "Fill Level" .
+
+vocab:000102 a skos:Concept ;
+    rdfs:label "Flow Path" ;
+    skos:definition "A flowsheet or physical routing in manufacturing equipment." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000198> ;
+    skos:inScheme vocab:QualityScheme ;
+    skos:prefLabel "Flow Path" .
+
+vocab:000103 a skos:Concept ;
+    rdfs:label "In Vitro Cell Age" ;
+    skos:definition "Description of time between thaw of the master cell bank vial(s) to harvest of the production vessel measured by elapsed chronological time in culture, by population doubling level of the cells, or by passage level of the cells when sub cultivated by a defined procedure for dilution of the culture" ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000199> ;
+    skos:inScheme vocab:QualityScheme ;
+    skos:prefLabel "In Vitro Cell Age" .
+
+vocab:000104 a skos:Concept ;
+    rdfs:label "Microbial Load" ;
+    skos:definition "The quantity of microorganisms present in a sample or process stream." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000200> ;
+    skos:inScheme vocab:QualityScheme ;
+    skos:prefLabel "Microbial Load" .
+
+vocab:000105 a skos:Concept ;
+    rdfs:label "Observed Yield" ;
+    skos:definition "The actual mass ratio of processed material exiting a manufacturing step to the amount entering it, expressed as a percentage." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000201> ;
+    skos:inScheme vocab:QualityScheme ;
+    skos:prefLabel "Observed Yield" .
+
+vocab:000106 a skos:Concept ;
+    rdfs:label "Packed Bed Height" ;
+    skos:definition "The physical height of the packing material inside a column or vessel used in separation or catalytic processes." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000202> ;
+    skos:inScheme vocab:QualityScheme ;
+    skos:prefLabel "Packed Bed Height" .
+
+vocab:000107 a skos:Concept ;
+    rdfs:label "Residual Moisture" ;
+    skos:definition "The remaining water content present in a pharmaceutical product after manufacturing processes, which cannot be completely removed by practical processing technique." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000204> ;
+    skos:inScheme vocab:QualityScheme ;
+    skos:prefLabel "Residual Moisture" .
+
+vocab:000108 a skos:Concept ;
+    rdfs:label "Ribbon Density" ;
+    skos:definition "The density of compacted material (ribbon) produced during roller compaction, a dry granulation process." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000205> ;
+    skos:inScheme vocab:QualityScheme ;
+    skos:prefLabel "Ribbon Density" .
+
+vocab:000109 a skos:Concept ;
+    rdfs:label "Solid Form" ;
+    skos:definition "Molecular arrangement pattern of pharmaceutical solids characterized by either ordered crystalline lattice structures or disordered amorphous organizations." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000206> ;
+    skos:inScheme vocab:QualityScheme ;
+    skos:prefLabel "Solid Form" .
+
+vocab:000110 a skos:Concept ;
+    rdfs:label "Sterility Status" ;
+    skos:definition "Dimension of microbiological cleanliness—ensuring no viable microorganisms post-sterilization or aseptic processing." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000207> ;
+    skos:inScheme vocab:QualityScheme ;
+    skos:prefLabel "Sterility Status" .
+
+vocab:000111 a skos:Concept ;
+    rdfs:label "Transduction Efficiency" ;
+    skos:definition "The effectiveness with which a vector (e.g., viral) delivers genetic material into target cells, often expressed as the percentage of cells successfully transduced." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000208> ;
+    skos:inScheme vocab:QualityScheme ;
+    skos:prefLabel "Transduction Efficiency" .
+
+vocab:000112 a skos:Concept ;
+    rdfs:label "Bead to Cell Ratio" ;
+    skos:definition "A process parameter that specifies the relative number of bead particles introduced per cell in a given volume, which governs the probability and extent of bead–cell interactions required for cell activation, selection, or separation." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000209> ;
+    skos:inScheme vocab:ProcessParameterScheme ;
+    skos:prefLabel "Bead to Cell Ratio" .
+
+vocab:000113 a skos:Concept ;
+    rdfs:label "Differential Pressure" ;
+    skos:definition "Description of the difference in pressure between two points" ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000211> ;
+    skos:inScheme vocab:ProcessParameterScheme ;
+    skos:prefLabel "Differential Pressure" .
+
+vocab:000114 a skos:Concept ;
+    rdfs:label "Helper to GOI Ratio" ;
+    skos:definition "A quantitative parameter representing the proportion between the amount of helper genetic material and the amount of gene-of-interest genetic material used or expressed" ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000212> ;
+    skos:inScheme vocab:ProcessParameterScheme ;
+    skos:prefLabel "Helper to GOI Ratio" .
+
+vocab:000115 a skos:Concept ;
+    rdfs:label "Transfection agent to plasmid ratio" ;
+    skos:definition "The ratio refers to the molar or volume/mass balance between cationic transfection reagent and plasmid DNA." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000213> ;
+    skos:inScheme vocab:ProcessParameterScheme ;
+    skos:prefLabel "Transfection agent to plasmid ratio" .
+
+vocab:000116 a skos:Concept ;
+    rdfs:label "Multiplicity of Infection (MOI)" ;
+    skos:definition "Ratio of infectious particles to target cells, guiding viral-based transduction processes." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000215> ;
+    skos:inScheme vocab:ProcessParameterScheme ;
+    skos:prefLabel "Multiplicity of Infection (MOI)" .
+
+vocab:000117 a skos:Concept ;
+    rdfs:label "Adsorption" ;
+    skos:definition "The adhesion of a gas, liquid or dissolved solid chemical of interest onto a solid surface" ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000270> ;
+    skos:inScheme vocab:PharmaceuticalProcessScheme ;
+    skos:prefLabel "Adsorption" .
+
+vocab:000118 a skos:Concept ;
+    rdfs:label "Immune Cell Activation" ;
+    skos:definition "Immune cell activation refers to the process by which immune cells transition from a resting state to an active, functional state in response to stimuli." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000291> ;
+    skos:inScheme vocab:PharmaceuticalProcessScheme ;
+    skos:prefLabel "Immune Cell Activation" .
+
+vocab:000119 a skos:Concept ;
+    rdfs:label "Sublimation" ;
+    skos:definition "The direct transition of a solid to a vapor without passing through a liquid phase. " ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000296> ;
+    skos:inScheme vocab:PharmaceuticalProcessScheme ;
+    skos:prefLabel "Sublimation" .
+
+vocab:000120 a skos:Concept ;
+    rdfs:label "Reflux" ;
+    skos:definition "Act of distilling solvent and returning the condensed vapor to the process vessel." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000301> ;
+    skos:inScheme vocab:PharmaceuticalProcessScheme ;
+    skos:prefLabel "Reflux" .
+
+vocab:000121 a skos:Concept ;
+    rdfs:label "Milling" ;
+    skos:definition "Reduction of primary particle size of solid materials through mechanical attrition." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000401> ;
+    skos:inScheme vocab:PharmaceuticalProcessScheme ;
+    skos:prefLabel "Milling" .
+
+vocab:000122 a skos:Concept ;
+    rdfs:label "Diafiltration" ;
+    skos:definition "Process that removes permeable molecules from a solution by controlling the tangential and orthogonal flows over a membrane and by replenishing the permeate with an amount of replacement buffer." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000501> ;
+    skos:inScheme vocab:PharmaceuticalProcessScheme ;
+    skos:prefLabel "Diafiltration" .
+
+vocab:000123 a skos:Concept ;
+    rdfs:label "Cell Density" ;
+    skos:definition "Cell density is defined as the number of cells per unit area or volume." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1000989> ;
+    skos:inScheme vocab:QualityScheme ;
+    skos:prefLabel "Cell Density" .
+
+vocab:000124 a skos:Concept ;
+    rdfs:label "Absorbance at 280nm" ;
+    skos:definition "The quantity of 280nm light that is not transmitted through a substance or solution." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1001083> ;
+    skos:inScheme vocab:QualityScheme ;
+    skos:prefLabel "Absorbance at 280nm" .
+
+vocab:000125 a skos:Concept ;
+    rdfs:label "Aggregation" ;
+    skos:definition "Quality of a particulate material which reflects the formation or presence of aggregates within the material" ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1001084> ;
+    skos:inScheme vocab:QualityScheme ;
+    skos:prefLabel "Aggregation" .
+
+vocab:000126 a skos:Concept ;
+    rdfs:label "Potency" ;
+    skos:definition "The determination of the strength of a material, as measured by the ability to produce a specific response. The potency of a pharmacologic substance is measured by the amount needed to produce a certain effect." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1001086> ;
+    skos:inScheme vocab:QualityScheme ;
+    skos:prefLabel "Potency" .
+
+vocab:000127 a skos:Concept ;
+    rdfs:label "Integrity" ;
+    skos:definition "The state of being complete or undivided, of being sound or undamaged." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1001187> ;
+    skos:inScheme vocab:QualityScheme ;
+    skos:prefLabel "Integrity" .
+
+vocab:000128 a skos:Concept ;
+    rdfs:label "Loss on Drying" ;
+    skos:definition "The determination of the total change in weight of a material as a result of drying. It determines the moisture content of a sample" ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1001190> ;
+    skos:inScheme vocab:QualityScheme ;
+    skos:prefLabel "Loss on Drying" .
+
+vocab:000129 a skos:Concept ;
+    rdfs:label "Vector Copy Number" ;
+    skos:definition "The number of vector molecules present in a cell or sub-cellular location, sometimes stated as copies per diploid genome." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1002008> ;
+    skos:inScheme vocab:QualityScheme ;
+    skos:prefLabel "Vector Copy Number" .
+
+vocab:000130 a skos:Concept ;
+    rdfs:label "Residual Solvent" ;
+    skos:definition "Organic volatile chemicals that are used or produced in the manufacture of drug substances or excipients, or in the preparation of drug products, and are not completely removed by practical manufacturing techniques" ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1003002> ;
+    skos:inScheme vocab:QualityScheme ;
+    skos:prefLabel "Residual Solvent" .
+
+vocab:000131 a skos:Concept ;
+    rdfs:label "Weight" ;
+    skos:definition "The vertical force exerted by a mass as a result of gravity." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1003008> ;
+    skos:inScheme vocab:QualityScheme ;
+    skos:prefLabel "Weight" .
+
+vocab:000132 a skos:Concept ;
+    rdfs:label "Tap Density" ;
+    skos:definition "The density, compared to the bulk density, of dry particles, expressed in mass/volume, obtained by mechanically tapping a cylinder containing the powder sample until no more change in volume occurs." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1004007> ;
+    skos:inScheme vocab:QualityScheme ;
+    skos:prefLabel "Tap Density" .
+
+vocab:000133 a skos:Concept ;
+    rdfs:label "Conductivity" ;
+    skos:definition "A measure of the ion-facilitated electron current through a material." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1009089> ;
+    skos:inScheme vocab:QualityScheme ;
+    skos:prefLabel "Conductivity" .
+
+vocab:000134 a skos:Concept ;
+    rdfs:label "Container Closure Integrity" ;
+    skos:definition "An assessment of the structural characteristics of the container closure system to ensure the required specifications for integrity are met." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1009099> ;
+    skos:inScheme vocab:QualityScheme ;
+    skos:prefLabel "Container Closure Integrity" .
+
+vocab:000135 a skos:Concept ;
+    rdfs:label "Content Uniformity" ;
+    skos:definition "An assessment of the quality of the sameness of the contents of a substance." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1009999> ;
+    skos:inScheme vocab:QualityScheme ;
+    skos:prefLabel "Content Uniformity" .
+
+vocab:000136 a skos:Concept ;
+    rdfs:label "Sampling" ;
+    skos:definition "The process of taking parts or partitions of an object aggregate or data set for the interest for studying it." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1010143> ;
+    skos:inScheme vocab:PharmaceuticalProcessScheme ;
+    skos:prefLabel "Sampling" .
+
+vocab:000137 a skos:Concept ;
+    rdfs:label "Fluid Bed Granulation" ;
+    skos:definition "The process of forming granules involving the addition of liquid to bind particles as they are suspended in a fluidized state by a flowing gas stream, resulting in dry granules suitable for filling or compression." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1010168> ;
+    skos:inScheme vocab:PharmaceuticalProcessScheme ;
+    skos:prefLabel "Fluid Bed Granulation" .
+
+vocab:000138 a skos:Concept ;
+    rdfs:label "Friability" ;
+    skos:definition "A finding indicating the tendency of a tissue sample or solid substance to break into small pieces under pressure or contact." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1100187> ;
+    skos:inScheme vocab:QualityScheme ;
+    skos:prefLabel "Friability" .
+
+vocab:000139 a skos:Concept ;
+    rdfs:label "Disintegration" ;
+    skos:definition "Description of how quickly a tablet will fall apart in a liquid medium under certain experimental conditions." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1100194> ;
+    skos:inScheme vocab:QualityScheme ;
+    skos:prefLabel "Disintegration" .
+
+vocab:000140 a skos:Concept ;
+    rdfs:label "Porosity" ;
+    skos:definition "Porosity is the measurement of the empty spaces/voids in a material." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1100204> ;
+    skos:inScheme vocab:QualityScheme ;
+    skos:prefLabel "Porosity" .
+
+vocab:000141 a skos:Concept ;
+    rdfs:label "Cell Culturing" ;
+    skos:definition "Ex vivo maintenance of cells in a sterile environment and under favorable conditions that mimic the cellular niche in vivo." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1110104> ;
+    skos:inScheme vocab:PharmaceuticalProcessScheme ;
+    skos:prefLabel "Cell Culturing" .
+
+vocab:000142 a skos:Concept ;
+    rdfs:label "Magnetic Field Strength" ;
+    skos:definition "A measurement of the force of magnetism that acts in the region around a magnetic material or a moving electrical charge." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1112193> ;
+    skos:inScheme vocab:ProcessParameterScheme ;
+    skos:prefLabel "Magnetic Field Strength" .
+
+vocab:000143 a skos:Concept ;
+    rdfs:label "Thawing" ;
+    skos:definition "The process whereby heat changes something from a solid to a liquid." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1112194> ;
+    skos:inScheme vocab:PharmaceuticalProcessScheme ;
+    skos:prefLabel "Thawing" .
+
+vocab:000144 a skos:Concept ;
+    rdfs:label "Ultra-filtration" ;
+    skos:definition "A separation process whereby a solution containing a solute of molecular size significantly greater than that of the solvent molecule is removed from the solvent by the application of hydraulic pressure which forces only the solvent and other lower-molecular weight species to pass through a suitable membrane." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1112195> ;
+    skos:inScheme vocab:PharmaceuticalProcessScheme ;
+    skos:prefLabel "Ultra-filtration" .
+
+vocab:000145 a skos:Concept ;
+    rdfs:label "Freeze Drying" ;
+    skos:definition "A process in which water/solvent is removed from a product after it is frozen and placed under a vacuum, allowing the ice to change directly from solid to vapor without passing through a liquid phase. The process consists of three separate, unique, and interdependent processes; freezing, primary drying (sublimation), and secondary drying (desorption)." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1112196> ;
+    skos:inScheme vocab:PharmaceuticalProcessScheme ;
+    skos:prefLabel "Freeze Drying" .
+
+vocab:000146 a skos:Concept ;
+    rdfs:label "Crystallization" ;
+    skos:definition "The process of isolating a molecule generally by way of suspending the molecule in its mother liquor followed by super saturation" ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1112197> ;
+    skos:inScheme vocab:PharmaceuticalProcessScheme ;
+    skos:prefLabel "Crystallization" .
+
+vocab:000147 a skos:Concept ;
+    rdfs:label "Synthesis" ;
+    skos:definition "Process where raw chemical reagents are combined and processed under specific environmental conditions to create a final purified chemical material entity.; Having to do with substances that are man-made instead of taken from nature" ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1112200> ;
+    skos:inScheme vocab:PharmaceuticalProcessScheme ;
+    skos:prefLabel "Synthesis" .
+
+vocab:000148 a skos:Concept ;
+    rdfs:label "Coating" ;
+    skos:definition "The process of adding a constituent composed of a thin layer covering the outer surface (e.g., tablet, pellet, vial, or medical device) to modify its physicochemical properties, provide stability, or control the release of an active substance" ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1112201> ;
+    skos:inScheme vocab:PharmaceuticalProcessScheme ;
+    skos:prefLabel "Coating" .
+
+vocab:000149 a skos:Concept ;
+    rdfs:label "Staging"@en ;
+    skos:definition "A material location change process in which one or more material entities or pieces of equipment are moved to a designated location for use at a later time, in anticipation of a planned activity." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1112202> ;
+    skos:inScheme vocab:PharmaceuticalProcessScheme ;
+    skos:prefLabel "Staging" .
+
+vocab:000150 a skos:Concept ;
+    rdfs:label "Addition rate"@en ;
+    skos:definition "A rate representing the quantity of material added to a process or system per unit time." ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1112206> ;
+    skos:inScheme vocab:ProcessParameterScheme ;
+    skos:prefLabel "Addition rate"@en .
+
+vocab:000151 a skos:Concept ;
+    rdfs:label "Heating Rate" ;
+    skos:definition "A heating rate is a thermal quality which describes the heating over time in some material bearer" ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1112207> ;
+    skos:inScheme vocab:ProcessParameterScheme ;
+    skos:prefLabel "Heating Rate" .
+
+vocab:000152 a skos:Concept ;
+    rdfs:label "Cooling Rate" ;
+    skos:definition "A cooling rate is a thermal quality which describes the cooling over time in some material bearer" ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1112208> ;
+    skos:inScheme vocab:ProcessParameterScheme ;
+    skos:prefLabel "Cooling Rate" .
+
+vocab:000153 a skos:Concept ;
+    rdfs:label "Bulk Density"@en ;
+    skos:definition "A quality of a particulate material whose magnitude is the mass of the material divided by the total volume they occupy. The total volume includes particle volume, inter-particle void volume and internal pore volume."@en ;
+    skos:exactMatch <https://spec.pistoiaalliance.org/cmc/ontology/CMC_1112301> ;
+    skos:inScheme vocab:QualityScheme ;
+    skos:prefLabel "Bulk Density"@en .
+
+vocab:PharmaceuticalProcess a owl:Ontology ;
+    dcterms:title "Chemistry, Manufacturing, and Controls Pharmaceutical Process Controlled Vocabulary"@en .
+
+vocab:ProcessParameterScheme a skos:ConceptScheme ;
+    rdfs:label "Process Parameter"@en ;
+    skos:prefLabel "Process Parameter"@en .
+
+vocab:QualityScheme a skos:ConceptScheme ;
+    rdfs:label "Quality"@en ;
+    skos:prefLabel "Quality"@en .
+
+vocab:PharmaceuticalProcessScheme a skos:ConceptScheme ;
+    rdfs:label "Pharmaceutical Process"@en ;
+    rdfs:comment "Controlled vocabulary for pharmaceutical processes that can be referenced in a development or manufacturing recipe, aligned to the CMC Process Ontology."@en ;
+    skos:prefLabel "Pharmaceutical Process"@en .
+
